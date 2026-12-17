@@ -1,6 +1,8 @@
-# Authorizing delayed diagnostic requests in a space habitat
+# Context-based authorization for embodied agents in deep-space habitats
 
 The selected run is **sst-20261209T073400307144Z**. A real Java SST Auth, a scripted Node.js diagnostic client and a separate Node.js recording service ran on one machine. Six disjoint ISS cabin CO₂ weeks supplied the background signal. The agent queued requests against simulated grants and incident histories. A successful decision appended an in-memory recording-start record.
+
+A separate [offline model of a robot inspecting a vent](docs/HABITAT_POLICIES.md) uses three published NASA ISAAC targets and planning parameters. It checks location, range, pointing, crew privacy, evidence age and a conservative allowance for camera motion. All poses and crew states are simulated. [The 27 cases](outputs/results/pose-decisions.json) have a distinct model identifier. The historical SST timings cover only the recorder. No robot or camera was connected.
 
 ## Reproduce the paper exhibits
 
@@ -10,9 +12,15 @@ From the directory containing both repositories, run the following command.
 make -C ieee-space-experiments -f Makefile.space results
 ~~~
 
-This offline target verifies the telemetry, rebuilds 54 schedules, checks all 13,269 captured releases against local event deliveries, and regenerates the figures, tables, result text and hash manifest. It uses the selected timing samples so the reported values are repeatable. Output goes to `outputs/results/` and the paper's `generated/` directory. The software needs Python 3.9 or newer, Node.js for the alternate-source replay, and pdfLaTeX with PGFPlots, standalone, and Times fonts. The workspace-local tools are detected automatically. A normal TeX Live installation also works.
+This offline target verifies the telemetry, rebuilds 54 schedules, checks all 13,269 captured releases against local event deliveries, verifies the vent coordinates and evaluates the physical cases. It regenerates three figures, five tables, result text and the hash manifest. It uses the selected timing samples so the reported values are repeatable. Output goes to `outputs/results/` and the paper's `generated/` directory. The software needs Python 3.9 or newer, Node.js for the alternate-source replay, and pdfLaTeX with PGFPlots, standalone, and Times fonts. The workspace-local tools are detected automatically. A normal TeX Live installation also works.
 
 Build the full paper from the exported exhibits with `make -C ieee-space-paper -f Makefile.space paper`. The paper build uses latexmk, pdfLaTeX, BibTeX and IEEEtran. After export the paper can be built in isolation.
+
+## Standalone reproduction and local packaging
+
+From this repository, `make reproduce` runs the tests, RR-1 pilot and offline analysis without modifying a sibling paper directory. `make results PAPER_DIR=/path/to/generated` also copies the exhibits to a chosen destination. Fig. 1 is an editable illustration in the paper repository. The analysis regenerates Figs. 2–4 and Tables I–V.
+
+`make artifact` builds [the local archive](dist/habitat-authorization.zip) and its [SHA-256 digest](dist/habitat-authorization.zip.sha256). The [packaging script](tools/package_artifact.py) selects the inputs, scripts, tests and archived measurement by name, installs the [standalone instructions](ARTIFACT.md) as README.md, then runs the replay from a fresh extraction and compares the resulting exhibits. This command does not publish anything. Review input redistribution rights, code licensing and the frozen evidence before assigning a public URL.
 
 ## Evidence and method
 
@@ -27,6 +35,7 @@ Build the full paper from the exported exhibits with `make -C ieee-space-paper -
 | [Receiver and evaluator inputs](outputs/study) | Per period/scenario, `schedule.json` contains local deliveries and the work queue, `reference-events.json` contains original scenario events, and `requests.csv` contains the independent labels. |
 | [Counts](outputs/results/counts.csv), [per incident](outputs/results/by-incident.csv), [per queue delay](outputs/results/by-queue.csv), [age comparison](outputs/results/cutoff-comparison.json) | Denominators, accepted counts and paired comparisons. A blank fraction denotes an empty cohort. |
 | [Pilot summary](docs/PILOT.md) and [export manifest](outputs/results/paper/manifest.json) | RR-1 starter findings, manuscript outline and links from paper products to input and code hashes. |
+| [NASA configuration and targets](data/isaac/manifest.json), [offline decisions](outputs/results/pose-decisions.json) and [policy tests](tests/test_habitat.py) | Pinned input versions, simulated pose and privacy reports, separate reference states, and checks for crossing, recording, release and contact permissions. |
 
 Each line in the compressed decision record gives a mission, scenario, request ID and five policy strings. Character *i* is the actual effect decision at index *i* of that schedule's ascending `meta.ttls` array. A `1` means one simulated recording started for that comparison. The service verifies that the number of `1` values equals its count of journal appends. Duplicate submissions are refused. Empty schedules have a recorded count of zero in `schedules.json`.
 

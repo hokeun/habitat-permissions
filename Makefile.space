@@ -1,4 +1,8 @@
 PYTHON ?= python3
+# Direct "results" exports to the existing companion paper when present.
+# Reproduction and packaging always stay inside the experiment tree.
+PAPER_DIR ?= $(if $(wildcard ../ieee-space-paper/Makefile.space),../ieee-space-paper/generated)
+.NOTPARALLEL:
 .PHONY: check verify-data pilot
 check:
 	$(PYTHON) -B -m unittest discover -s tests -p test_starter.py -v
@@ -10,13 +14,24 @@ pilot:
 	$(PYTHON) -B tools/pilot_replay.py --mission RR-1
 
 SHELL := /bin/bash
-.PHONY: check-study results live
+.PHONY: check-study results live reproduce
 check-study: check
 	source tools/local-env.sh && node tests/test_recorder.js
 	$(PYTHON) -B -m unittest discover -s tests -p test_study.py -v
+	$(PYTHON) -B -m unittest discover -s tests -p test_habitat.py -v
 
 results: verify-data
-	source tools/local-env.sh && $(PYTHON) -B tools/export_paper.py
+	source tools/local-env.sh && $(PYTHON) -B tools/export_paper.py $(if $(PAPER_DIR),--paper-dir "$(PAPER_DIR)")
+	$(PYTHON) -B tools/check_results.py
+
+reproduce: PAPER_DIR :=
+reproduce: check-study pilot results
+
+ifneq ($(wildcard tools/package_artifact.py),)
+.PHONY: artifact
+artifact: reproduce
+	source tools/local-env.sh && $(PYTHON) -B tools/package_artifact.py
+endif
 
 live:
 	source tools/local-env.sh && $(PYTHON) -B tools/live_study.py

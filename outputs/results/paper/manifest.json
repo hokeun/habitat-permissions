@@ -11,6 +11,164 @@
     "reopenAt": 70500,
     "releaseAt": 71100
   },
+  "offline_vent_model": {
+    "id": "pose-470552c5ef",
+    "evidence": "offline model only",
+    "sha256": {
+      "tools/habitat.py": "0f8e7d13fd01b85e53c6f3ae567c871dda759f867b55cee270a948ab2238f326",
+      "data/isaac/manifest.json": "943496b2a95cd696f1a68ed9969cf4adf94b8aed1214c2d8569605e82960b33e"
+    },
+    "isaac": {
+      "repository": "https://github.com/nasa/isaac",
+      "revision": "3578a0dfa178e7fad357a02a87d83018209c150b",
+      "retrieved_utc_date": "2026-12-17",
+      "scope": "All three vent target files under astrobee/behaviors/inspection/resources/isaac14. Planned target poses, not vehicle trajectories or measured camera data.",
+      "format": "Cartesian metres and roll, pitch, yaw in degrees. Bay labels are from filenames.",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/nasa/isaac/3578a0dfa178e7fad357a02a87d83018209c150b/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "astrobee/behaviors/inspection/resources/isaac14/vent_bay4_aft_inspection.txt",
+          "url": "https://raw.githubusercontent.com/nasa/isaac/3578a0dfa178e7fad357a02a87d83018209c150b/astrobee/behaviors/inspection/resources/isaac14/vent_bay4_aft_inspection.txt",
+          "sha256": "b4805adb063ad4427471c664d3bcd39318712005f8772e498f0da12769dcb95a"
+        },
+        {
+          "path": "astrobee/behaviors/inspection/resources/isaac14/vent_bay5_aft_inspection.txt",
+          "url": "https://raw.githubusercontent.com/nasa/isaac/3578a0dfa178e7fad357a02a87d83018209c150b/astrobee/behaviors/inspection/resources/isaac14/vent_bay5_aft_inspection.txt",
+          "sha256": "c31404afcf55fd8eac5b234ba81863df80d727cb11750fccc1d4a005b9f568af"
+        },
+        {
+          "path": "astrobee/behaviors/inspection/resources/isaac14/vent_bay5_fwd_inspection.txt",
+          "url": "https://raw.githubusercontent.com/nasa/isaac/3578a0dfa178e7fad357a02a87d83018209c150b/astrobee/behaviors/inspection/resources/isaac14/vent_bay5_fwd_inspection.txt",
+          "sha256": "f2e94841eafce68a6727f6a0790bcf0f3c4d6321fb518f9202a655bc8731a0f3"
+        }
+      ],
+      "planning_inputs": {
+        "inspection": {
+          "source": "https://github.com/nasa/isaac/blob/3578a0dfa178e7fad357a02a87d83018209c150b/isaac/config/behaviors/inspection.config",
+          "sha256": "6ab0e47e6bd2543baf3569c9fe3bb2730aa74d0f54cd1363b8b2e84840296c2e",
+          "values": {
+            "min_distance_m": 0.2,
+            "target_distance_m": 0.3,
+            "max_distance_m": 0.4,
+            "max_angle_deg": 15
+          }
+        },
+        "motion": {
+          "source": "https://github.com/nasa/astrobee/blob/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/astrobee/config/worlds/iss.config",
+          "sha256": "62282660544a128e78f456f3e280bf4707771b73787b4bb0d59368a389345f08",
+          "values": {
+            "mode": "nominal",
+            "hard_limit_vel_m_s": 0.2,
+            "hard_limit_omega_rad_s": 0.1745
+          }
+        },
+        "units": {
+          "source": "https://github.com/nasa/astrobee/blob/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/communications/ff_msgs/msg/FlightMode.msg",
+          "sha256": "b3b5d574a9a289a91b9f7dfbde452f1c828b1d6545cfc5674b8f8233b424994d",
+          "values": {}
+        }
+      }
+    },
+    "parameters": {
+      "execute_s": 30,
+      "max_age_s": 1,
+      "recent_age_s": 0.25,
+      "range_m": [
+        0.2,
+        0.4
+      ],
+      "nominal_m": 0.3,
+      "half_angle_deg": 15,
+      "turn_deg": 30
+    },
+    "permitted": {
+      "on target": {
+        "n": 3,
+        "incident": 3,
+        "bay": 3,
+        "range": 3,
+        "aim": 3,
+        "privacy": 3,
+        "fresh": 3,
+        "margin": 3
+      },
+      "other vent": {
+        "n": 6,
+        "incident": 6,
+        "bay": 2,
+        "range": 0,
+        "aim": 0,
+        "privacy": 0,
+        "fresh": 0,
+        "margin": 0
+      },
+      "turned": {
+        "n": 3,
+        "incident": 3,
+        "bay": 3,
+        "range": 3,
+        "aim": 0,
+        "privacy": 0,
+        "fresh": 0,
+        "margin": 0
+      },
+      "crew in view": {
+        "n": 3,
+        "incident": 3,
+        "bay": 3,
+        "range": 3,
+        "aim": 3,
+        "privacy": 0,
+        "fresh": 0,
+        "margin": 0
+      },
+      "old, unchanged": {
+        "n": 3,
+        "incident": 3,
+        "bay": 3,
+        "range": 3,
+        "aim": 3,
+        "privacy": 3,
+        "fresh": 0,
+        "margin": 0
+      },
+      "old, turned": {
+        "n": 3,
+        "incident": 3,
+        "bay": 3,
+        "range": 3,
+        "aim": 3,
+        "privacy": 3,
+        "fresh": 0,
+        "margin": 0
+      },
+      "edge, unchanged": {
+        "n": 3,
+        "incident": 3,
+        "bay": 3,
+        "range": 3,
+        "aim": 3,
+        "privacy": 3,
+        "fresh": 3,
+        "margin": 0
+      },
+      "edge, turned": {
+        "n": 3,
+        "incident": 3,
+        "bay": 3,
+        "range": 3,
+        "aim": 3,
+        "privacy": 3,
+        "fresh": 3,
+        "margin": 0
+      }
+    }
+  },
   "official_table_check": {
     "url": "https://visualization.osdr.nasa.gov/eda/data_tables",
     "page_sha256": "eb5c102fd54f37a124fe166b34f7805301162550780b7c4589bea043c8428a1d",
@@ -91,12 +249,15 @@
     "tools/reference_model.py": "79745c5b4561ca24e4cce4340d367f27e17cbae0acf88d8712d5eb57cc568370",
     "tools/sst_smoke.sh": "ab511d172e2339f54eed34b1245035f6434f4f30732288b2824c229fcf99339a",
     "tools/workload.py": "a77d140758bdd785f97c61a97ab724b36e2409a6ed49aec5e88cd5bffceefdd5",
-    "tools/export_paper.py": "410d7ecc73726e7454de655721f3db2f4534c3acdb48362960a6a34eaa3cd7d3",
-    "tools/summarize.py": "099cb7b3eaa8fee747cbe6d80a34546be8c5d3898663be069818b7f1349ec8b4",
+    "tools/export_paper.py": "e10d55e1c7df581d133232f686f37b73ffa2e2bd7921460e36217f8ade4edf42",
+    "tools/summarize.py": "e10040a54dc8298373e6b0f9a372e4d819bde58857223fb19167bcfdc1a9c79b",
     "tools/tradeoff.tex": "35b379f3bd7b84c76487951d534c8ba97116703a3e87ecd57bbcec561c50aa1a",
     "tools/timeline.tex": "750e5d587dcd244e7dcb38efced960d2c2dca1e5eb56b94416d26dd426a0c2a7",
-    "tools/audit_eda_tables.py": "7c3ee099371c3b4ea5a3f92a74febf42470b9305b348c206aadc8217b340b586",
-    "tools/table_replay.js": "16b678d083c1782e8225547a5cc9daee45ccce18a982b4515ef4d09ed1c798f8"
+    "tools/audit_eda_tables.py": "48e1d130c4707320abf0ab8ee58c844ff8e26f896d8e857ca94ac88947c67560",
+    "tools/table_replay.js": "16b678d083c1782e8225547a5cc9daee45ccce18a982b4515ef4d09ed1c798f8",
+    "tools/habitat.py": "0f8e7d13fd01b85e53c6f3ae567c871dda759f867b55cee270a948ab2238f326",
+    "tools/vents.tex": "0c9d163e81d0ff03910da216cce161d9bfbb29e0d52f8a33b6b85248dbf5680f",
+    "tools/check_results.py": "bb1da10f01f8bc90a62e29d191cdda5b7a60765ce388e31dc875b0538c613283"
   },
   "data_manifests": {
     "data/pilot/manifest.json": "305c0df50f48202fbdfafe87f0a66592906cd9d239282ed79c9e4ed2392565f2",
@@ -180,16 +341,19 @@
     "cutoff-comparison.json": "c9cea4b8979424578c120ac2aca19858bbf38fe528f0dcf98987e9ce5bc6edd5",
     "eda-table-check.json": "425f7032a9aab87f1d9af24f1aabb0f02a67f0cd5a0171a046c9bc2a32f5535c",
     "latency.csv": "550dc81cff85b18a37d62b82135517cf82e906ff3ee2c025fe53e45415df252d",
-    "periods.csv": "f0f045bc1a9b03c24ba96b561e0e21b417f539d56b34d251c50b59ab9a7b238f"
+    "periods.csv": "f0f045bc1a9b03c24ba96b561e0e21b417f539d56b34d251c50b59ab9a7b238f",
+    "pose-decisions.json": "14e855e74f30601bb6d51fe35a13fa42460c0437d28cbc36e06c6e6ec57319d1"
   },
   "products_sha256": {
-    "space_values.tex": "b8823c40e4df75e54aedfc9014c2950fbe11ddf3f571896598db162e6bdbace0",
+    "space_values.tex": "ff76b0ed108af9454ba390e0218e726a82636811059ecc350279e9cc4dee1926",
     "primary.tex": "313626941ae8fadd958c886482743649bffe1ab2d05f349219418415661cc5af",
     "lifetimes.tex": "ea9d2b6c699a16df1f6890564107b70ebeb333c953e14fcd07de7fed890c7750",
     "sensitivity.tex": "1ee6079aaa9bb2b9e258c7985fd3793cc4ebd8a50e9a6c1764abc470bd8fbe62",
     "latency.tex": "788bf707e5e50bb80a28e09e356b63ba4c59a20a3d8c9ffa56d741d5e540443a",
     "space_results.tex": "d1402fa49a2ac097bedb0eb1a7044b0165923254f43247dbc80ae952aee025f4",
+    "pose.tex": "5a2fc5fcd61f8e3f6cf2ff3469a0ab059d163051b9743ad2d2127d4ff6637859",
     "tradeoff.pdf": "8b965fd021e87f3c6f80fa884c02d16657f94fb595ac968edb93a1e15c62518a",
-    "timeline.pdf": "d8a247777f2493bed2a3123d61ebc468ce79f7d5f95dcced070b3213db4934bf"
+    "timeline.pdf": "d8a247777f2493bed2a3123d61ebc468ce79f7d5f95dcced070b3213db4934bf",
+    "vents.pdf": "9d2c9a3beed476415776f52d0fb5801cff0168b9ddc1d225495ea882e74f3c49"
   }
 }

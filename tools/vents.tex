@@ -1,0 +1,31 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\definecolor{vent}{HTML}{185783}
+\definecolor{aim}{HTML}{9E4521}
+\begin{document}
+\begin{tikzpicture}[x=2.32cm,y=2.32cm,font=\small,>=stealth]
+\input{vent-coordinates}
+\foreach \v in {four,aft,forward} {
+  \fill[vent] (\v) ++(-2.6pt,-2.6pt) rectangle ++(5.2pt,5.2pt);
+  \draw[->,aim,very thick,shorten >=3.5pt] (\v cam) -- (\v);
+  \draw[aim,thick,fill=white] (\v cam) circle (2.1pt);
+}
+\node[above=4pt] at (four) {Bay 4 aft};
+\node[below=4pt] at (aft) {Bay 5 aft};
+\node[below=4pt] at (forward) {Bay 5 forward};
+\draw[gray,<->,shorten <=4pt,shorten >=4pt] (four) --
+  node[fill=white,text=black,inner sep=2pt,font=\footnotesize] {$\Delta y=\deltaY$ m} (aft);
+% Use extension lines to dimension the target centers, not the camera centers.
+\draw[gray!65] (aft) ++(0,4pt) -- (0,.42) (forward) ++(0,4pt) -- (\deltaX,.42);
+\draw[gray,<->] (0,.34) --
+  node[fill=white,text=black,inner sep=2pt,font=\footnotesize] {$\Delta x=\deltaX$ m} (\deltaX,.34);
+\fill[vent] (1,1.15) ++(-2.6pt,-2.6pt) rectangle ++(5.2pt,5.2pt);
+\node[anchor=west,font=\footnotesize] at (1.12,1.15) {ISAAC vent target};
+\draw[->,aim,very thick] (.91,.89) -- (1.09,.89);
+\draw[aim,thick,fill=white] (.91,.89) circle (2.1pt);
+\node[anchor=west,font=\footnotesize] at (1.12,.89) {Modeled camera and aim};
+\end{tikzpicture}
+\end{document}

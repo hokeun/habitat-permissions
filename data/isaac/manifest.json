@@ -1,0 +1,56 @@
+{
+  "repository": "https://github.com/nasa/isaac",
+  "revision": "3578a0dfa178e7fad357a02a87d83018209c150b",
+  "retrieved_utc_date": "2026-12-17",
+  "scope": "All three vent target files under astrobee/behaviors/inspection/resources/isaac14. Planned target poses, not vehicle trajectories or measured camera data.",
+  "format": "Cartesian metres and roll, pitch, yaw in degrees. Bay labels are from filenames.",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/nasa/isaac/3578a0dfa178e7fad357a02a87d83018209c150b/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "astrobee/behaviors/inspection/resources/isaac14/vent_bay4_aft_inspection.txt",
+      "url": "https://raw.githubusercontent.com/nasa/isaac/3578a0dfa178e7fad357a02a87d83018209c150b/astrobee/behaviors/inspection/resources/isaac14/vent_bay4_aft_inspection.txt",
+      "sha256": "b4805adb063ad4427471c664d3bcd39318712005f8772e498f0da12769dcb95a"
+    },
+    {
+      "path": "astrobee/behaviors/inspection/resources/isaac14/vent_bay5_aft_inspection.txt",
+      "url": "https://raw.githubusercontent.com/nasa/isaac/3578a0dfa178e7fad357a02a87d83018209c150b/astrobee/behaviors/inspection/resources/isaac14/vent_bay5_aft_inspection.txt",
+      "sha256": "c31404afcf55fd8eac5b234ba81863df80d727cb11750fccc1d4a005b9f568af"
+    },
+    {
+      "path": "astrobee/behaviors/inspection/resources/isaac14/vent_bay5_fwd_inspection.txt",
+      "url": "https://raw.githubusercontent.com/nasa/isaac/3578a0dfa178e7fad357a02a87d83018209c150b/astrobee/behaviors/inspection/resources/isaac14/vent_bay5_fwd_inspection.txt",
+      "sha256": "f2e94841eafce68a6727f6a0790bcf0f3c4d6321fb518f9202a655bc8731a0f3"
+    }
+  ],
+  "planning_inputs": {
+    "inspection": {
+      "source": "https://github.com/nasa/isaac/blob/3578a0dfa178e7fad357a02a87d83018209c150b/isaac/config/behaviors/inspection.config",
+      "sha256": "6ab0e47e6bd2543baf3569c9fe3bb2730aa74d0f54cd1363b8b2e84840296c2e",
+      "values": {
+        "min_distance_m": 0.2,
+        "target_distance_m": 0.3,
+        "max_distance_m": 0.4,
+        "max_angle_deg": 15
+      }
+    },
+    "motion": {
+      "source": "https://github.com/nasa/astrobee/blob/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/astrobee/config/worlds/iss.config",
+      "sha256": "62282660544a128e78f456f3e280bf4707771b73787b4bb0d59368a389345f08",
+      "values": {
+        "mode": "nominal",
+        "hard_limit_vel_m_s": 0.2,
+        "hard_limit_omega_rad_s": 0.1745
+      }
+    },
+    "units": {
+      "source": "https://github.com/nasa/astrobee/blob/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/communications/ff_msgs/msg/FlightMode.msg",
+      "sha256": "b3b5d574a9a289a91b9f7dfbde452f1c828b1d6545cfc5674b8f8233b424994d",
+      "values": {}
+    }
+  }
+}

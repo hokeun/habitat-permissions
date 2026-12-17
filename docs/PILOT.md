@@ -24,8 +24,10 @@ The two archived weeks matched all 4,029 overlapping official ISS timestamps and
 
 ## Paper outline
 
-1. Introduce the queued recording and its motivation in the public DASHARA description.
-2. Specify SST delegation, the recorder's local knowledge and the simulated effect.
-3. Describe the measurements, simulated workflow, held-out periods and exact fixed-lifetime comparison.
-4. Show per-week outcomes, a request from A that executes during B, delayed updates and measured local latency.
-5. Compare with earlier habitat, SST, delegation and usage-control work. Identify the conditions in which fixed expiry or per-incident cancellation gives the same outcome.
+1. Introduce a delayed vent inspection using NASA ISAAC and the DASHARA diagnostic motivation.
+2. Position the study against IEEE SPACE, NASA and prior work on robot authorization, usage control, SST and delegation.
+3. Distinguish permissions for movement, recording, release and contact. Specify SST delegation, the recorder's local knowledge and the simulated effect.
+4. Describe the measurements, simulated workflow, held-out periods and exact fixed-lifetime comparison.
+5. Show per-week outcomes, a request from A that executes during B, delayed updates and measured local latency.
+6. Isolate physical context in a separate offline model with three ISAAC vent targets. Compare evidence age and a motion margin.
+7. Identify when fixed expiry or per-incident cancellation gives the same outcome and what remains to test on a robot.

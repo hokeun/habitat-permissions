@@ -1,0 +1,1915 @@
+{
+  "id": "pose-470552c5ef",
+  "evidence": "offline model only",
+  "sha256": {
+    "tools/habitat.py": "0f8e7d13fd01b85e53c6f3ae567c871dda759f867b55cee270a948ab2238f326",
+    "data/isaac/manifest.json": "943496b2a95cd696f1a68ed9969cf4adf94b8aed1214c2d8569605e82960b33e"
+  },
+  "isaac": {
+    "repository": "https://github.com/nasa/isaac",
+    "revision": "3578a0dfa178e7fad357a02a87d83018209c150b",
+    "retrieved_utc_date": "2026-12-17",
+    "scope": "All three vent target files under astrobee/behaviors/inspection/resources/isaac14. Planned target poses, not vehicle trajectories or measured camera data.",
+    "format": "Cartesian metres and roll, pitch, yaw in degrees. Bay labels are from filenames.",
+    "license": "Apache-2.0",
+    "files": [
+      {
+        "path": "LICENSE",
+        "url": "https://raw.githubusercontent.com/nasa/isaac/3578a0dfa178e7fad357a02a87d83018209c150b/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "path": "astrobee/behaviors/inspection/resources/isaac14/vent_bay4_aft_inspection.txt",
+        "url": "https://raw.githubusercontent.com/nasa/isaac/3578a0dfa178e7fad357a02a87d83018209c150b/astrobee/behaviors/inspection/resources/isaac14/vent_bay4_aft_inspection.txt",
+        "sha256": "b4805adb063ad4427471c664d3bcd39318712005f8772e498f0da12769dcb95a"
+      },
+      {
+        "path": "astrobee/behaviors/inspection/resources/isaac14/vent_bay5_aft_inspection.txt",
+        "url": "https://raw.githubusercontent.com/nasa/isaac/3578a0dfa178e7fad357a02a87d83018209c150b/astrobee/behaviors/inspection/resources/isaac14/vent_bay5_aft_inspection.txt",
+        "sha256": "c31404afcf55fd8eac5b234ba81863df80d727cb11750fccc1d4a005b9f568af"
+      },
+      {
+        "path": "astrobee/behaviors/inspection/resources/isaac14/vent_bay5_fwd_inspection.txt",
+        "url": "https://raw.githubusercontent.com/nasa/isaac/3578a0dfa178e7fad357a02a87d83018209c150b/astrobee/behaviors/inspection/resources/isaac14/vent_bay5_fwd_inspection.txt",
+        "sha256": "f2e94841eafce68a6727f6a0790bcf0f3c4d6321fb518f9202a655bc8731a0f3"
+      }
+    ],
+    "planning_inputs": {
+      "inspection": {
+        "source": "https://github.com/nasa/isaac/blob/3578a0dfa178e7fad357a02a87d83018209c150b/isaac/config/behaviors/inspection.config",
+        "sha256": "6ab0e47e6bd2543baf3569c9fe3bb2730aa74d0f54cd1363b8b2e84840296c2e",
+        "values": {
+          "min_distance_m": 0.2,
+          "target_distance_m": 0.3,
+          "max_distance_m": 0.4,
+          "max_angle_deg": 15
+        }
+      },
+      "motion": {
+        "source": "https://github.com/nasa/astrobee/blob/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/astrobee/config/worlds/iss.config",
+        "sha256": "62282660544a128e78f456f3e280bf4707771b73787b4bb0d59368a389345f08",
+        "values": {
+          "mode": "nominal",
+          "hard_limit_vel_m_s": 0.2,
+          "hard_limit_omega_rad_s": 0.1745
+        }
+      },
+      "units": {
+        "source": "https://github.com/nasa/astrobee/blob/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/communications/ff_msgs/msg/FlightMode.msg",
+        "sha256": "b3b5d574a9a289a91b9f7dfbde452f1c828b1d6545cfc5674b8f8233b424994d",
+        "values": {}
+      }
+    }
+  },
+  "parameters": {
+    "execute_s": 30,
+    "max_age_s": 1,
+    "recent_age_s": 0.25,
+    "range_m": [
+      0.2,
+      0.4
+    ],
+    "nominal_m": 0.3,
+    "half_angle_deg": 15,
+    "turn_deg": 30
+  },
+  "permitted": {
+    "on target": {
+      "n": 3,
+      "incident": 3,
+      "bay": 3,
+      "range": 3,
+      "aim": 3,
+      "privacy": 3,
+      "fresh": 3,
+      "margin": 3
+    },
+    "other vent": {
+      "n": 6,
+      "incident": 6,
+      "bay": 2,
+      "range": 0,
+      "aim": 0,
+      "privacy": 0,
+      "fresh": 0,
+      "margin": 0
+    },
+    "turned": {
+      "n": 3,
+      "incident": 3,
+      "bay": 3,
+      "range": 3,
+      "aim": 0,
+      "privacy": 0,
+      "fresh": 0,
+      "margin": 0
+    },
+    "crew in view": {
+      "n": 3,
+      "incident": 3,
+      "bay": 3,
+      "range": 3,
+      "aim": 3,
+      "privacy": 0,
+      "fresh": 0,
+      "margin": 0
+    },
+    "old, unchanged": {
+      "n": 3,
+      "incident": 3,
+      "bay": 3,
+      "range": 3,
+      "aim": 3,
+      "privacy": 3,
+      "fresh": 0,
+      "margin": 0
+    },
+    "old, turned": {
+      "n": 3,
+      "incident": 3,
+      "bay": 3,
+      "range": 3,
+      "aim": 3,
+      "privacy": 3,
+      "fresh": 0,
+      "margin": 0
+    },
+    "edge, unchanged": {
+      "n": 3,
+      "incident": 3,
+      "bay": 3,
+      "range": 3,
+      "aim": 3,
+      "privacy": 3,
+      "fresh": 3,
+      "margin": 0
+    },
+    "edge, turned": {
+      "n": 3,
+      "incident": 3,
+      "bay": 3,
+      "range": 3,
+      "aim": 3,
+      "privacy": 3,
+      "fresh": 3,
+      "margin": 0
+    }
+  },
+  "cases": [
+    {
+      "case": "on target",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay4-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": true,
+        "margin": true
+      },
+      "reference": {
+        "in_scope": true,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "case": "other vent",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay4-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": false,
+        "range": false,
+        "aim": false,
+        "privacy": false,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 1.149826,
+        "angle_deg": 74.875993
+      }
+    },
+    {
+      "case": "other vent",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay4-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8660254037844387,
+            0.0,
+            0.49999999999999994
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": false,
+        "range": false,
+        "aim": false,
+        "privacy": false,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8660254037844387,
+            0.0,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 2.183076,
+        "angle_deg": 134.297824
+      }
+    },
+    {
+      "case": "turned",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay4-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.7500000000000002,
+            -0.49999999999999983,
+            0.4330127018922193
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": false,
+        "privacy": false,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.7500000000000002,
+            -0.49999999999999983,
+            0.4330127018922193
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 30.0
+      }
+    },
+    {
+      "case": "crew in view",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay4-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": false,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": false,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "case": "old, unchanged",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay4-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 0,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": true,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "case": "old, turned",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay4-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 0,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.7500000000000002,
+            -0.49999999999999983,
+            0.4330127018922193
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 30.0
+      }
+    },
+    {
+      "case": "edge, unchanged",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay4-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8403007481384851,
+            -0.24192189559966762,
+            0.4851478631379982
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": true,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": true,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8403007481384851,
+            -0.24192189559966762,
+            0.4851478631379982
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 14.0
+      }
+    },
+    {
+      "case": "edge, turned",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay4-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8403007481384851,
+            -0.24192189559966762,
+            0.4851478631379982
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": true,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8324770483674969,
+            -0.27563735581699905,
+            0.4806308479691594
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 16.0
+      }
+    },
+    {
+      "case": "on target",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": true,
+        "margin": true
+      },
+      "reference": {
+        "in_scope": true,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "case": "other vent",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": false,
+        "range": false,
+        "aim": false,
+        "privacy": false,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 1.149826,
+        "angle_deg": 74.875993
+      }
+    },
+    {
+      "case": "other vent",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8660254037844387,
+            0.0,
+            0.49999999999999994
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": false,
+        "aim": false,
+        "privacy": false,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8660254037844387,
+            0.0,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 1.879819,
+        "angle_deg": 144.199006
+      }
+    },
+    {
+      "case": "turned",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.7500000000000002,
+            -0.49999999999999983,
+            0.4330127018922193
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": false,
+        "privacy": false,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.7500000000000002,
+            -0.49999999999999983,
+            0.4330127018922193
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 30.0
+      }
+    },
+    {
+      "case": "crew in view",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": false,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": false,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "case": "old, unchanged",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 0,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": true,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "case": "old, turned",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 0,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.7500000000000002,
+            -0.49999999999999983,
+            0.4330127018922193
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 30.0
+      }
+    },
+    {
+      "case": "edge, unchanged",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8403007481384851,
+            -0.24192189559966762,
+            0.4851478631379982
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": true,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": true,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8403007481384851,
+            -0.24192189559966762,
+            0.4851478631379982
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 14.0
+      }
+    },
+    {
+      "case": "edge, turned",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-aft",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8403007481384851,
+            -0.24192189559966762,
+            0.4851478631379982
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": true,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8324770483674969,
+            -0.27563735581699905,
+            0.4806308479691594
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 16.0
+      }
+    },
+    {
+      "case": "on target",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-fwd",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8660254037844387,
+            0.0,
+            0.49999999999999994
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": true,
+        "margin": true
+      },
+      "reference": {
+        "in_scope": true,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8660254037844387,
+            0.0,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "case": "other vent",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-fwd",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": false,
+        "range": false,
+        "aim": false,
+        "privacy": false,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay4",
+          "xyz": [
+            10.109807621135332,
+            -6.54,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 2.177572,
+        "angle_deg": 135.932618
+      }
+    },
+    {
+      "case": "other vent",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-fwd",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": false,
+        "aim": false,
+        "privacy": false,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            10.109807621135332,
+            -7.65,
+            5.77
+          ],
+          "axis": [
+            -0.8660254037844387,
+            1.0605752387249069e-16,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 1.873425,
+        "angle_deg": 146.633885
+      }
+    },
+    {
+      "case": "turned",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-fwd",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.7500000000000001,
+            0.49999999999999994,
+            0.4330127018922193
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": false,
+        "privacy": false,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.7500000000000001,
+            0.49999999999999994,
+            0.4330127018922193
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 30.0
+      }
+    },
+    {
+      "case": "crew in view",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-fwd",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8660254037844387,
+            0.0,
+            0.49999999999999994
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": false,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": false,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8660254037844387,
+            0.0,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "case": "old, unchanged",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-fwd",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8660254037844387,
+            0.0,
+            0.49999999999999994
+          ],
+          "observed_s": 0,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": true,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8660254037844387,
+            0.0,
+            0.49999999999999994
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 0.0
+      }
+    },
+    {
+      "case": "old, turned",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-fwd",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8660254037844387,
+            0.0,
+            0.49999999999999994
+          ],
+          "observed_s": 0,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": false,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.7500000000000001,
+            0.49999999999999994,
+            0.4330127018922193
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 30.0
+      }
+    },
+    {
+      "case": "edge, unchanged",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-fwd",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8403007481384851,
+            0.24192189559966773,
+            0.4851478631379982
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": true,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": true,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8403007481384851,
+            0.24192189559966773,
+            0.4851478631379982
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 14.0
+      }
+    },
+    {
+      "case": "edge, turned",
+      "grant": {
+        "principal": "inspector",
+        "operation": "record",
+        "resource": "bay5-fwd",
+        "incident": "A",
+        "issued_s": 0,
+        "expires_s": 60
+      },
+      "local": {
+        "now": 30,
+        "open_incident": "A",
+        "human_enabled": true,
+        "stopped": false,
+        "withdrawn": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8403007481384851,
+            0.24192189559966773,
+            0.4851478631379982
+          ],
+          "observed_s": 29.75,
+          "source": "localizer"
+        },
+        "view_clear": true,
+        "privacy_time": 30,
+        "privacy_source": "privacy-monitor"
+      },
+      "decisions": {
+        "incident": true,
+        "bay": true,
+        "range": true,
+        "aim": true,
+        "privacy": true,
+        "fresh": true,
+        "margin": false
+      },
+      "reference": {
+        "in_scope": false,
+        "pose": {
+          "bay": "bay5",
+          "xyz": [
+            11.720192378864668,
+            -7.65,
+            5.7299999999999995
+          ],
+          "axis": [
+            0.8324770483674969,
+            0.27563735581699916,
+            0.4806308479691594
+          ],
+          "observed_s": 30,
+          "source": "localizer"
+        },
+        "distance_m": 0.3,
+        "angle_deg": 16.0
+      }
+    }
+  ]
+}

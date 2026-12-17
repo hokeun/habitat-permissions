@@ -1,5 +1,7 @@
 # Sources and downloads
 
+For the embodied-agent study, see [Habitat inspection policies](HABITAT_POLICIES.md). It maps the Gateway baseline, human-system standard, Astrobee publications and ISAAC demonstration to candidate permissions and identifies the relevant pages, sections and requirement numbers. The separate [physical model manifest](../data/isaac/manifest.json) records the exact public revisions, three ISAAC targets, planning parameter values, URLs and source hashes used for Fig. 4 and Table V.
+
 ## What is already in the kit
 
 | Input | Use |
