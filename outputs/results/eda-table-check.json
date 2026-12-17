@@ -1,0 +1,302 @@
+{
+  "source": "https://visualization.osdr.nasa.gov/eda/data_tables",
+  "date": "2026-12-09",
+  "input_sha256": "eb5c102fd54f37a124fe166b34f7805301162550780b7c4589bea043c8428a1d",
+  "gzip_sha256": "860e5e99939673e13445c8decd58d7121eee420485648b1db5175aa2733b3470",
+  "mission_comparisons": {
+    "RR-1": {
+      "common": 2013,
+      "api_only": 0,
+      "table_only": 0,
+      "exact": 2013,
+      "different": 0,
+      "max_difference_ppm": 0.0,
+      "examples": [
+        {
+          "utc": "2014-10-05T00:01:00Z",
+          "api_iss": 3909.0,
+          "table_iss": 3909.0,
+          "table_ground": 3904.0
+        },
+        {
+          "utc": "2014-10-08T12:05:00Z",
+          "api_iss": 2902.0,
+          "table_iss": 2902.0,
+          "table_ground": 2906.0
+        },
+        {
+          "utc": "2014-10-11T23:55:00Z",
+          "api_iss": 2437.0,
+          "table_iss": 2437.0,
+          "table_ground": 2500.0
+        }
+      ]
+    },
+    "RR-3": {
+      "common": 2016,
+      "api_only": 0,
+      "table_only": 0,
+      "exact": 2016,
+      "different": 0,
+      "max_difference_ppm": 0.0,
+      "examples": [
+        {
+          "utc": "2016-04-20T00:04:00Z",
+          "api_iss": 3898.0,
+          "table_iss": 3898.0,
+          "table_ground": 3898.0
+        },
+        {
+          "utc": "2016-04-23T12:04:00Z",
+          "api_iss": 3539.0,
+          "table_iss": 3539.0,
+          "table_ground": 3490.0
+        },
+        {
+          "utc": "2016-04-26T23:59:00Z",
+          "api_iss": 3408.0,
+          "table_iss": 3408.0,
+          "table_ground": 3412.0
+        }
+      ]
+    },
+    "RR-5": {
+      "common": 2016,
+      "api_only": 0,
+      "table_only": 0,
+      "exact": 2016,
+      "different": 0,
+      "max_difference_ppm": 0.0,
+      "examples": [
+        {
+          "utc": "2017-06-02T00:00:00Z",
+          "api_iss": 3000.0,
+          "table_iss": 3000.0,
+          "table_ground": 1070.0
+        },
+        {
+          "utc": "2017-06-05T12:00:00Z",
+          "api_iss": 3000.0,
+          "table_iss": 3000.0,
+          "table_ground": 998.0
+        },
+        {
+          "utc": "2017-06-08T23:55:00Z",
+          "api_iss": 3000.0,
+          "table_iss": 3000.0,
+          "table_ground": 1226.0
+        }
+      ]
+    },
+    "RR-6": {
+      "common": 2016,
+      "api_only": 0,
+      "table_only": 0,
+      "exact": 2016,
+      "different": 0,
+      "max_difference_ppm": 0.0,
+      "examples": [
+        {
+          "utc": "2017-12-07T00:01:00Z",
+          "api_iss": 500.0,
+          "table_iss": 500.0,
+          "table_ground": 1150.0
+        },
+        {
+          "utc": "2017-12-10T12:01:00Z",
+          "api_iss": 500.0,
+          "table_iss": 500.0,
+          "table_ground": 1002.0
+        },
+        {
+          "utc": "2017-12-13T23:56:00Z",
+          "api_iss": 3000.0,
+          "table_iss": 3000.0,
+          "table_ground": 1450.0
+        }
+      ]
+    },
+    "RR-7": {
+      "common": 2003,
+      "api_only": 0,
+      "table_only": 0,
+      "exact": 618,
+      "different": 1385,
+      "max_difference_ppm": 285.0,
+      "examples": [
+        {
+          "utc": "2018-07-14T00:04:00Z",
+          "api_iss": 3632.0,
+          "table_iss": 3632.0,
+          "table_ground": 3642.0
+        },
+        {
+          "utc": "2018-07-14T00:19:00Z",
+          "api_iss": 3632.0,
+          "table_iss": 3654.0,
+          "table_ground": 3626.0
+        },
+        {
+          "utc": "2018-07-20T23:55:00Z",
+          "api_iss": 3667.0,
+          "table_iss": 3666.0,
+          "table_ground": 3670.0
+        }
+      ]
+    },
+    "RR-9": {
+      "common": 2016,
+      "api_only": 0,
+      "table_only": 0,
+      "exact": 2016,
+      "different": 0,
+      "max_difference_ppm": 0.0,
+      "examples": [
+        {
+          "utc": "2018-08-29T00:03:00Z",
+          "api_iss": 3446.0,
+          "table_iss": 3446.0,
+          "table_ground": 3482.0
+        },
+        {
+          "utc": "2018-09-01T12:03:00Z",
+          "api_iss": 3528.0,
+          "table_iss": 3528.0,
+          "table_ground": 3514.0
+        },
+        {
+          "utc": "2018-09-04T23:58:00Z",
+          "api_iss": 2872.0,
+          "table_iss": 2872.0,
+          "table_ground": 2880.0
+        }
+      ]
+    }
+  },
+  "rr7_alternative": {
+    "mechanism": "Node in-process recording service, primary RR-7 nominal schedule, no SST or timing",
+    "projection_sha256": "829ad7f6cd9b8ff43a8b203ce09186e7130507cdebf9915b1154186de8148dcb",
+    "schedule_sha256": "6345836a8eddcb47ed0fa3eecfea55c4ad2660a0c172ae726a257ae45fc389f6",
+    "decisions_sha256": "178181812c9848c751990532545e7e68c5e7756036600d4fbab3df5406a601c3",
+    "effects": 46071,
+    "incidents": 20,
+    "frozen_rows": [
+      {
+        "policy": "session",
+        "ttl_s": 3901,
+        "requests": 365,
+        "useful": 276,
+        "useful_fulfilled": 276,
+        "closed": 89,
+        "closed_fulfilled": 89,
+        "ground": 0,
+        "ground_fulfilled": 0,
+        "obsolete": 89,
+        "obsolete_fulfilled": 89,
+        "useful_fraction": 1.0,
+        "obsolete_fraction": 1.0,
+        "overall_useful_fraction": 0.756164384
+      },
+      {
+        "policy": "fixed",
+        "ttl_s": 3901,
+        "requests": 365,
+        "useful": 276,
+        "useful_fulfilled": 247,
+        "closed": 89,
+        "closed_fulfilled": 37,
+        "ground": 0,
+        "ground_fulfilled": 0,
+        "obsolete": 89,
+        "obsolete_fulfilled": 37,
+        "useful_fraction": 0.894927536,
+        "obsolete_fraction": 0.415730337,
+        "overall_useful_fraction": 0.676712329
+      },
+      {
+        "policy": "any",
+        "ttl_s": 3901,
+        "requests": 365,
+        "useful": 276,
+        "useful_fulfilled": 247,
+        "closed": 89,
+        "closed_fulfilled": 0,
+        "ground": 0,
+        "ground_fulfilled": 0,
+        "obsolete": 89,
+        "obsolete_fulfilled": 0,
+        "useful_fraction": 0.894927536,
+        "obsolete_fraction": 0.0,
+        "overall_useful_fraction": 0.676712329
+      },
+      {
+        "policy": "incident",
+        "ttl_s": 3901,
+        "requests": 365,
+        "useful": 276,
+        "useful_fulfilled": 247,
+        "closed": 89,
+        "closed_fulfilled": 0,
+        "ground": 0,
+        "ground_fulfilled": 0,
+        "obsolete": 89,
+        "obsolete_fulfilled": 0,
+        "useful_fraction": 0.894927536,
+        "obsolete_fraction": 0.0,
+        "overall_useful_fraction": 0.676712329
+      },
+      {
+        "policy": "cancel",
+        "ttl_s": 3901,
+        "requests": 365,
+        "useful": 276,
+        "useful_fulfilled": 247,
+        "closed": 89,
+        "closed_fulfilled": 0,
+        "ground": 0,
+        "ground_fulfilled": 0,
+        "obsolete": 89,
+        "obsolete_fulfilled": 0,
+        "useful_fraction": 0.894927536,
+        "obsolete_fraction": 0.0,
+        "overall_useful_fraction": 0.676712329
+      }
+    ],
+    "cutoffs": {
+      "age_overlap_pairs": 3646,
+      "all_pairs": 24564,
+      "equal_age_pairs": 783,
+      "shortest_obsolete": [
+        900,
+        "RR-7/1/8/326100/900"
+      ],
+      "longest_useful": [
+        7500,
+        "RR-7/1/10/402000/300"
+      ],
+      "full": {
+        "ttl_s": 7501,
+        "useful": 276,
+        "obsolete_by_policy": {
+          "session": 89,
+          "fixed": 82,
+          "any": 0,
+          "incident": 0,
+          "cancel": 0
+        }
+      },
+      "matched": {
+        "ttl_s": 3901,
+        "useful": 247,
+        "obsolete_by_policy": {
+          "session": 89,
+          "fixed": 37,
+          "any": 0,
+          "incident": 0,
+          "cancel": 0
+        }
+      },
+      "useful_with_zero_obsolete": 60
+    }
+  }
+}

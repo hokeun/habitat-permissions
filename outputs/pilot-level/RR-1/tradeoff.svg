@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="455" viewBox="0 0 760 455">
+<title>Illustrative tradeoff across grant lifetimes</title>
+<desc>Horizontal axis is the percent of obsolete requests fulfilled. Vertical axis is the percent of useful requests completed. Each point describes a simulated policy and fixed grant lifetime.</desc>
+<rect width="760" height="455" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#172d40">
+<text x="22" y="26" font-size="21" font-weight="bold">Can a fixed grant lifetime serve both kinds of request?</text>
+<text x="22" y="48" font-size="13">Illustrative replay only. Queue delays and requests are simulated. SST was not run.</text>
+<path d="M 92.0 82 V 370 M 92 370.0 H 511" fill="none" stroke="#dbe2e5"/>
+<text x="92.0" y="390" text-anchor="middle" font-size="12">0</text>
+<text x="81" y="374.0" text-anchor="end" font-size="12">0</text>
+<path d="M 196.75 82 V 370 M 92 298.0 H 511" fill="none" stroke="#dbe2e5"/>
+<text x="196.75" y="390" text-anchor="middle" font-size="12">25</text>
+<text x="81" y="302.0" text-anchor="end" font-size="12">25</text>
+<path d="M 301.5 82 V 370 M 92 226.0 H 511" fill="none" stroke="#dbe2e5"/>
+<text x="301.5" y="390" text-anchor="middle" font-size="12">50</text>
+<text x="81" y="230.0" text-anchor="end" font-size="12">50</text>
+<path d="M 406.25 82 V 370 M 92 154.0 H 511" fill="none" stroke="#dbe2e5"/>
+<text x="406.25" y="390" text-anchor="middle" font-size="12">75</text>
+<text x="81" y="158.0" text-anchor="end" font-size="12">75</text>
+<path d="M 511.0 82 V 370 M 92 82.0 H 511" fill="none" stroke="#dbe2e5"/>
+<text x="511.0" y="390" text-anchor="middle" font-size="12">100</text>
+<text x="81" y="86.0" text-anchor="end" font-size="12">100</text>
+<text x="301.5" y="418" text-anchor="middle" font-size="14">Obsolete requests fulfilled (%)</text>
+<text x="0" y="0" transform="translate(23,226.0) rotate(-90)" text-anchor="middle" font-size="14">Useful requests completed (%)</text>
+<circle cx="539" cy="96" r="5" fill="#007f78"/>
+<text x="551" y="100" font-size="13">Session model</text>
+<circle cx="539" cy="131" r="5" fill="#4266a1"/>
+<text x="551" y="135" font-size="13">Role and expiration</text>
+<circle cx="539" cy="166" r="5" fill="#b24b18"/>
+<text x="551" y="170" font-size="13">Role, expiration, and incident</text>
+<text x="132" y="223" font-size="15">No rate pair with two nonempty cohorts</text>
+<text x="22" y="443" font-size="12">Each point uses the same workload. Hover over a point for its grant lifetime.</text>
+</g></svg>

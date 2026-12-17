@@ -1,0 +1,60 @@
+[
+  {
+    "phase": "before grant",
+    "observed": "fresh key request denied",
+    "auth_alert": 1
+  },
+  {
+    "phase": "grant",
+    "observed": "DelegationGrant",
+    "requested_policy_ms": 3600000,
+    "policy_expires_ms": 1796805241595,
+    "grant_request_started_ms": 1796801641591,
+    "grant_reply_ms": 1796801641615,
+    "policy_key_absolute_text": "20*min",
+    "policy_key_relative_text": "20*min",
+    "ack_numeric_absolute": 0,
+    "ack_numeric_relative": 0
+  },
+  {
+    "phase": "grant active",
+    "observed": "fresh key issued",
+    "key_relative_ms": 1200000,
+    "key_absolute_remaining_ms": 1199988
+  },
+  {
+    "phase": "grant active",
+    "observed": "recording request fulfilled",
+    "result": {
+      "session": "1",
+      "fixed": "1",
+      "any": "1",
+      "incident": "1",
+      "cancel": "1"
+    }
+  },
+  {
+    "phase": "withdraw",
+    "observed": "DelegationRevoke"
+  },
+  {
+    "phase": "after withdrawal",
+    "observed": "fresh key request denied",
+    "auth_alert": 1
+  },
+  {
+    "phase": "after withdrawal",
+    "observed": "existing authenticated channel acknowledged liveness"
+  },
+  {
+    "phase": "after local delivery",
+    "observed": "pending request released",
+    "result": {
+      "session": "1",
+      "fixed": "0",
+      "any": "0",
+      "incident": "0",
+      "cancel": "0"
+    }
+  }
+]

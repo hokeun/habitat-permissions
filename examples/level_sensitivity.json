@@ -1,0 +1,24 @@
+{
+  "signal": "level",
+  "history_s": 3600,
+  "min_history_samples": 9,
+  "open_ppm": 3200,
+  "close_ppm": 2900,
+  "max_gap_s": 600,
+  "issue_every_s": 900,
+  "queue_s": [
+    0,
+    30,
+    300,
+    900,
+    3600
+  ],
+  "grant_lifetimes_s": [
+    120,
+    600,
+    1800,
+    7200,
+    43200
+  ],
+  "session_lifetime_s": 86400
+}

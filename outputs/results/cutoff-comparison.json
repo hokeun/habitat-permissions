@@ -1,0 +1,195 @@
+{
+  "run_id": "sst-20261209T073400307144Z",
+  "missions": {
+    "RR-1": {
+      "age_overlap_pairs": 2317,
+      "all_pairs": 26300,
+      "equal_age_pairs": 735,
+      "shortest_obsolete": [
+        900,
+        "RR-1/1/0/145200/900"
+      ],
+      "longest_useful": [
+        3900,
+        "RR-1/0/5/137700/300"
+      ],
+      "full": {
+        "ttl_s": 3901,
+        "useful": 263,
+        "obsolete_by_policy": {
+          "session": 100,
+          "fixed": 50,
+          "any": 2,
+          "incident": 0,
+          "cancel": 0
+        }
+      },
+      "matched": {
+        "ttl_s": 3901,
+        "useful": 263,
+        "obsolete_by_policy": {
+          "session": 100,
+          "fixed": 50,
+          "any": 2,
+          "incident": 0,
+          "cancel": 0
+        }
+      },
+      "useful_with_zero_obsolete": 72
+    },
+    "RR-3": {
+      "age_overlap_pairs": 4222,
+      "all_pairs": 26600,
+      "equal_age_pairs": 1006,
+      "shortest_obsolete": [
+        900,
+        "RR-3/0/10/249900/900"
+      ],
+      "longest_useful": [
+        6600,
+        "RR-3/0/2/124200/300"
+      ],
+      "full": {
+        "ttl_s": 6601,
+        "useful": 280,
+        "obsolete_by_policy": {
+          "session": 95,
+          "fixed": 84,
+          "any": 6,
+          "incident": 0,
+          "cancel": 0
+        }
+      },
+      "matched": {
+        "ttl_s": 3901,
+        "useful": 256,
+        "obsolete_by_policy": {
+          "session": 95,
+          "fixed": 42,
+          "any": 0,
+          "incident": 0,
+          "cancel": 0
+        }
+      },
+      "useful_with_zero_obsolete": 69
+    },
+    "RR-5": {
+      "age_overlap_pairs": 0,
+      "all_pairs": 0,
+      "equal_age_pairs": 0,
+      "shortest_obsolete": null,
+      "longest_useful": null,
+      "full": null,
+      "matched": null,
+      "useful_with_zero_obsolete": null
+    },
+    "RR-6": {
+      "age_overlap_pairs": 0,
+      "all_pairs": 75,
+      "equal_age_pairs": 0,
+      "shortest_obsolete": [
+        3600,
+        "RR-6/0/0/402600/3600"
+      ],
+      "longest_useful": [
+        3000,
+        "RR-6/0/0/405300/300"
+      ],
+      "full": {
+        "ttl_s": 3001,
+        "useful": 15,
+        "obsolete_by_policy": {
+          "session": 5,
+          "fixed": 0,
+          "any": 0,
+          "incident": 0,
+          "cancel": 0
+        }
+      },
+      "matched": {
+        "ttl_s": 3001,
+        "useful": 15,
+        "obsolete_by_policy": {
+          "session": 5,
+          "fixed": 0,
+          "any": 0,
+          "incident": 0,
+          "cancel": 0
+        }
+      },
+      "useful_with_zero_obsolete": 15
+    },
+    "RR-7": {
+      "age_overlap_pairs": 3740,
+      "all_pairs": 25576,
+      "equal_age_pairs": 786,
+      "shortest_obsolete": [
+        900,
+        "RR-7/1/8/326400/900"
+      ],
+      "longest_useful": [
+        7500,
+        "RR-7/1/10/402300/300"
+      ],
+      "full": {
+        "ttl_s": 7501,
+        "useful": 278,
+        "obsolete_by_policy": {
+          "session": 92,
+          "fixed": 85,
+          "any": 0,
+          "incident": 0,
+          "cancel": 0
+        }
+      },
+      "matched": {
+        "ttl_s": 3901,
+        "useful": 249,
+        "obsolete_by_policy": {
+          "session": 92,
+          "fixed": 39,
+          "any": 0,
+          "incident": 0,
+          "cancel": 0
+        }
+      },
+      "useful_with_zero_obsolete": 60
+    },
+    "RR-9": {
+      "age_overlap_pairs": 2213,
+      "all_pairs": 11076,
+      "equal_age_pairs": 400,
+      "shortest_obsolete": [
+        1800,
+        "RR-9/0/10/456900/900"
+      ],
+      "longest_useful": [
+        9300,
+        "RR-9/0/4/217500/300"
+      ],
+      "full": {
+        "ttl_s": 9301,
+        "useful": 213,
+        "obsolete_by_policy": {
+          "session": 52,
+          "fixed": 47,
+          "any": 0,
+          "incident": 0,
+          "cancel": 0
+        }
+      },
+      "matched": {
+        "ttl_s": 3901,
+        "useful": 168,
+        "obsolete_by_policy": {
+          "session": 52,
+          "fixed": 15,
+          "any": 0,
+          "incident": 0,
+          "cancel": 0
+        }
+      },
+      "useful_with_zero_obsolete": 84
+    }
+  }
+}

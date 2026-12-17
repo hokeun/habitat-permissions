@@ -1,0 +1,47 @@
+{
+  "origin": "Public 2020 GeneLab visualization prototype maintained by Samhita Vasu",
+  "repository": "https://github.com/SamhitaVasu/NASAGenelabEnvironmentalDataApp",
+  "revision": "cec613aeae217a516214a052e2fe9a11a16053d1",
+  "official_comparison": "https://visualization.osdr.nasa.gov/eda/",
+  "extraction": "Select time in UTC [start,end) and project the original ISS CO2 column. Preserve measured values. No interpolation.",
+  "windows": [
+    {
+      "mission": "RR-1",
+      "file": "RR-1_cabin_co2.csv",
+      "rows": 2013,
+      "sha256": "8652333d6614ac2f52fe3721d06fc9b51329cfd63253d75a0292cd9aab9554d7",
+      "source_url": "https://raw.githubusercontent.com/SamhitaVasu/NASAGenelabEnvironmentalDataApp/cec613aeae217a516214a052e2fe9a11a16053d1/RR1_CSV.csv",
+      "source_sha256": "3b70faac737990c1cbd099f4a44e43188b7684feaa6434150a617cfdd157bf19",
+      "source_column": "CO2_ppm_ISS",
+      "source_time": "Controller_Time_GMT",
+      "unit": "ppm",
+      "start_utc_inclusive": "2014-10-05T00:00:00Z",
+      "end_utc_exclusive": "2014-10-12T00:00:00Z",
+      "first_sample_utc": "2014-10-05T00:01:00Z",
+      "last_sample_utc": "2014-10-11T23:55:00Z",
+      "missing_co2_rows_omitted": 0,
+      "median_interval_s": 300.0,
+      "max_interval_s": 1200.0,
+      "gaps_above_median": 2
+    },
+    {
+      "mission": "RR-3",
+      "file": "RR-3_cabin_co2.csv",
+      "rows": 2016,
+      "sha256": "da64259953abc97ece5763848d6e12c15f53ace522615adf01d5786b265e4378",
+      "source_url": "https://raw.githubusercontent.com/SamhitaVasu/NASAGenelabEnvironmentalDataApp/cec613aeae217a516214a052e2fe9a11a16053d1/RR3_CSV.csv",
+      "source_sha256": "2b4ab977be823c0413e42f0b77c2ab2545c5f3d8ddbc9b33d07074ecb484b1d5",
+      "source_column": "CO2_ppm_ISS",
+      "source_time": "Controller_Time_GMT",
+      "unit": "ppm",
+      "start_utc_inclusive": "2016-04-20T00:00:00Z",
+      "end_utc_exclusive": "2016-04-27T00:00:00Z",
+      "first_sample_utc": "2016-04-20T00:04:00Z",
+      "last_sample_utc": "2016-04-26T23:59:00Z",
+      "missing_co2_rows_omitted": 0,
+      "median_interval_s": 300.0,
+      "max_interval_s": 420.0,
+      "gaps_above_median": 2
+    }
+  ]
+}

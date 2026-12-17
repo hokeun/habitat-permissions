@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "mission": "RR-9",
+    "scenario": "level",
+    "origin_unix_s": 1535500980,
+    "segments": 1,
+    "complete": 0,
+    "omitted": 0,
+    "requests": 0,
+    "trace_sha256": "acb085328f5bc50f1b50b70d5a21f53ee3895bdbd9c02d7d1fbbd2077c14bc19",
+    "ttls": [
+      1,
+      120,
+      600,
+      1800,
+      3901,
+      7200,
+      43200,
+      86400
+    ]
+  },
+  "events": [
+    {
+      "t": 0,
+      "kind": "reset_alarm"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "designation": "Exploratory extension specified after examining the four original windows",
+  "selection": "Next two numbered RR missions after RR-6 with a time array in the official Data Tables payload (RR-7 and RR-9). Begin 15 calendar days after the first timestamp's UTC date, use the next seven full dates, and retain each window regardless of its CO2 values. The RR-1 design, lifetime, scenarios, and reporting criteria are unchanged.",
+  "windows": {
+    "RR-7": ["2018-07-14", "2018-07-21"],
+    "RR-9": ["2018-08-29", "2018-09-05"]
+  }
+}

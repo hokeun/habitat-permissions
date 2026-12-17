@@ -1,0 +1,31 @@
+{
+  "run_id": "sst-20261209T073400307144Z",
+  "upstream": "3c3c7f71b42cc21138427ff92c8132f891a31273",
+  "design_sha256": "ed8cc366e9975bb84dfd4737ca9ad0d9dffd72cd1936fee4c368de1753c9c6ad",
+  "code": {
+    "data/design-lock.json": "ed8cc366e9975bb84dfd4737ca9ad0d9dffd72cd1936fee4c368de1753c9c6ad",
+    "examples/extension.json": "d659022d04aae93509d7789f7272469ce8fb3db2c06d7c9f0b2ea4d0d4f0885b",
+    "examples/study.json": "bd7db63ffef4feadbc7f29cb6d64a26d663af1414ad35f1ca9fbc669a4027abd",
+    "service/driver.js": "f3f83f5274d6788c186b432876acff34a0222155b5ed62b7b714dc04059ad219",
+    "service/recorder.js": "ef7d70efb84381d93384430447d10f1ae29e997bffb46792796e4c6643263992",
+    "service/server.js": "036c711fd67daab75e3ea6960ca29d486879f2f77a7a6a60a586cc19ad0b2885",
+    "service/sst.js": "df97f0c2031d316c0cf903d31c25a5aaf1379f74273ace67cb5aaed7eed8722f",
+    "tools/eda_records.py": "0f273462dc0b6fe867f94adf1a3d1edc83dedf457549e3a3e902ac7f97708855",
+    "tools/live_study.py": "23ab91d25c9dff372dfad78e6aecc25e1d88890c4131bdf7f98da90eee09c876",
+    "tools/local-env.sh": "a405c48375da19686fce55b81fd2ae564657634a4b606266d0cb8197e2a9fb8d",
+    "tools/pilot_replay.py": "178c0779f3b12d28f2e901cd094960bd261bb51e8a2d8af9ebd65ae46c600549",
+    "tools/plot_tradeoff.py": "5e75024e59cf4748f07aa6b8440de1d59042d21c45f72106ea6db2721040453b",
+    "tools/prepare_traces.py": "dc5c38fa59ba8e3eb49d7c645ee7f058c13c3a92ccb0a51dfc228705e2f59d48",
+    "tools/reference_model.py": "79745c5b4561ca24e4cce4340d367f27e17cbae0acf88d8712d5eb57cc568370",
+    "tools/sst_smoke.sh": "ab511d172e2339f54eed34b1245035f6434f4f30732288b2824c229fcf99339a",
+    "tools/workload.py": "a77d140758bdd785f97c61a97ab724b36e2409a6ed49aec5e88cd5bffceefdd5"
+  },
+  "files": {
+    "decisions.jsonl.gz": "5b16a6cc6c7711567690a56ad1140bf2d5d9999547591c0105e6e75381a6cac1",
+    "environment.json": "1610f0686050128826f5cb21ae25ff3f7f17930bdd9679c1b85717363caa8d2e",
+    "latency.csv": "ee58e668ad74fd173a80e0770f25511f1cb4dc4ef20a646cbb55fd34d422ad57",
+    "lifecycle.json": "58957f10a57c8b3f3d2a33c5d3e45f7af996a2b271a350ce81820c9a0bb62507",
+    "schedules.json": "0f20bc5f77d3043bca50daddf7ee6b7557092b178123a73fa73dfef7fa1bda55",
+    "topology.json": "672e5a4297df8873744239496cb4da94e5a1451afadaf290aba08dc6ebecc982"
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "run_id": "sst-20261209T073400307144Z",
+  "timeline_witness": {
+    "mission": "RR-3",
+    "scenario": "primary",
+    "request_id": "RR-3/0/0/67500/3600",
+    "ttl_s": 6601,
+    "grant_s": 65700,
+    "issueAt": 67500,
+    "closeAt": 68400,
+    "reopenAt": 70500,
+    "releaseAt": 71100
+  },
+  "official_table_check": {
+    "url": "https://visualization.osdr.nasa.gov/eda/data_tables",
+    "page_sha256": "eb5c102fd54f37a124fe166b34f7805301162550780b7c4589bea043c8428a1d",
+    "RR-7": {
+      "common": 2003,
+      "api_only": 0,
+      "table_only": 0,
+      "exact": 618,
+      "different": 1385,
+      "max_difference_ppm": 285.0,
+      "examples": [
+        {
+          "utc": "2018-07-14T00:04:00Z",
+          "api_iss": 3632.0,
+          "table_iss": 3632.0,
+          "table_ground": 3642.0
+        },
+        {
+          "utc": "2018-07-14T00:19:00Z",
+          "api_iss": 3632.0,
+          "table_iss": 3654.0,
+          "table_ground": 3626.0
+        },
+        {
+          "utc": "2018-07-20T23:55:00Z",
+          "api_iss": 3667.0,
+          "table_iss": 3666.0,
+          "table_ground": 3670.0
+        }
+      ]
+    },
+    "alternative_schedule_sha256": "6345836a8eddcb47ed0fa3eecfea55c4ad2660a0c172ae726a257ae45fc389f6"
+  },
+  "short_caption_id": "073400Z",
+  "design": {
+    "design_sha256": "bd7db63ffef4feadbc7f29cb6d64a26d663af1414ad35f1ca9fbc669a4027abd",
+    "development": "RR-1",
+    "input_sha256": "8652333d6614ac2f52fe3721d06fc9b51329cfd63253d75a0292cd9aab9554d7",
+    "criterion": "Shortest positive integer TTL retaining every useful RR-1 primary request. Evaluate at that same TTL on all holdouts. In hindsight enumerate all distinct fixed decisions in each workload.",
+    "ttl_s": 3901,
+    "requests": 363,
+    "held_out": [
+      "RR-3",
+      "RR-5",
+      "RR-6"
+    ],
+    "randomization": "none"
+  },
+  "extension": {
+    "designation": "Exploratory extension specified after examining the four original windows",
+    "selection": "Next two numbered RR missions after RR-6 with a time array in the official Data Tables payload (RR-7 and RR-9). Begin 15 calendar days after the first timestamp's UTC date, use the next seven full dates, and retain each window regardless of its CO2 values. The RR-1 design, lifetime, scenarios, and reporting criteria are unchanged.",
+    "windows": {
+      "RR-7": [
+        "2018-07-14",
+        "2018-07-21"
+      ],
+      "RR-9": [
+        "2018-08-29",
+        "2018-09-05"
+      ]
+    }
+  },
+  "upstream_sst": "3c3c7f71b42cc21138427ff92c8132f891a31273",
+  "code_sha256": {
+    "data/design-lock.json": "ed8cc366e9975bb84dfd4737ca9ad0d9dffd72cd1936fee4c368de1753c9c6ad",
+    "examples/extension.json": "d659022d04aae93509d7789f7272469ce8fb3db2c06d7c9f0b2ea4d0d4f0885b",
+    "examples/study.json": "bd7db63ffef4feadbc7f29cb6d64a26d663af1414ad35f1ca9fbc669a4027abd",
+    "service/driver.js": "f3f83f5274d6788c186b432876acff34a0222155b5ed62b7b714dc04059ad219",
+    "service/recorder.js": "ef7d70efb84381d93384430447d10f1ae29e997bffb46792796e4c6643263992",
+    "service/server.js": "036c711fd67daab75e3ea6960ca29d486879f2f77a7a6a60a586cc19ad0b2885",
+    "service/sst.js": "df97f0c2031d316c0cf903d31c25a5aaf1379f74273ace67cb5aaed7eed8722f",
+    "tools/eda_records.py": "0f273462dc0b6fe867f94adf1a3d1edc83dedf457549e3a3e902ac7f97708855",
+    "tools/live_study.py": "23ab91d25c9dff372dfad78e6aecc25e1d88890c4131bdf7f98da90eee09c876",
+    "tools/local-env.sh": "a405c48375da19686fce55b81fd2ae564657634a4b606266d0cb8197e2a9fb8d",
+    "tools/pilot_replay.py": "178c0779f3b12d28f2e901cd094960bd261bb51e8a2d8af9ebd65ae46c600549",
+    "tools/plot_tradeoff.py": "5e75024e59cf4748f07aa6b8440de1d59042d21c45f72106ea6db2721040453b",
+    "tools/prepare_traces.py": "dc5c38fa59ba8e3eb49d7c645ee7f058c13c3a92ccb0a51dfc228705e2f59d48",
+    "tools/reference_model.py": "79745c5b4561ca24e4cce4340d367f27e17cbae0acf88d8712d5eb57cc568370",
+    "tools/sst_smoke.sh": "ab511d172e2339f54eed34b1245035f6434f4f30732288b2824c229fcf99339a",
+    "tools/workload.py": "a77d140758bdd785f97c61a97ab724b36e2409a6ed49aec5e88cd5bffceefdd5",
+    "tools/export_paper.py": "410d7ecc73726e7454de655721f3db2f4534c3acdb48362960a6a34eaa3cd7d3",
+    "tools/summarize.py": "099cb7b3eaa8fee747cbe6d80a34546be8c5d3898663be069818b7f1349ec8b4",
+    "tools/tradeoff.tex": "35b379f3bd7b84c76487951d534c8ba97116703a3e87ecd57bbcec561c50aa1a",
+    "tools/timeline.tex": "750e5d587dcd244e7dcb38efced960d2c2dca1e5eb56b94416d26dd426a0c2a7",
+    "tools/audit_eda_tables.py": "7c3ee099371c3b4ea5a3f92a74febf42470b9305b348c206aadc8217b340b586",
+    "tools/table_replay.js": "16b678d083c1782e8225547a5cc9daee45ccce18a982b4515ef4d09ed1c798f8"
+  },
+  "data_manifests": {
+    "data/pilot/manifest.json": "305c0df50f48202fbdfafe87f0a66592906cd9d239282ed79c9e4ed2392565f2",
+    "data/eda/manifest.json": "7937059f4ba5cfad545cbce9c0e647aae7668b15e6c016e7e96de561c3bd2207"
+  },
+  "inputs": [
+    {
+      "mission": "RR-1",
+      "url": "https://visualization.osdr.nasa.gov/eda/api/missions/RR-1/co2/iss/?start=2014-10-05T00:00:00Z&end=2014-10-12T00:00:00Z",
+      "raw_sha256": "6e3d461ba59c6be96e70003fa0d63245e6c5ae1905d772fe10c36c4cc1b623a8",
+      "normalized_sha256": "d25d6dad816119c7222ad9b7da36487c2c67f3d37be5f16ea20cb479670c5fa0",
+      "utc_interval": [
+        "2014-10-05T00:00:00Z",
+        "2014-10-12T00:00:00Z"
+      ]
+    },
+    {
+      "mission": "RR-3",
+      "url": "https://visualization.osdr.nasa.gov/eda/api/missions/RR-3/co2/iss/?start=2016-04-20T00:00:00Z&end=2016-04-27T00:00:00Z",
+      "raw_sha256": "9311efe66add341fb5f8088f3ad41d5dd367405a828ab737933ccbbea2f8b492",
+      "normalized_sha256": "1ca055d0b9011199140f6e2b9f8ae2c5b0ea24a0c592131b4b5da950c01592e7",
+      "utc_interval": [
+        "2016-04-20T00:00:00Z",
+        "2016-04-27T00:00:00Z"
+      ]
+    },
+    {
+      "mission": "RR-5",
+      "url": "https://visualization.osdr.nasa.gov/eda/api/missions/RR-5/co2/iss/?start=2017-06-02T00:00:00Z&end=2017-06-09T00:00:00Z",
+      "raw_sha256": "671c908a1eae313817a5bd4aa21fb420f981809ba0e0512ce18b7f4528801855",
+      "normalized_sha256": "895e72ea7ddca3c7edcac8ed0111808dc6a4bb19804913dde1ff45db4b336ab3",
+      "utc_interval": [
+        "2017-06-02T00:00:00Z",
+        "2017-06-09T00:00:00Z"
+      ]
+    },
+    {
+      "mission": "RR-6",
+      "url": "https://visualization.osdr.nasa.gov/eda/api/missions/RR-6/co2/iss/?start=2017-12-07T00:00:00Z&end=2017-12-14T00:00:00Z",
+      "raw_sha256": "7d86646b59d527260882a921059a6aeb621ea98cf5a8deca91a0e9552cfee2e6",
+      "normalized_sha256": "35ab53f2a2a11aa60c1514ac50824eff4dd54ddf95dfe0ab1482ef396c450a30",
+      "utc_interval": [
+        "2017-12-07T00:00:00Z",
+        "2017-12-14T00:00:00Z"
+      ]
+    },
+    {
+      "mission": "RR-7",
+      "url": "https://visualization.osdr.nasa.gov/eda/api/missions/RR-7/co2/iss/?start=2018-07-14T00:00:00Z&end=2018-07-21T00:00:00Z",
+      "raw_sha256": "9317102c053e9332366f9ed7ceae2ba0ee047b3fc67fd38464009cb1ca189922",
+      "normalized_sha256": "bddd291d408fcdb0d63c229fe9f94f5284d44bf2b52ca9cb636352dc9ccb1614",
+      "utc_interval": [
+        "2018-07-14T00:00:00Z",
+        "2018-07-21T00:00:00Z"
+      ]
+    },
+    {
+      "mission": "RR-9",
+      "url": "https://visualization.osdr.nasa.gov/eda/api/missions/RR-9/co2/iss/?start=2018-08-29T00:00:00Z&end=2018-09-05T00:00:00Z",
+      "raw_sha256": "21dd6e4d25c77d3adc71b65de809a9501ef692d408bba5a06c83449d196ec7b1",
+      "normalized_sha256": "acb085328f5bc50f1b50b70d5a21f53ee3895bdbd9c02d7d1fbbd2077c14bc19",
+      "utc_interval": [
+        "2018-08-29T00:00:00Z",
+        "2018-09-05T00:00:00Z"
+      ]
+    }
+  ],
+  "raw_capture": {
+    "manifest_sha256": "c10d37e092ede211382b28e05f6f84e6840c8c860ea4ad64d79887d1cbec2b49",
+    "decisions.jsonl.gz": "5b16a6cc6c7711567690a56ad1140bf2d5d9999547591c0105e6e75381a6cac1",
+    "environment.json": "1610f0686050128826f5cb21ae25ff3f7f17930bdd9679c1b85717363caa8d2e",
+    "latency.csv": "ee58e668ad74fd173a80e0770f25511f1cb4dc4ef20a646cbb55fd34d422ad57",
+    "lifecycle.json": "58957f10a57c8b3f3d2a33c5d3e45f7af996a2b271a350ce81820c9a0bb62507",
+    "schedules.json": "0f20bc5f77d3043bca50daddf7ee6b7557092b178123a73fa73dfef7fa1bda55",
+    "topology.json": "672e5a4297df8873744239496cb4da94e5a1451afadaf290aba08dc6ebecc982"
+  },
+  "summary_sha256": {
+    "by-incident.csv": "32473415481200c79f37711dfbb491299d696e07fa1541fe4b7681da2aa5db11",
+    "by-queue.csv": "d0f83a1302dc860354d371676230f62384d06c503d1bd549413469dbc4e66a9a",
+    "counts.csv": "1f3925aa03dae1de5a74cdfdfc7b43ff184869153c63de20e6f36b92dbf8568b",
+    "cutoff-comparison.json": "c9cea4b8979424578c120ac2aca19858bbf38fe528f0dcf98987e9ce5bc6edd5",
+    "eda-table-check.json": "425f7032a9aab87f1d9af24f1aabb0f02a67f0cd5a0171a046c9bc2a32f5535c",
+    "latency.csv": "550dc81cff85b18a37d62b82135517cf82e906ff3ee2c025fe53e45415df252d",
+    "periods.csv": "f0f045bc1a9b03c24ba96b561e0e21b417f539d56b34d251c50b59ab9a7b238f"
+  },
+  "products_sha256": {
+    "space_values.tex": "b8823c40e4df75e54aedfc9014c2950fbe11ddf3f571896598db162e6bdbace0",
+    "primary.tex": "313626941ae8fadd958c886482743649bffe1ab2d05f349219418415661cc5af",
+    "lifetimes.tex": "ea9d2b6c699a16df1f6890564107b70ebeb333c953e14fcd07de7fed890c7750",
+    "sensitivity.tex": "1ee6079aaa9bb2b9e258c7985fd3793cc4ebd8a50e9a6c1764abc470bd8fbe62",
+    "latency.tex": "788bf707e5e50bb80a28e09e356b63ba4c59a20a3d8c9ffa56d741d5e540443a",
+    "space_results.tex": "d1402fa49a2ac097bedb0eb1a7044b0165923254f43247dbc80ae952aee025f4",
+    "tradeoff.pdf": "8b965fd021e87f3c6f80fa884c02d16657f94fb595ac968edb93a1e15c62518a",
+    "timeline.pdf": "d8a247777f2493bed2a3123d61ebc468ce79f7d5f95dcced070b3213db4934bf"
+  }
+}

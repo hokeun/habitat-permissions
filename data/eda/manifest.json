@@ -1,0 +1,185 @@
+{
+  "provider": "NASA OSDR Environmental Data App",
+  "reference": "https://visualization.osdr.nasa.gov/eda/api_reference",
+  "units": "ppm; ISS CO2 only",
+  "timestamp": "API ISO 8601 UTC; Data Tables Controller_Time_GMT",
+  "selection": "RR-1 and RR-3 match the kit windows. RR-5 and RR-6 use the first seven full UTC dates after the first table observation. RR-4 had no time array in the Data Tables payload.",
+  "retrieved_utc_date": "2026-12-09",
+  "windows": [
+    {
+      "mission": "RR-1",
+      "url": "https://visualization.osdr.nasa.gov/eda/api/missions/RR-1/co2/iss/?start=2014-10-05T00:00:00Z&end=2014-10-12T00:00:00Z",
+      "raw": "data/eda/raw/RR-1.json",
+      "raw_sha256": "6e3d461ba59c6be96e70003fa0d63245e6c5ae1905d772fe10c36c4cc1b623a8",
+      "normalized": "data/eda/RR-1_cabin_co2.csv",
+      "normalized_sha256": "d25d6dad816119c7222ad9b7da36487c2c67f3d37be5f16ea20cb479670c5fa0",
+      "utc_interval": [
+        "2014-10-05T00:00:00Z",
+        "2014-10-12T00:00:00Z"
+      ],
+      "first": "2014-10-05T00:01:00Z",
+      "last": "2014-10-11T23:55:00Z",
+      "rows": 2013,
+      "missing": 0,
+      "outside_half_open": 1,
+      "median_interval_s": 300.0,
+      "max_interval_s": 1200.0,
+      "gaps_over_600_s": 1,
+      "unique_ppm": 639,
+      "archival_comparison": {
+        "common": 2013,
+        "archive_only": 0,
+        "official_only": 0,
+        "exact_ppm": 2013,
+        "max_abs_diff_ppm": 0.0,
+        "examples": [
+          [
+            "2014-10-05T00:01:00Z",
+            3909.0,
+            3909.0
+          ],
+          [
+            "2014-10-08T12:05:00Z",
+            2902.0,
+            2902.0
+          ],
+          [
+            "2014-10-11T23:55:00Z",
+            2437.0,
+            2437.0
+          ]
+        ]
+      }
+    },
+    {
+      "mission": "RR-3",
+      "url": "https://visualization.osdr.nasa.gov/eda/api/missions/RR-3/co2/iss/?start=2016-04-20T00:00:00Z&end=2016-04-27T00:00:00Z",
+      "raw": "data/eda/raw/RR-3.json",
+      "raw_sha256": "9311efe66add341fb5f8088f3ad41d5dd367405a828ab737933ccbbea2f8b492",
+      "normalized": "data/eda/RR-3_cabin_co2.csv",
+      "normalized_sha256": "1ca055d0b9011199140f6e2b9f8ae2c5b0ea24a0c592131b4b5da950c01592e7",
+      "utc_interval": [
+        "2016-04-20T00:00:00Z",
+        "2016-04-27T00:00:00Z"
+      ],
+      "first": "2016-04-20T00:04:00Z",
+      "last": "2016-04-26T23:59:00Z",
+      "rows": 2016,
+      "missing": 0,
+      "outside_half_open": 0,
+      "median_interval_s": 300.0,
+      "max_interval_s": 420.0,
+      "gaps_over_600_s": 0,
+      "unique_ppm": 546,
+      "archival_comparison": {
+        "common": 2016,
+        "archive_only": 0,
+        "official_only": 0,
+        "exact_ppm": 2016,
+        "max_abs_diff_ppm": 0.0,
+        "examples": [
+          [
+            "2016-04-20T00:04:00Z",
+            3898.0,
+            3898.0
+          ],
+          [
+            "2016-04-23T12:04:00Z",
+            3539.0,
+            3539.0
+          ],
+          [
+            "2016-04-26T23:59:00Z",
+            3408.0,
+            3408.0
+          ]
+        ]
+      }
+    },
+    {
+      "mission": "RR-5",
+      "url": "https://visualization.osdr.nasa.gov/eda/api/missions/RR-5/co2/iss/?start=2017-06-02T00:00:00Z&end=2017-06-09T00:00:00Z",
+      "raw": "data/eda/raw/RR-5.json",
+      "raw_sha256": "671c908a1eae313817a5bd4aa21fb420f981809ba0e0512ce18b7f4528801855",
+      "normalized": "data/eda/RR-5_cabin_co2.csv",
+      "normalized_sha256": "895e72ea7ddca3c7edcac8ed0111808dc6a4bb19804913dde1ff45db4b336ab3",
+      "utc_interval": [
+        "2017-06-02T00:00:00Z",
+        "2017-06-09T00:00:00Z"
+      ],
+      "first": "2017-06-02T00:00:00Z",
+      "last": "2017-06-08T23:55:00Z",
+      "rows": 2016,
+      "missing": 0,
+      "outside_half_open": 1,
+      "median_interval_s": 300.0,
+      "max_interval_s": 480.0,
+      "gaps_over_600_s": 0,
+      "unique_ppm": 1
+    },
+    {
+      "mission": "RR-6",
+      "url": "https://visualization.osdr.nasa.gov/eda/api/missions/RR-6/co2/iss/?start=2017-12-07T00:00:00Z&end=2017-12-14T00:00:00Z",
+      "raw": "data/eda/raw/RR-6.json",
+      "raw_sha256": "7d86646b59d527260882a921059a6aeb621ea98cf5a8deca91a0e9552cfee2e6",
+      "normalized": "data/eda/RR-6_cabin_co2.csv",
+      "normalized_sha256": "35ab53f2a2a11aa60c1514ac50824eff4dd54ddf95dfe0ab1482ef396c450a30",
+      "utc_interval": [
+        "2017-12-07T00:00:00Z",
+        "2017-12-14T00:00:00Z"
+      ],
+      "first": "2017-12-07T00:01:00Z",
+      "last": "2017-12-13T23:56:00Z",
+      "rows": 2016,
+      "missing": 0,
+      "outside_half_open": 0,
+      "median_interval_s": 300.0,
+      "max_interval_s": 420.0,
+      "gaps_over_600_s": 0,
+      "unique_ppm": 2
+    },
+    {
+      "mission": "RR-7",
+      "url": "https://visualization.osdr.nasa.gov/eda/api/missions/RR-7/co2/iss/?start=2018-07-14T00:00:00Z&end=2018-07-21T00:00:00Z",
+      "raw": "data/eda/raw/RR-7.json",
+      "raw_sha256": "9317102c053e9332366f9ed7ceae2ba0ee047b3fc67fd38464009cb1ca189922",
+      "normalized": "data/eda/RR-7_cabin_co2.csv",
+      "normalized_sha256": "bddd291d408fcdb0d63c229fe9f94f5284d44bf2b52ca9cb636352dc9ccb1614",
+      "utc_interval": [
+        "2018-07-14T00:00:00Z",
+        "2018-07-21T00:00:00Z"
+      ],
+      "first": "2018-07-14T00:04:00Z",
+      "last": "2018-07-20T23:55:00Z",
+      "rows": 2003,
+      "missing": 2003,
+      "outside_half_open": 2,
+      "median_interval_s": 300.0,
+      "max_interval_s": 4200.0,
+      "gaps_over_600_s": 1,
+      "unique_ppm": 554
+    },
+    {
+      "mission": "RR-9",
+      "url": "https://visualization.osdr.nasa.gov/eda/api/missions/RR-9/co2/iss/?start=2018-08-29T00:00:00Z&end=2018-09-05T00:00:00Z",
+      "raw": "data/eda/raw/RR-9.json",
+      "raw_sha256": "21dd6e4d25c77d3adc71b65de809a9501ef692d408bba5a06c83449d196ec7b1",
+      "normalized": "data/eda/RR-9_cabin_co2.csv",
+      "normalized_sha256": "acb085328f5bc50f1b50b70d5a21f53ee3895bdbd9c02d7d1fbbd2077c14bc19",
+      "utc_interval": [
+        "2018-08-29T00:00:00Z",
+        "2018-09-05T00:00:00Z"
+      ],
+      "first": "2018-08-29T00:03:00Z",
+      "last": "2018-09-04T23:58:00Z",
+      "rows": 2016,
+      "missing": 0,
+      "outside_half_open": 0,
+      "median_interval_s": 300.0,
+      "max_interval_s": 360.0,
+      "gaps_over_600_s": 0,
+      "unique_ppm": 422
+    }
+  ],
+  "extension_selection": "Next two numbered RR missions after RR-6 with a time array in the official Data Tables payload (RR-7 and RR-9). Begin 15 calendar days after the first timestamp's UTC date, use the next seven full dates, and retain each window regardless of its CO2 values. The RR-1 design, lifetime, scenarios, and reporting criteria are unchanged."
+}

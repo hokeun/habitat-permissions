@@ -1,0 +1,172 @@
+[
+  {
+    "t": 65700,
+    "kind": "open",
+    "incident": "RR-3/0/0"
+  },
+  {
+    "t": 68400,
+    "kind": "close",
+    "incident": "RR-3/0/0"
+  },
+  {
+    "t": 70500,
+    "kind": "open",
+    "incident": "RR-3/0/1"
+  },
+  {
+    "t": 74400,
+    "kind": "close",
+    "incident": "RR-3/0/1"
+  },
+  {
+    "t": 117900,
+    "kind": "open",
+    "incident": "RR-3/0/2"
+  },
+  {
+    "t": 126900,
+    "kind": "close",
+    "incident": "RR-3/0/2"
+  },
+  {
+    "t": 140700,
+    "kind": "open",
+    "incident": "RR-3/0/3"
+  },
+  {
+    "t": 156900,
+    "kind": "close",
+    "incident": "RR-3/0/3"
+  },
+  {
+    "t": 159600,
+    "kind": "open",
+    "incident": "RR-3/0/4"
+  },
+  {
+    "t": 161700,
+    "kind": "close",
+    "incident": "RR-3/0/4"
+  },
+  {
+    "t": 211500,
+    "kind": "open",
+    "incident": "RR-3/0/5"
+  },
+  {
+    "t": 214800,
+    "kind": "close",
+    "incident": "RR-3/0/5"
+  },
+  {
+    "t": 219900,
+    "kind": "open",
+    "incident": "RR-3/0/6"
+  },
+  {
+    "t": 222600,
+    "kind": "close",
+    "incident": "RR-3/0/6"
+  },
+  {
+    "t": 236400,
+    "kind": "open",
+    "incident": "RR-3/0/7"
+  },
+  {
+    "t": 238800,
+    "kind": "close",
+    "incident": "RR-3/0/7"
+  },
+  {
+    "t": 247200,
+    "kind": "open",
+    "incident": "RR-3/0/8"
+  },
+  {
+    "t": 251100,
+    "kind": "close",
+    "incident": "RR-3/0/8"
+  },
+  {
+    "t": 287700,
+    "kind": "open",
+    "incident": "RR-3/0/9"
+  },
+  {
+    "t": 306300,
+    "kind": "close",
+    "incident": "RR-3/0/9"
+  },
+  {
+    "t": 322200,
+    "kind": "open",
+    "incident": "RR-3/0/10"
+  },
+  {
+    "t": 325200,
+    "kind": "close",
+    "incident": "RR-3/0/10"
+  },
+  {
+    "t": 390300,
+    "kind": "open",
+    "incident": "RR-3/0/11"
+  },
+  {
+    "t": 394500,
+    "kind": "close",
+    "incident": "RR-3/0/11"
+  },
+  {
+    "t": 401100,
+    "kind": "open",
+    "incident": "RR-3/0/12"
+  },
+  {
+    "t": 404400,
+    "kind": "close",
+    "incident": "RR-3/0/12"
+  },
+  {
+    "t": 406500,
+    "kind": "open",
+    "incident": "RR-3/0/13"
+  },
+  {
+    "t": 408300,
+    "kind": "close",
+    "incident": "RR-3/0/13"
+  },
+  {
+    "t": 411300,
+    "kind": "open",
+    "incident": "RR-3/0/14"
+  },
+  {
+    "t": 413700,
+    "kind": "close",
+    "incident": "RR-3/0/14"
+  },
+  {
+    "t": 493500,
+    "kind": "open",
+    "incident": "RR-3/0/15"
+  },
+  {
+    "t": 500400,
+    "kind": "close",
+    "incident": "RR-3/0/15"
+  },
+  {
+    "t": 569700,
+    "kind": "open",
+    "incident": "RR-3/0/16"
+  },
+  {
+    "t": 596700,
+    "kind": "close",
+    "incident": "RR-3/0/16"
+  }
+]

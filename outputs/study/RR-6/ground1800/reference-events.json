@@ -1,0 +1,12 @@
+[
+  {
+    "t": 402600,
+    "kind": "open",
+    "incident": "RR-6/0/0"
+  },
+  {
+    "t": 406200,
+    "kind": "close",
+    "incident": "RR-6/0/0"
+  }
+]

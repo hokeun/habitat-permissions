@@ -1,0 +1,114 @@
+{
+  "authList": [
+    {
+      "id": 101,
+      "entityHost": "127.0.0.1",
+      "authHost": "127.0.0.1",
+      "tcpPort": 23190,
+      "udpPort": 23192,
+      "authPort": 23191,
+      "callbackPort": 23193,
+      "dbProtectionMethod": 1,
+      "backupEnabled": false,
+      "contextualCallbackEnabled": false
+    }
+  ],
+  "authTrusts": [],
+  "assignments": {
+    "net1.node0": 101,
+    "net1.node1": 101,
+    "net1.resourceA": 101
+  },
+  "entityList": [
+    {
+      "group": "Node1",
+      "name": "net1.node1",
+      "distProtocol": "TCP",
+      "usePermanentDistKey": true,
+      "distKeyValidityPeriod": "365*day",
+      "maxSessionKeysPerRequest": 5,
+      "netName": "net1",
+      "credentialPrefix": "Net1.Node1",
+      "distributionCryptoSpec": {
+        "cipher": "AES-128-CBC",
+        "mac": "SHA256"
+      },
+      "sessionCryptoSpec": {
+        "cipher": "AES-128-CBC",
+        "mac": "SHA256"
+      },
+      "backupToAuthIds": []
+    },
+    {
+      "group": "Node0",
+      "name": "net1.node0",
+      "distProtocol": "TCP",
+      "usePermanentDistKey": true,
+      "distKeyValidityPeriod": "365*day",
+      "maxSessionKeysPerRequest": 5,
+      "netName": "net1",
+      "credentialPrefix": "Net1.Node0",
+      "distributionCryptoSpec": {
+        "cipher": "AES-128-CBC",
+        "mac": "SHA256"
+      },
+      "sessionCryptoSpec": {
+        "cipher": "AES-128-CBC",
+        "mac": "SHA256"
+      },
+      "backupToAuthIds": []
+    },
+    {
+      "group": "ResourceA",
+      "name": "net1.resourceA",
+      "port": 23110,
+      "distProtocol": "TCP",
+      "usePermanentDistKey": true,
+      "distKeyValidityPeriod": "365*day",
+      "maxSessionKeysPerRequest": 30,
+      "netName": "net1",
+      "credentialPrefix": "Net1.ResourceA",
+      "distributionCryptoSpec": {
+        "cipher": "AES-128-CBC",
+        "mac": "SHA256"
+      },
+      "sessionCryptoSpec": {
+        "cipher": "AES-128-CBC",
+        "mac": "SHA256"
+      },
+      "host": "127.0.0.1",
+      "backupToAuthIds": []
+    }
+  ],
+  "filesharingLists": [],
+  "privilegeList": [
+    {
+      "privilegeType": "DelegationGrant",
+      "privilegedGroup": "Node0",
+      "subjectGroup": "Node1",
+      "objectGroup": "ResourceA",
+      "validity": "1*day"
+    },
+    {
+      "privilegeType": "DelegationRevoke",
+      "privilegedGroup": "Node0",
+      "subjectGroup": "Node1",
+      "objectGroup": "ResourceA",
+      "validity": "1*day"
+    }
+  ],
+  "commPolicies": [
+    {
+      "RequestingGroup": "Node0",
+      "TargetType": "Group",
+      "Target": "ResourceA",
+      "MaxNumSessionKeyOwners": 2,
+      "SessionCryptoSpec": "AES-128-CBC:SHA256",
+      "AbsoluteValidity": "1*day",
+      "RelativeValidity": "1*day",
+      "Expiration": "Infinity",
+      "IsDelegated": 0,
+      "Context": null
+    }
+  ]
+}

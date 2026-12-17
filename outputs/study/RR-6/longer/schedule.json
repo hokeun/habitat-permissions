@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "mission": "RR-6",
+    "scenario": "longer",
+    "origin_unix_s": 1512604860,
+    "segments": 1,
+    "complete": 0,
+    "omitted": 0,
+    "requests": 0,
+    "trace_sha256": "35ab53f2a2a11aa60c1514ac50824eff4dd54ddf95dfe0ab1482ef396c450a30",
+    "ttls": [
+      1,
+      120,
+      600,
+      1800,
+      3901,
+      7200,
+      43200,
+      86400
+    ]
+  },
+  "events": [
+    {
+      "t": 0,
+      "kind": "reset_alarm"
+    }
+  ]
+}

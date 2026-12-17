@@ -1,0 +1,6346 @@
+{
+  "meta": {
+    "mission": "RR-7",
+    "scenario": "local900",
+    "origin_unix_s": 1531526640,
+    "segments": 2,
+    "complete": 20,
+    "omitted": 0,
+    "requests": 370,
+    "trace_sha256": "bddd291d408fcdb0d63c229fe9f94f5284d44bf2b52ca9cb636352dc9ccb1614",
+    "ttls": [
+      1,
+      31,
+      120,
+      301,
+      600,
+      901,
+      931,
+      1201,
+      1800,
+      1801,
+      1831,
+      2101,
+      2701,
+      2731,
+      3001,
+      3601,
+      3631,
+      3901,
+      4501,
+      4531,
+      4801,
+      5401,
+      5431,
+      5701,
+      6301,
+      6331,
+      6601,
+      7200,
+      7201,
+      7231,
+      7501,
+      8101,
+      9001,
+      9901,
+      10801,
+      43200,
+      86400
+    ]
+  },
+  "events": [
+    {
+      "t": 0,
+      "kind": "reset_alarm"
+    },
+    {
+      "t": 38400,
+      "kind": "open",
+      "incident": "RR-7/0/0"
+    },
+    {
+      "t": 38400,
+      "kind": "grant",
+      "incident": "RR-7/0/0",
+      "grant": "g/RR-7/0/0",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 38400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/38400/0",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 38400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/38400/30",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 38400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/38400/300",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 38400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/38400/900",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 38400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/38400/3600",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 38400,
+      "kind": "execute",
+      "id": "RR-7/0/0/38400/0"
+    },
+    {
+      "t": 38430,
+      "kind": "execute",
+      "id": "RR-7/0/0/38400/30"
+    },
+    {
+      "t": 38700,
+      "kind": "execute",
+      "id": "RR-7/0/0/38400/300"
+    },
+    {
+      "t": 39300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/39300/0",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 39300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/39300/30",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 39300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/39300/300",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 39300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/39300/900",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 39300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/39300/3600",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 39300,
+      "kind": "execute",
+      "id": "RR-7/0/0/38400/900"
+    },
+    {
+      "t": 39300,
+      "kind": "execute",
+      "id": "RR-7/0/0/39300/0"
+    },
+    {
+      "t": 39330,
+      "kind": "execute",
+      "id": "RR-7/0/0/39300/30"
+    },
+    {
+      "t": 39600,
+      "kind": "execute",
+      "id": "RR-7/0/0/39300/300"
+    },
+    {
+      "t": 40200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/40200/0",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 40200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/40200/30",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 40200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/40200/300",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 40200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/40200/900",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 40200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/40200/3600",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 40200,
+      "kind": "execute",
+      "id": "RR-7/0/0/39300/900"
+    },
+    {
+      "t": 40200,
+      "kind": "execute",
+      "id": "RR-7/0/0/40200/0"
+    },
+    {
+      "t": 40230,
+      "kind": "execute",
+      "id": "RR-7/0/0/40200/30"
+    },
+    {
+      "t": 40500,
+      "kind": "execute",
+      "id": "RR-7/0/0/40200/300"
+    },
+    {
+      "t": 41100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/41100/0",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 41100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/41100/30",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 41100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/41100/300",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 41100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/41100/900",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 41100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/41100/3600",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 41100,
+      "kind": "execute",
+      "id": "RR-7/0/0/40200/900"
+    },
+    {
+      "t": 41100,
+      "kind": "execute",
+      "id": "RR-7/0/0/41100/0"
+    },
+    {
+      "t": 41130,
+      "kind": "execute",
+      "id": "RR-7/0/0/41100/30"
+    },
+    {
+      "t": 41400,
+      "kind": "execute",
+      "id": "RR-7/0/0/41100/300"
+    },
+    {
+      "t": 42000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/42000/0",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 42000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/42000/30",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 42000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/42000/300",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 42000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/42000/900",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 42000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/42000/3600",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 42000,
+      "kind": "execute",
+      "id": "RR-7/0/0/38400/3600"
+    },
+    {
+      "t": 42000,
+      "kind": "execute",
+      "id": "RR-7/0/0/41100/900"
+    },
+    {
+      "t": 42000,
+      "kind": "execute",
+      "id": "RR-7/0/0/42000/0"
+    },
+    {
+      "t": 42030,
+      "kind": "execute",
+      "id": "RR-7/0/0/42000/30"
+    },
+    {
+      "t": 42300,
+      "kind": "execute",
+      "id": "RR-7/0/0/42000/300"
+    },
+    {
+      "t": 42900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/42900/0",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 42900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/42900/30",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 42900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/42900/300",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 42900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/42900/900",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 42900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/42900/3600",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 42900,
+      "kind": "execute",
+      "id": "RR-7/0/0/39300/3600"
+    },
+    {
+      "t": 42900,
+      "kind": "execute",
+      "id": "RR-7/0/0/42000/900"
+    },
+    {
+      "t": 42900,
+      "kind": "execute",
+      "id": "RR-7/0/0/42900/0"
+    },
+    {
+      "t": 42930,
+      "kind": "execute",
+      "id": "RR-7/0/0/42900/30"
+    },
+    {
+      "t": 43200,
+      "kind": "execute",
+      "id": "RR-7/0/0/42900/300"
+    },
+    {
+      "t": 43800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/43800/0",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 43800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/43800/30",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 43800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/43800/300",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 43800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/43800/900",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 43800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/0/43800/3600",
+        "grant": "g/RR-7/0/0",
+        "incident": "RR-7/0/0",
+        "operation": "start-recording"
+      },
+      "session_until": 124800
+    },
+    {
+      "t": 43800,
+      "kind": "execute",
+      "id": "RR-7/0/0/40200/3600"
+    },
+    {
+      "t": 43800,
+      "kind": "execute",
+      "id": "RR-7/0/0/42900/900"
+    },
+    {
+      "t": 43800,
+      "kind": "execute",
+      "id": "RR-7/0/0/43800/0"
+    },
+    {
+      "t": 43830,
+      "kind": "execute",
+      "id": "RR-7/0/0/43800/30"
+    },
+    {
+      "t": 44100,
+      "kind": "execute",
+      "id": "RR-7/0/0/43800/300"
+    },
+    {
+      "t": 44700,
+      "kind": "execute",
+      "id": "RR-7/0/0/41100/3600"
+    },
+    {
+      "t": 44700,
+      "kind": "execute",
+      "id": "RR-7/0/0/43800/900"
+    },
+    {
+      "t": 45000,
+      "kind": "close",
+      "incident": "RR-7/0/0"
+    },
+    {
+      "t": 45600,
+      "kind": "execute",
+      "id": "RR-7/0/0/42000/3600"
+    },
+    {
+      "t": 46500,
+      "kind": "execute",
+      "id": "RR-7/0/0/42900/3600"
+    },
+    {
+      "t": 47400,
+      "kind": "execute",
+      "id": "RR-7/0/0/43800/3600"
+    },
+    {
+      "t": 66900,
+      "kind": "open",
+      "incident": "RR-7/0/1"
+    },
+    {
+      "t": 66900,
+      "kind": "grant",
+      "incident": "RR-7/0/1",
+      "grant": "g/RR-7/0/1",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 66900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/66900/0",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 66900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/66900/30",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 66900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/66900/300",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 66900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/66900/900",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 66900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/66900/3600",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 66900,
+      "kind": "execute",
+      "id": "RR-7/0/1/66900/0"
+    },
+    {
+      "t": 66930,
+      "kind": "execute",
+      "id": "RR-7/0/1/66900/30"
+    },
+    {
+      "t": 67200,
+      "kind": "execute",
+      "id": "RR-7/0/1/66900/300"
+    },
+    {
+      "t": 67800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/67800/0",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 67800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/67800/30",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 67800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/67800/300",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 67800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/67800/900",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 67800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/67800/3600",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 67800,
+      "kind": "execute",
+      "id": "RR-7/0/1/66900/900"
+    },
+    {
+      "t": 67800,
+      "kind": "execute",
+      "id": "RR-7/0/1/67800/0"
+    },
+    {
+      "t": 67830,
+      "kind": "execute",
+      "id": "RR-7/0/1/67800/30"
+    },
+    {
+      "t": 68100,
+      "kind": "execute",
+      "id": "RR-7/0/1/67800/300"
+    },
+    {
+      "t": 68700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/68700/0",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 68700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/68700/30",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 68700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/68700/300",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 68700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/68700/900",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 68700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/0/1/68700/3600",
+        "grant": "g/RR-7/0/1",
+        "incident": "RR-7/0/1",
+        "operation": "start-recording"
+      },
+      "session_until": 153300
+    },
+    {
+      "t": 68700,
+      "kind": "execute",
+      "id": "RR-7/0/1/67800/900"
+    },
+    {
+      "t": 68700,
+      "kind": "execute",
+      "id": "RR-7/0/1/68700/0"
+    },
+    {
+      "t": 68730,
+      "kind": "execute",
+      "id": "RR-7/0/1/68700/30"
+    },
+    {
+      "t": 69000,
+      "kind": "execute",
+      "id": "RR-7/0/1/68700/300"
+    },
+    {
+      "t": 69600,
+      "kind": "execute",
+      "id": "RR-7/0/1/68700/900"
+    },
+    {
+      "t": 70200,
+      "kind": "close",
+      "incident": "RR-7/0/1"
+    },
+    {
+      "t": 70500,
+      "kind": "execute",
+      "id": "RR-7/0/1/66900/3600"
+    },
+    {
+      "t": 71400,
+      "kind": "execute",
+      "id": "RR-7/0/1/67800/3600"
+    },
+    {
+      "t": 72300,
+      "kind": "execute",
+      "id": "RR-7/0/1/68700/3600"
+    },
+    {
+      "t": 77700,
+      "kind": "open",
+      "incident": "RR-7/0/2"
+    },
+    {
+      "t": 83100,
+      "kind": "reset_alarm"
+    },
+    {
+      "t": 100500,
+      "kind": "open",
+      "incident": "RR-7/1/0"
+    },
+    {
+      "t": 100500,
+      "kind": "grant",
+      "incident": "RR-7/1/0",
+      "grant": "g/RR-7/1/0",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 100500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/100500/0",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 100500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/100500/30",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 100500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/100500/300",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 100500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/100500/900",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 100500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/100500/3600",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 100500,
+      "kind": "execute",
+      "id": "RR-7/1/0/100500/0"
+    },
+    {
+      "t": 100530,
+      "kind": "execute",
+      "id": "RR-7/1/0/100500/30"
+    },
+    {
+      "t": 100800,
+      "kind": "execute",
+      "id": "RR-7/1/0/100500/300"
+    },
+    {
+      "t": 101400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/101400/0",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 101400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/101400/30",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 101400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/101400/300",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 101400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/101400/900",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 101400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/101400/3600",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 101400,
+      "kind": "execute",
+      "id": "RR-7/1/0/100500/900"
+    },
+    {
+      "t": 101400,
+      "kind": "execute",
+      "id": "RR-7/1/0/101400/0"
+    },
+    {
+      "t": 101430,
+      "kind": "execute",
+      "id": "RR-7/1/0/101400/30"
+    },
+    {
+      "t": 101700,
+      "kind": "execute",
+      "id": "RR-7/1/0/101400/300"
+    },
+    {
+      "t": 102300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/102300/0",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 102300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/102300/30",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 102300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/102300/300",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 102300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/102300/900",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 102300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/102300/3600",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 102300,
+      "kind": "execute",
+      "id": "RR-7/1/0/101400/900"
+    },
+    {
+      "t": 102300,
+      "kind": "execute",
+      "id": "RR-7/1/0/102300/0"
+    },
+    {
+      "t": 102330,
+      "kind": "execute",
+      "id": "RR-7/1/0/102300/30"
+    },
+    {
+      "t": 102600,
+      "kind": "execute",
+      "id": "RR-7/1/0/102300/300"
+    },
+    {
+      "t": 103200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/103200/0",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 103200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/103200/30",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 103200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/103200/300",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 103200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/103200/900",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 103200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/0/103200/3600",
+        "grant": "g/RR-7/1/0",
+        "incident": "RR-7/1/0",
+        "operation": "start-recording"
+      },
+      "session_until": 186900
+    },
+    {
+      "t": 103200,
+      "kind": "execute",
+      "id": "RR-7/1/0/102300/900"
+    },
+    {
+      "t": 103200,
+      "kind": "execute",
+      "id": "RR-7/1/0/103200/0"
+    },
+    {
+      "t": 103230,
+      "kind": "execute",
+      "id": "RR-7/1/0/103200/30"
+    },
+    {
+      "t": 103500,
+      "kind": "execute",
+      "id": "RR-7/1/0/103200/300"
+    },
+    {
+      "t": 104100,
+      "kind": "execute",
+      "id": "RR-7/1/0/100500/3600"
+    },
+    {
+      "t": 104100,
+      "kind": "execute",
+      "id": "RR-7/1/0/103200/900"
+    },
+    {
+      "t": 104400,
+      "kind": "close",
+      "incident": "RR-7/1/0"
+    },
+    {
+      "t": 105000,
+      "kind": "execute",
+      "id": "RR-7/1/0/101400/3600"
+    },
+    {
+      "t": 105900,
+      "kind": "execute",
+      "id": "RR-7/1/0/102300/3600"
+    },
+    {
+      "t": 106800,
+      "kind": "execute",
+      "id": "RR-7/1/0/103200/3600"
+    },
+    {
+      "t": 118800,
+      "kind": "open",
+      "incident": "RR-7/1/1"
+    },
+    {
+      "t": 118800,
+      "kind": "grant",
+      "incident": "RR-7/1/1",
+      "grant": "g/RR-7/1/1",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 118800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/1/118800/0",
+        "grant": "g/RR-7/1/1",
+        "incident": "RR-7/1/1",
+        "operation": "start-recording"
+      },
+      "session_until": 205200
+    },
+    {
+      "t": 118800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/1/118800/30",
+        "grant": "g/RR-7/1/1",
+        "incident": "RR-7/1/1",
+        "operation": "start-recording"
+      },
+      "session_until": 205200
+    },
+    {
+      "t": 118800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/1/118800/300",
+        "grant": "g/RR-7/1/1",
+        "incident": "RR-7/1/1",
+        "operation": "start-recording"
+      },
+      "session_until": 205200
+    },
+    {
+      "t": 118800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/1/118800/900",
+        "grant": "g/RR-7/1/1",
+        "incident": "RR-7/1/1",
+        "operation": "start-recording"
+      },
+      "session_until": 205200
+    },
+    {
+      "t": 118800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/1/118800/3600",
+        "grant": "g/RR-7/1/1",
+        "incident": "RR-7/1/1",
+        "operation": "start-recording"
+      },
+      "session_until": 205200
+    },
+    {
+      "t": 118800,
+      "kind": "execute",
+      "id": "RR-7/1/1/118800/0"
+    },
+    {
+      "t": 118830,
+      "kind": "execute",
+      "id": "RR-7/1/1/118800/30"
+    },
+    {
+      "t": 119100,
+      "kind": "execute",
+      "id": "RR-7/1/1/118800/300"
+    },
+    {
+      "t": 119700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/1/119700/0",
+        "grant": "g/RR-7/1/1",
+        "incident": "RR-7/1/1",
+        "operation": "start-recording"
+      },
+      "session_until": 205200
+    },
+    {
+      "t": 119700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/1/119700/30",
+        "grant": "g/RR-7/1/1",
+        "incident": "RR-7/1/1",
+        "operation": "start-recording"
+      },
+      "session_until": 205200
+    },
+    {
+      "t": 119700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/1/119700/300",
+        "grant": "g/RR-7/1/1",
+        "incident": "RR-7/1/1",
+        "operation": "start-recording"
+      },
+      "session_until": 205200
+    },
+    {
+      "t": 119700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/1/119700/900",
+        "grant": "g/RR-7/1/1",
+        "incident": "RR-7/1/1",
+        "operation": "start-recording"
+      },
+      "session_until": 205200
+    },
+    {
+      "t": 119700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/1/119700/3600",
+        "grant": "g/RR-7/1/1",
+        "incident": "RR-7/1/1",
+        "operation": "start-recording"
+      },
+      "session_until": 205200
+    },
+    {
+      "t": 119700,
+      "kind": "execute",
+      "id": "RR-7/1/1/118800/900"
+    },
+    {
+      "t": 119700,
+      "kind": "execute",
+      "id": "RR-7/1/1/119700/0"
+    },
+    {
+      "t": 119730,
+      "kind": "execute",
+      "id": "RR-7/1/1/119700/30"
+    },
+    {
+      "t": 120000,
+      "kind": "execute",
+      "id": "RR-7/1/1/119700/300"
+    },
+    {
+      "t": 120600,
+      "kind": "execute",
+      "id": "RR-7/1/1/119700/900"
+    },
+    {
+      "t": 121200,
+      "kind": "close",
+      "incident": "RR-7/1/1"
+    },
+    {
+      "t": 122400,
+      "kind": "execute",
+      "id": "RR-7/1/1/118800/3600"
+    },
+    {
+      "t": 123300,
+      "kind": "execute",
+      "id": "RR-7/1/1/119700/3600"
+    },
+    {
+      "t": 133500,
+      "kind": "open",
+      "incident": "RR-7/1/2"
+    },
+    {
+      "t": 133500,
+      "kind": "grant",
+      "incident": "RR-7/1/2",
+      "grant": "g/RR-7/1/2",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 133500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/2/133500/0",
+        "grant": "g/RR-7/1/2",
+        "incident": "RR-7/1/2",
+        "operation": "start-recording"
+      },
+      "session_until": 219900
+    },
+    {
+      "t": 133500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/2/133500/30",
+        "grant": "g/RR-7/1/2",
+        "incident": "RR-7/1/2",
+        "operation": "start-recording"
+      },
+      "session_until": 219900
+    },
+    {
+      "t": 133500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/2/133500/300",
+        "grant": "g/RR-7/1/2",
+        "incident": "RR-7/1/2",
+        "operation": "start-recording"
+      },
+      "session_until": 219900
+    },
+    {
+      "t": 133500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/2/133500/900",
+        "grant": "g/RR-7/1/2",
+        "incident": "RR-7/1/2",
+        "operation": "start-recording"
+      },
+      "session_until": 219900
+    },
+    {
+      "t": 133500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/2/133500/3600",
+        "grant": "g/RR-7/1/2",
+        "incident": "RR-7/1/2",
+        "operation": "start-recording"
+      },
+      "session_until": 219900
+    },
+    {
+      "t": 133500,
+      "kind": "execute",
+      "id": "RR-7/1/2/133500/0"
+    },
+    {
+      "t": 133530,
+      "kind": "execute",
+      "id": "RR-7/1/2/133500/30"
+    },
+    {
+      "t": 133800,
+      "kind": "execute",
+      "id": "RR-7/1/2/133500/300"
+    },
+    {
+      "t": 134400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/2/134400/0",
+        "grant": "g/RR-7/1/2",
+        "incident": "RR-7/1/2",
+        "operation": "start-recording"
+      },
+      "session_until": 219900
+    },
+    {
+      "t": 134400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/2/134400/30",
+        "grant": "g/RR-7/1/2",
+        "incident": "RR-7/1/2",
+        "operation": "start-recording"
+      },
+      "session_until": 219900
+    },
+    {
+      "t": 134400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/2/134400/300",
+        "grant": "g/RR-7/1/2",
+        "incident": "RR-7/1/2",
+        "operation": "start-recording"
+      },
+      "session_until": 219900
+    },
+    {
+      "t": 134400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/2/134400/900",
+        "grant": "g/RR-7/1/2",
+        "incident": "RR-7/1/2",
+        "operation": "start-recording"
+      },
+      "session_until": 219900
+    },
+    {
+      "t": 134400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/2/134400/3600",
+        "grant": "g/RR-7/1/2",
+        "incident": "RR-7/1/2",
+        "operation": "start-recording"
+      },
+      "session_until": 219900
+    },
+    {
+      "t": 134400,
+      "kind": "execute",
+      "id": "RR-7/1/2/133500/900"
+    },
+    {
+      "t": 134400,
+      "kind": "execute",
+      "id": "RR-7/1/2/134400/0"
+    },
+    {
+      "t": 134430,
+      "kind": "execute",
+      "id": "RR-7/1/2/134400/30"
+    },
+    {
+      "t": 134700,
+      "kind": "execute",
+      "id": "RR-7/1/2/134400/300"
+    },
+    {
+      "t": 135300,
+      "kind": "execute",
+      "id": "RR-7/1/2/134400/900"
+    },
+    {
+      "t": 135900,
+      "kind": "close",
+      "incident": "RR-7/1/2"
+    },
+    {
+      "t": 137100,
+      "kind": "execute",
+      "id": "RR-7/1/2/133500/3600"
+    },
+    {
+      "t": 138000,
+      "kind": "execute",
+      "id": "RR-7/1/2/134400/3600"
+    },
+    {
+      "t": 142800,
+      "kind": "open",
+      "incident": "RR-7/1/3"
+    },
+    {
+      "t": 142800,
+      "kind": "grant",
+      "incident": "RR-7/1/3",
+      "grant": "g/RR-7/1/3",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 142800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/3/142800/0",
+        "grant": "g/RR-7/1/3",
+        "incident": "RR-7/1/3",
+        "operation": "start-recording"
+      },
+      "session_until": 229200
+    },
+    {
+      "t": 142800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/3/142800/30",
+        "grant": "g/RR-7/1/3",
+        "incident": "RR-7/1/3",
+        "operation": "start-recording"
+      },
+      "session_until": 229200
+    },
+    {
+      "t": 142800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/3/142800/300",
+        "grant": "g/RR-7/1/3",
+        "incident": "RR-7/1/3",
+        "operation": "start-recording"
+      },
+      "session_until": 229200
+    },
+    {
+      "t": 142800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/3/142800/900",
+        "grant": "g/RR-7/1/3",
+        "incident": "RR-7/1/3",
+        "operation": "start-recording"
+      },
+      "session_until": 229200
+    },
+    {
+      "t": 142800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/3/142800/3600",
+        "grant": "g/RR-7/1/3",
+        "incident": "RR-7/1/3",
+        "operation": "start-recording"
+      },
+      "session_until": 229200
+    },
+    {
+      "t": 142800,
+      "kind": "execute",
+      "id": "RR-7/1/3/142800/0"
+    },
+    {
+      "t": 142830,
+      "kind": "execute",
+      "id": "RR-7/1/3/142800/30"
+    },
+    {
+      "t": 143100,
+      "kind": "execute",
+      "id": "RR-7/1/3/142800/300"
+    },
+    {
+      "t": 143700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/3/143700/0",
+        "grant": "g/RR-7/1/3",
+        "incident": "RR-7/1/3",
+        "operation": "start-recording"
+      },
+      "session_until": 229200
+    },
+    {
+      "t": 143700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/3/143700/30",
+        "grant": "g/RR-7/1/3",
+        "incident": "RR-7/1/3",
+        "operation": "start-recording"
+      },
+      "session_until": 229200
+    },
+    {
+      "t": 143700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/3/143700/300",
+        "grant": "g/RR-7/1/3",
+        "incident": "RR-7/1/3",
+        "operation": "start-recording"
+      },
+      "session_until": 229200
+    },
+    {
+      "t": 143700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/3/143700/900",
+        "grant": "g/RR-7/1/3",
+        "incident": "RR-7/1/3",
+        "operation": "start-recording"
+      },
+      "session_until": 229200
+    },
+    {
+      "t": 143700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/3/143700/3600",
+        "grant": "g/RR-7/1/3",
+        "incident": "RR-7/1/3",
+        "operation": "start-recording"
+      },
+      "session_until": 229200
+    },
+    {
+      "t": 143700,
+      "kind": "execute",
+      "id": "RR-7/1/3/142800/900"
+    },
+    {
+      "t": 143700,
+      "kind": "execute",
+      "id": "RR-7/1/3/143700/0"
+    },
+    {
+      "t": 143730,
+      "kind": "execute",
+      "id": "RR-7/1/3/143700/30"
+    },
+    {
+      "t": 144000,
+      "kind": "execute",
+      "id": "RR-7/1/3/143700/300"
+    },
+    {
+      "t": 144600,
+      "kind": "execute",
+      "id": "RR-7/1/3/143700/900"
+    },
+    {
+      "t": 144900,
+      "kind": "close",
+      "incident": "RR-7/1/3"
+    },
+    {
+      "t": 146400,
+      "kind": "execute",
+      "id": "RR-7/1/3/142800/3600"
+    },
+    {
+      "t": 147300,
+      "kind": "execute",
+      "id": "RR-7/1/3/143700/3600"
+    },
+    {
+      "t": 150600,
+      "kind": "open",
+      "incident": "RR-7/1/4"
+    },
+    {
+      "t": 150600,
+      "kind": "grant",
+      "incident": "RR-7/1/4",
+      "grant": "g/RR-7/1/4",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 150600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/150600/0",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 150600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/150600/30",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 150600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/150600/300",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 150600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/150600/900",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 150600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/150600/3600",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 150600,
+      "kind": "execute",
+      "id": "RR-7/1/4/150600/0"
+    },
+    {
+      "t": 150630,
+      "kind": "execute",
+      "id": "RR-7/1/4/150600/30"
+    },
+    {
+      "t": 150900,
+      "kind": "execute",
+      "id": "RR-7/1/4/150600/300"
+    },
+    {
+      "t": 151500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/151500/0",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 151500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/151500/30",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 151500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/151500/300",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 151500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/151500/900",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 151500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/151500/3600",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 151500,
+      "kind": "execute",
+      "id": "RR-7/1/4/150600/900"
+    },
+    {
+      "t": 151500,
+      "kind": "execute",
+      "id": "RR-7/1/4/151500/0"
+    },
+    {
+      "t": 151530,
+      "kind": "execute",
+      "id": "RR-7/1/4/151500/30"
+    },
+    {
+      "t": 151800,
+      "kind": "execute",
+      "id": "RR-7/1/4/151500/300"
+    },
+    {
+      "t": 152400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/152400/0",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 152400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/152400/30",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 152400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/152400/300",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 152400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/152400/900",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 152400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/152400/3600",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 152400,
+      "kind": "execute",
+      "id": "RR-7/1/4/151500/900"
+    },
+    {
+      "t": 152400,
+      "kind": "execute",
+      "id": "RR-7/1/4/152400/0"
+    },
+    {
+      "t": 152430,
+      "kind": "execute",
+      "id": "RR-7/1/4/152400/30"
+    },
+    {
+      "t": 152700,
+      "kind": "execute",
+      "id": "RR-7/1/4/152400/300"
+    },
+    {
+      "t": 153300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/153300/0",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 153300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/153300/30",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 153300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/153300/300",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 153300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/153300/900",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 153300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/153300/3600",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 153300,
+      "kind": "execute",
+      "id": "RR-7/1/4/152400/900"
+    },
+    {
+      "t": 153300,
+      "kind": "execute",
+      "id": "RR-7/1/4/153300/0"
+    },
+    {
+      "t": 153330,
+      "kind": "execute",
+      "id": "RR-7/1/4/153300/30"
+    },
+    {
+      "t": 153600,
+      "kind": "execute",
+      "id": "RR-7/1/4/153300/300"
+    },
+    {
+      "t": 154200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/154200/0",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 154200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/154200/30",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 154200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/154200/300",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 154200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/154200/900",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 154200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/4/154200/3600",
+        "grant": "g/RR-7/1/4",
+        "incident": "RR-7/1/4",
+        "operation": "start-recording"
+      },
+      "session_until": 237000
+    },
+    {
+      "t": 154200,
+      "kind": "execute",
+      "id": "RR-7/1/4/150600/3600"
+    },
+    {
+      "t": 154200,
+      "kind": "execute",
+      "id": "RR-7/1/4/153300/900"
+    },
+    {
+      "t": 154200,
+      "kind": "execute",
+      "id": "RR-7/1/4/154200/0"
+    },
+    {
+      "t": 154230,
+      "kind": "execute",
+      "id": "RR-7/1/4/154200/30"
+    },
+    {
+      "t": 154500,
+      "kind": "execute",
+      "id": "RR-7/1/4/154200/300"
+    },
+    {
+      "t": 155100,
+      "kind": "execute",
+      "id": "RR-7/1/4/151500/3600"
+    },
+    {
+      "t": 155100,
+      "kind": "execute",
+      "id": "RR-7/1/4/154200/900"
+    },
+    {
+      "t": 155700,
+      "kind": "close",
+      "incident": "RR-7/1/4"
+    },
+    {
+      "t": 156000,
+      "kind": "execute",
+      "id": "RR-7/1/4/152400/3600"
+    },
+    {
+      "t": 156900,
+      "kind": "execute",
+      "id": "RR-7/1/4/153300/3600"
+    },
+    {
+      "t": 157800,
+      "kind": "execute",
+      "id": "RR-7/1/4/154200/3600"
+    },
+    {
+      "t": 172800,
+      "kind": "open",
+      "incident": "RR-7/1/5"
+    },
+    {
+      "t": 172800,
+      "kind": "grant",
+      "incident": "RR-7/1/5",
+      "grant": "g/RR-7/1/5",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 172800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/172800/0",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 172800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/172800/30",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 172800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/172800/300",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 172800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/172800/900",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 172800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/172800/3600",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 172800,
+      "kind": "execute",
+      "id": "RR-7/1/5/172800/0"
+    },
+    {
+      "t": 172830,
+      "kind": "execute",
+      "id": "RR-7/1/5/172800/30"
+    },
+    {
+      "t": 173100,
+      "kind": "execute",
+      "id": "RR-7/1/5/172800/300"
+    },
+    {
+      "t": 173700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/173700/0",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 173700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/173700/30",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 173700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/173700/300",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 173700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/173700/900",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 173700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/173700/3600",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 173700,
+      "kind": "execute",
+      "id": "RR-7/1/5/172800/900"
+    },
+    {
+      "t": 173700,
+      "kind": "execute",
+      "id": "RR-7/1/5/173700/0"
+    },
+    {
+      "t": 173730,
+      "kind": "execute",
+      "id": "RR-7/1/5/173700/30"
+    },
+    {
+      "t": 174000,
+      "kind": "execute",
+      "id": "RR-7/1/5/173700/300"
+    },
+    {
+      "t": 174600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/174600/0",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 174600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/174600/30",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 174600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/174600/300",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 174600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/174600/900",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 174600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/174600/3600",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 174600,
+      "kind": "execute",
+      "id": "RR-7/1/5/173700/900"
+    },
+    {
+      "t": 174600,
+      "kind": "execute",
+      "id": "RR-7/1/5/174600/0"
+    },
+    {
+      "t": 174630,
+      "kind": "execute",
+      "id": "RR-7/1/5/174600/30"
+    },
+    {
+      "t": 174900,
+      "kind": "execute",
+      "id": "RR-7/1/5/174600/300"
+    },
+    {
+      "t": 175500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/175500/0",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 175500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/175500/30",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 175500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/175500/300",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 175500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/175500/900",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 175500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/5/175500/3600",
+        "grant": "g/RR-7/1/5",
+        "incident": "RR-7/1/5",
+        "operation": "start-recording"
+      },
+      "session_until": 259200
+    },
+    {
+      "t": 175500,
+      "kind": "execute",
+      "id": "RR-7/1/5/174600/900"
+    },
+    {
+      "t": 175500,
+      "kind": "execute",
+      "id": "RR-7/1/5/175500/0"
+    },
+    {
+      "t": 175530,
+      "kind": "execute",
+      "id": "RR-7/1/5/175500/30"
+    },
+    {
+      "t": 175800,
+      "kind": "execute",
+      "id": "RR-7/1/5/175500/300"
+    },
+    {
+      "t": 176400,
+      "kind": "execute",
+      "id": "RR-7/1/5/172800/3600"
+    },
+    {
+      "t": 176400,
+      "kind": "execute",
+      "id": "RR-7/1/5/175500/900"
+    },
+    {
+      "t": 177300,
+      "kind": "close",
+      "incident": "RR-7/1/5"
+    },
+    {
+      "t": 177300,
+      "kind": "execute",
+      "id": "RR-7/1/5/173700/3600"
+    },
+    {
+      "t": 178200,
+      "kind": "execute",
+      "id": "RR-7/1/5/174600/3600"
+    },
+    {
+      "t": 179100,
+      "kind": "execute",
+      "id": "RR-7/1/5/175500/3600"
+    },
+    {
+      "t": 230100,
+      "kind": "open",
+      "incident": "RR-7/1/6"
+    },
+    {
+      "t": 230100,
+      "kind": "grant",
+      "incident": "RR-7/1/6",
+      "grant": "g/RR-7/1/6",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 230100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/6/230100/0",
+        "grant": "g/RR-7/1/6",
+        "incident": "RR-7/1/6",
+        "operation": "start-recording"
+      },
+      "session_until": 316500
+    },
+    {
+      "t": 230100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/6/230100/30",
+        "grant": "g/RR-7/1/6",
+        "incident": "RR-7/1/6",
+        "operation": "start-recording"
+      },
+      "session_until": 316500
+    },
+    {
+      "t": 230100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/6/230100/300",
+        "grant": "g/RR-7/1/6",
+        "incident": "RR-7/1/6",
+        "operation": "start-recording"
+      },
+      "session_until": 316500
+    },
+    {
+      "t": 230100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/6/230100/900",
+        "grant": "g/RR-7/1/6",
+        "incident": "RR-7/1/6",
+        "operation": "start-recording"
+      },
+      "session_until": 316500
+    },
+    {
+      "t": 230100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/6/230100/3600",
+        "grant": "g/RR-7/1/6",
+        "incident": "RR-7/1/6",
+        "operation": "start-recording"
+      },
+      "session_until": 316500
+    },
+    {
+      "t": 230100,
+      "kind": "execute",
+      "id": "RR-7/1/6/230100/0"
+    },
+    {
+      "t": 230130,
+      "kind": "execute",
+      "id": "RR-7/1/6/230100/30"
+    },
+    {
+      "t": 230400,
+      "kind": "execute",
+      "id": "RR-7/1/6/230100/300"
+    },
+    {
+      "t": 231000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/6/231000/0",
+        "grant": "g/RR-7/1/6",
+        "incident": "RR-7/1/6",
+        "operation": "start-recording"
+      },
+      "session_until": 316500
+    },
+    {
+      "t": 231000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/6/231000/30",
+        "grant": "g/RR-7/1/6",
+        "incident": "RR-7/1/6",
+        "operation": "start-recording"
+      },
+      "session_until": 316500
+    },
+    {
+      "t": 231000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/6/231000/300",
+        "grant": "g/RR-7/1/6",
+        "incident": "RR-7/1/6",
+        "operation": "start-recording"
+      },
+      "session_until": 316500
+    },
+    {
+      "t": 231000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/6/231000/900",
+        "grant": "g/RR-7/1/6",
+        "incident": "RR-7/1/6",
+        "operation": "start-recording"
+      },
+      "session_until": 316500
+    },
+    {
+      "t": 231000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/6/231000/3600",
+        "grant": "g/RR-7/1/6",
+        "incident": "RR-7/1/6",
+        "operation": "start-recording"
+      },
+      "session_until": 316500
+    },
+    {
+      "t": 231000,
+      "kind": "execute",
+      "id": "RR-7/1/6/230100/900"
+    },
+    {
+      "t": 231000,
+      "kind": "execute",
+      "id": "RR-7/1/6/231000/0"
+    },
+    {
+      "t": 231030,
+      "kind": "execute",
+      "id": "RR-7/1/6/231000/30"
+    },
+    {
+      "t": 231300,
+      "kind": "execute",
+      "id": "RR-7/1/6/231000/300"
+    },
+    {
+      "t": 231900,
+      "kind": "execute",
+      "id": "RR-7/1/6/231000/900"
+    },
+    {
+      "t": 232500,
+      "kind": "close",
+      "incident": "RR-7/1/6"
+    },
+    {
+      "t": 233700,
+      "kind": "execute",
+      "id": "RR-7/1/6/230100/3600"
+    },
+    {
+      "t": 234600,
+      "kind": "execute",
+      "id": "RR-7/1/6/231000/3600"
+    },
+    {
+      "t": 307200,
+      "kind": "open",
+      "incident": "RR-7/1/7"
+    },
+    {
+      "t": 307200,
+      "kind": "grant",
+      "incident": "RR-7/1/7",
+      "grant": "g/RR-7/1/7",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 307200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/307200/0",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 307200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/307200/30",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 307200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/307200/300",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 307200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/307200/900",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 307200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/307200/3600",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 307200,
+      "kind": "execute",
+      "id": "RR-7/1/7/307200/0"
+    },
+    {
+      "t": 307230,
+      "kind": "execute",
+      "id": "RR-7/1/7/307200/30"
+    },
+    {
+      "t": 307500,
+      "kind": "execute",
+      "id": "RR-7/1/7/307200/300"
+    },
+    {
+      "t": 308100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/308100/0",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 308100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/308100/30",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 308100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/308100/300",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 308100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/308100/900",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 308100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/308100/3600",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 308100,
+      "kind": "execute",
+      "id": "RR-7/1/7/307200/900"
+    },
+    {
+      "t": 308100,
+      "kind": "execute",
+      "id": "RR-7/1/7/308100/0"
+    },
+    {
+      "t": 308130,
+      "kind": "execute",
+      "id": "RR-7/1/7/308100/30"
+    },
+    {
+      "t": 308400,
+      "kind": "execute",
+      "id": "RR-7/1/7/308100/300"
+    },
+    {
+      "t": 309000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/309000/0",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 309000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/309000/30",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 309000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/309000/300",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 309000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/309000/900",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 309000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/309000/3600",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 309000,
+      "kind": "execute",
+      "id": "RR-7/1/7/308100/900"
+    },
+    {
+      "t": 309000,
+      "kind": "execute",
+      "id": "RR-7/1/7/309000/0"
+    },
+    {
+      "t": 309030,
+      "kind": "execute",
+      "id": "RR-7/1/7/309000/30"
+    },
+    {
+      "t": 309300,
+      "kind": "execute",
+      "id": "RR-7/1/7/309000/300"
+    },
+    {
+      "t": 309900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/309900/0",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 309900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/309900/30",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 309900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/309900/300",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 309900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/309900/900",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 309900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/7/309900/3600",
+        "grant": "g/RR-7/1/7",
+        "incident": "RR-7/1/7",
+        "operation": "start-recording"
+      },
+      "session_until": 393600
+    },
+    {
+      "t": 309900,
+      "kind": "execute",
+      "id": "RR-7/1/7/309000/900"
+    },
+    {
+      "t": 309900,
+      "kind": "execute",
+      "id": "RR-7/1/7/309900/0"
+    },
+    {
+      "t": 309930,
+      "kind": "execute",
+      "id": "RR-7/1/7/309900/30"
+    },
+    {
+      "t": 310200,
+      "kind": "execute",
+      "id": "RR-7/1/7/309900/300"
+    },
+    {
+      "t": 310800,
+      "kind": "execute",
+      "id": "RR-7/1/7/307200/3600"
+    },
+    {
+      "t": 310800,
+      "kind": "execute",
+      "id": "RR-7/1/7/309900/900"
+    },
+    {
+      "t": 311100,
+      "kind": "close",
+      "incident": "RR-7/1/7"
+    },
+    {
+      "t": 311700,
+      "kind": "execute",
+      "id": "RR-7/1/7/308100/3600"
+    },
+    {
+      "t": 312600,
+      "kind": "execute",
+      "id": "RR-7/1/7/309000/3600"
+    },
+    {
+      "t": 313500,
+      "kind": "execute",
+      "id": "RR-7/1/7/309900/3600"
+    },
+    {
+      "t": 326400,
+      "kind": "open",
+      "incident": "RR-7/1/8"
+    },
+    {
+      "t": 326400,
+      "kind": "grant",
+      "incident": "RR-7/1/8",
+      "grant": "g/RR-7/1/8",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 326400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/8/326400/0",
+        "grant": "g/RR-7/1/8",
+        "incident": "RR-7/1/8",
+        "operation": "start-recording"
+      },
+      "session_until": 412800
+    },
+    {
+      "t": 326400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/8/326400/30",
+        "grant": "g/RR-7/1/8",
+        "incident": "RR-7/1/8",
+        "operation": "start-recording"
+      },
+      "session_until": 412800
+    },
+    {
+      "t": 326400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/8/326400/300",
+        "grant": "g/RR-7/1/8",
+        "incident": "RR-7/1/8",
+        "operation": "start-recording"
+      },
+      "session_until": 412800
+    },
+    {
+      "t": 326400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/8/326400/900",
+        "grant": "g/RR-7/1/8",
+        "incident": "RR-7/1/8",
+        "operation": "start-recording"
+      },
+      "session_until": 412800
+    },
+    {
+      "t": 326400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/8/326400/3600",
+        "grant": "g/RR-7/1/8",
+        "incident": "RR-7/1/8",
+        "operation": "start-recording"
+      },
+      "session_until": 412800
+    },
+    {
+      "t": 326400,
+      "kind": "execute",
+      "id": "RR-7/1/8/326400/0"
+    },
+    {
+      "t": 326430,
+      "kind": "execute",
+      "id": "RR-7/1/8/326400/30"
+    },
+    {
+      "t": 326700,
+      "kind": "execute",
+      "id": "RR-7/1/8/326400/300"
+    },
+    {
+      "t": 327300,
+      "kind": "execute",
+      "id": "RR-7/1/8/326400/900"
+    },
+    {
+      "t": 328200,
+      "kind": "close",
+      "incident": "RR-7/1/8"
+    },
+    {
+      "t": 330000,
+      "kind": "execute",
+      "id": "RR-7/1/8/326400/3600"
+    },
+    {
+      "t": 342600,
+      "kind": "open",
+      "incident": "RR-7/1/9"
+    },
+    {
+      "t": 342600,
+      "kind": "grant",
+      "incident": "RR-7/1/9",
+      "grant": "g/RR-7/1/9",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 342600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/342600/0",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 342600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/342600/30",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 342600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/342600/300",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 342600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/342600/900",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 342600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/342600/3600",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 342600,
+      "kind": "execute",
+      "id": "RR-7/1/9/342600/0"
+    },
+    {
+      "t": 342630,
+      "kind": "execute",
+      "id": "RR-7/1/9/342600/30"
+    },
+    {
+      "t": 342900,
+      "kind": "execute",
+      "id": "RR-7/1/9/342600/300"
+    },
+    {
+      "t": 343500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/343500/0",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 343500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/343500/30",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 343500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/343500/300",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 343500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/343500/900",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 343500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/343500/3600",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 343500,
+      "kind": "execute",
+      "id": "RR-7/1/9/342600/900"
+    },
+    {
+      "t": 343500,
+      "kind": "execute",
+      "id": "RR-7/1/9/343500/0"
+    },
+    {
+      "t": 343530,
+      "kind": "execute",
+      "id": "RR-7/1/9/343500/30"
+    },
+    {
+      "t": 343800,
+      "kind": "execute",
+      "id": "RR-7/1/9/343500/300"
+    },
+    {
+      "t": 344400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/344400/0",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 344400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/344400/30",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 344400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/344400/300",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 344400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/344400/900",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 344400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/344400/3600",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 344400,
+      "kind": "execute",
+      "id": "RR-7/1/9/343500/900"
+    },
+    {
+      "t": 344400,
+      "kind": "execute",
+      "id": "RR-7/1/9/344400/0"
+    },
+    {
+      "t": 344430,
+      "kind": "execute",
+      "id": "RR-7/1/9/344400/30"
+    },
+    {
+      "t": 344700,
+      "kind": "execute",
+      "id": "RR-7/1/9/344400/300"
+    },
+    {
+      "t": 345300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/345300/0",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 345300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/345300/30",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 345300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/345300/300",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 345300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/345300/900",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 345300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/345300/3600",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 345300,
+      "kind": "execute",
+      "id": "RR-7/1/9/344400/900"
+    },
+    {
+      "t": 345300,
+      "kind": "execute",
+      "id": "RR-7/1/9/345300/0"
+    },
+    {
+      "t": 345330,
+      "kind": "execute",
+      "id": "RR-7/1/9/345300/30"
+    },
+    {
+      "t": 345600,
+      "kind": "execute",
+      "id": "RR-7/1/9/345300/300"
+    },
+    {
+      "t": 346200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/346200/0",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 346200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/346200/30",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 346200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/346200/300",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 346200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/346200/900",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 346200,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/9/346200/3600",
+        "grant": "g/RR-7/1/9",
+        "incident": "RR-7/1/9",
+        "operation": "start-recording"
+      },
+      "session_until": 429000
+    },
+    {
+      "t": 346200,
+      "kind": "execute",
+      "id": "RR-7/1/9/342600/3600"
+    },
+    {
+      "t": 346200,
+      "kind": "execute",
+      "id": "RR-7/1/9/345300/900"
+    },
+    {
+      "t": 346200,
+      "kind": "execute",
+      "id": "RR-7/1/9/346200/0"
+    },
+    {
+      "t": 346230,
+      "kind": "execute",
+      "id": "RR-7/1/9/346200/30"
+    },
+    {
+      "t": 346500,
+      "kind": "execute",
+      "id": "RR-7/1/9/346200/300"
+    },
+    {
+      "t": 347100,
+      "kind": "execute",
+      "id": "RR-7/1/9/343500/3600"
+    },
+    {
+      "t": 347100,
+      "kind": "execute",
+      "id": "RR-7/1/9/346200/900"
+    },
+    {
+      "t": 347700,
+      "kind": "close",
+      "incident": "RR-7/1/9"
+    },
+    {
+      "t": 348000,
+      "kind": "execute",
+      "id": "RR-7/1/9/344400/3600"
+    },
+    {
+      "t": 348900,
+      "kind": "execute",
+      "id": "RR-7/1/9/345300/3600"
+    },
+    {
+      "t": 349800,
+      "kind": "execute",
+      "id": "RR-7/1/9/346200/3600"
+    },
+    {
+      "t": 395100,
+      "kind": "open",
+      "incident": "RR-7/1/10"
+    },
+    {
+      "t": 395100,
+      "kind": "grant",
+      "incident": "RR-7/1/10",
+      "grant": "g/RR-7/1/10",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 395100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/395100/0",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 395100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/395100/30",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 395100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/395100/300",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 395100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/395100/900",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 395100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/395100/3600",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 395100,
+      "kind": "execute",
+      "id": "RR-7/1/10/395100/0"
+    },
+    {
+      "t": 395130,
+      "kind": "execute",
+      "id": "RR-7/1/10/395100/30"
+    },
+    {
+      "t": 395400,
+      "kind": "execute",
+      "id": "RR-7/1/10/395100/300"
+    },
+    {
+      "t": 396000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/396000/0",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 396000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/396000/30",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 396000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/396000/300",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 396000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/396000/900",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 396000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/396000/3600",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 396000,
+      "kind": "execute",
+      "id": "RR-7/1/10/395100/900"
+    },
+    {
+      "t": 396000,
+      "kind": "execute",
+      "id": "RR-7/1/10/396000/0"
+    },
+    {
+      "t": 396030,
+      "kind": "execute",
+      "id": "RR-7/1/10/396000/30"
+    },
+    {
+      "t": 396300,
+      "kind": "execute",
+      "id": "RR-7/1/10/396000/300"
+    },
+    {
+      "t": 396900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/396900/0",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 396900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/396900/30",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 396900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/396900/300",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 396900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/396900/900",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 396900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/396900/3600",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 396900,
+      "kind": "execute",
+      "id": "RR-7/1/10/396000/900"
+    },
+    {
+      "t": 396900,
+      "kind": "execute",
+      "id": "RR-7/1/10/396900/0"
+    },
+    {
+      "t": 396930,
+      "kind": "execute",
+      "id": "RR-7/1/10/396900/30"
+    },
+    {
+      "t": 397200,
+      "kind": "execute",
+      "id": "RR-7/1/10/396900/300"
+    },
+    {
+      "t": 397800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/397800/0",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 397800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/397800/30",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 397800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/397800/300",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 397800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/397800/900",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 397800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/397800/3600",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 397800,
+      "kind": "execute",
+      "id": "RR-7/1/10/396900/900"
+    },
+    {
+      "t": 397800,
+      "kind": "execute",
+      "id": "RR-7/1/10/397800/0"
+    },
+    {
+      "t": 397830,
+      "kind": "execute",
+      "id": "RR-7/1/10/397800/30"
+    },
+    {
+      "t": 398100,
+      "kind": "execute",
+      "id": "RR-7/1/10/397800/300"
+    },
+    {
+      "t": 398700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/398700/0",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 398700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/398700/30",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 398700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/398700/300",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 398700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/398700/900",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 398700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/398700/3600",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 398700,
+      "kind": "execute",
+      "id": "RR-7/1/10/395100/3600"
+    },
+    {
+      "t": 398700,
+      "kind": "execute",
+      "id": "RR-7/1/10/397800/900"
+    },
+    {
+      "t": 398700,
+      "kind": "execute",
+      "id": "RR-7/1/10/398700/0"
+    },
+    {
+      "t": 398730,
+      "kind": "execute",
+      "id": "RR-7/1/10/398700/30"
+    },
+    {
+      "t": 399000,
+      "kind": "execute",
+      "id": "RR-7/1/10/398700/300"
+    },
+    {
+      "t": 399600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/399600/0",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 399600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/399600/30",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 399600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/399600/300",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 399600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/399600/900",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 399600,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/399600/3600",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 399600,
+      "kind": "execute",
+      "id": "RR-7/1/10/396000/3600"
+    },
+    {
+      "t": 399600,
+      "kind": "execute",
+      "id": "RR-7/1/10/398700/900"
+    },
+    {
+      "t": 399600,
+      "kind": "execute",
+      "id": "RR-7/1/10/399600/0"
+    },
+    {
+      "t": 399630,
+      "kind": "execute",
+      "id": "RR-7/1/10/399600/30"
+    },
+    {
+      "t": 399900,
+      "kind": "execute",
+      "id": "RR-7/1/10/399600/300"
+    },
+    {
+      "t": 400500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/400500/0",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 400500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/400500/30",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 400500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/400500/300",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 400500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/400500/900",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 400500,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/400500/3600",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 400500,
+      "kind": "execute",
+      "id": "RR-7/1/10/396900/3600"
+    },
+    {
+      "t": 400500,
+      "kind": "execute",
+      "id": "RR-7/1/10/399600/900"
+    },
+    {
+      "t": 400500,
+      "kind": "execute",
+      "id": "RR-7/1/10/400500/0"
+    },
+    {
+      "t": 400530,
+      "kind": "execute",
+      "id": "RR-7/1/10/400500/30"
+    },
+    {
+      "t": 400800,
+      "kind": "execute",
+      "id": "RR-7/1/10/400500/300"
+    },
+    {
+      "t": 401400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/401400/0",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 401400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/401400/30",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 401400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/401400/300",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 401400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/401400/900",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 401400,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/401400/3600",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 401400,
+      "kind": "execute",
+      "id": "RR-7/1/10/397800/3600"
+    },
+    {
+      "t": 401400,
+      "kind": "execute",
+      "id": "RR-7/1/10/400500/900"
+    },
+    {
+      "t": 401400,
+      "kind": "execute",
+      "id": "RR-7/1/10/401400/0"
+    },
+    {
+      "t": 401430,
+      "kind": "execute",
+      "id": "RR-7/1/10/401400/30"
+    },
+    {
+      "t": 401700,
+      "kind": "execute",
+      "id": "RR-7/1/10/401400/300"
+    },
+    {
+      "t": 402300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/402300/0",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 402300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/402300/30",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 402300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/402300/300",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 402300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/402300/900",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 402300,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/10/402300/3600",
+        "grant": "g/RR-7/1/10",
+        "incident": "RR-7/1/10",
+        "operation": "start-recording"
+      },
+      "session_until": 481500
+    },
+    {
+      "t": 402300,
+      "kind": "execute",
+      "id": "RR-7/1/10/398700/3600"
+    },
+    {
+      "t": 402300,
+      "kind": "execute",
+      "id": "RR-7/1/10/401400/900"
+    },
+    {
+      "t": 402300,
+      "kind": "execute",
+      "id": "RR-7/1/10/402300/0"
+    },
+    {
+      "t": 402330,
+      "kind": "execute",
+      "id": "RR-7/1/10/402300/30"
+    },
+    {
+      "t": 402600,
+      "kind": "execute",
+      "id": "RR-7/1/10/402300/300"
+    },
+    {
+      "t": 403200,
+      "kind": "execute",
+      "id": "RR-7/1/10/399600/3600"
+    },
+    {
+      "t": 403200,
+      "kind": "execute",
+      "id": "RR-7/1/10/402300/900"
+    },
+    {
+      "t": 403800,
+      "kind": "close",
+      "incident": "RR-7/1/10"
+    },
+    {
+      "t": 404100,
+      "kind": "execute",
+      "id": "RR-7/1/10/400500/3600"
+    },
+    {
+      "t": 405000,
+      "kind": "execute",
+      "id": "RR-7/1/10/401400/3600"
+    },
+    {
+      "t": 405900,
+      "kind": "execute",
+      "id": "RR-7/1/10/402300/3600"
+    },
+    {
+      "t": 470100,
+      "kind": "open",
+      "incident": "RR-7/1/11"
+    },
+    {
+      "t": 470100,
+      "kind": "grant",
+      "incident": "RR-7/1/11",
+      "grant": "g/RR-7/1/11",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 470100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/470100/0",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 470100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/470100/30",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 470100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/470100/300",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 470100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/470100/900",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 470100,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/470100/3600",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 470100,
+      "kind": "execute",
+      "id": "RR-7/1/11/470100/0"
+    },
+    {
+      "t": 470130,
+      "kind": "execute",
+      "id": "RR-7/1/11/470100/30"
+    },
+    {
+      "t": 470400,
+      "kind": "execute",
+      "id": "RR-7/1/11/470100/300"
+    },
+    {
+      "t": 471000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/471000/0",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 471000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/471000/30",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 471000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/471000/300",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 471000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/471000/900",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 471000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/471000/3600",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 471000,
+      "kind": "execute",
+      "id": "RR-7/1/11/470100/900"
+    },
+    {
+      "t": 471000,
+      "kind": "execute",
+      "id": "RR-7/1/11/471000/0"
+    },
+    {
+      "t": 471030,
+      "kind": "execute",
+      "id": "RR-7/1/11/471000/30"
+    },
+    {
+      "t": 471300,
+      "kind": "execute",
+      "id": "RR-7/1/11/471000/300"
+    },
+    {
+      "t": 471900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/471900/0",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 471900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/471900/30",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 471900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/471900/300",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 471900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/471900/900",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 471900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/471900/3600",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 471900,
+      "kind": "execute",
+      "id": "RR-7/1/11/471000/900"
+    },
+    {
+      "t": 471900,
+      "kind": "execute",
+      "id": "RR-7/1/11/471900/0"
+    },
+    {
+      "t": 471930,
+      "kind": "execute",
+      "id": "RR-7/1/11/471900/30"
+    },
+    {
+      "t": 472200,
+      "kind": "execute",
+      "id": "RR-7/1/11/471900/300"
+    },
+    {
+      "t": 472800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/472800/0",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 472800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/472800/30",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 472800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/472800/300",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 472800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/472800/900",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 472800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/11/472800/3600",
+        "grant": "g/RR-7/1/11",
+        "incident": "RR-7/1/11",
+        "operation": "start-recording"
+      },
+      "session_until": 556500
+    },
+    {
+      "t": 472800,
+      "kind": "execute",
+      "id": "RR-7/1/11/471900/900"
+    },
+    {
+      "t": 472800,
+      "kind": "execute",
+      "id": "RR-7/1/11/472800/0"
+    },
+    {
+      "t": 472830,
+      "kind": "execute",
+      "id": "RR-7/1/11/472800/30"
+    },
+    {
+      "t": 473100,
+      "kind": "execute",
+      "id": "RR-7/1/11/472800/300"
+    },
+    {
+      "t": 473700,
+      "kind": "execute",
+      "id": "RR-7/1/11/470100/3600"
+    },
+    {
+      "t": 473700,
+      "kind": "execute",
+      "id": "RR-7/1/11/472800/900"
+    },
+    {
+      "t": 474000,
+      "kind": "close",
+      "incident": "RR-7/1/11"
+    },
+    {
+      "t": 474600,
+      "kind": "execute",
+      "id": "RR-7/1/11/471000/3600"
+    },
+    {
+      "t": 475500,
+      "kind": "execute",
+      "id": "RR-7/1/11/471900/3600"
+    },
+    {
+      "t": 476400,
+      "kind": "execute",
+      "id": "RR-7/1/11/472800/3600"
+    },
+    {
+      "t": 496440,
+      "kind": "open",
+      "incident": "RR-7/1/12"
+    },
+    {
+      "t": 496440,
+      "kind": "grant",
+      "incident": "RR-7/1/12",
+      "grant": "g/RR-7/1/12",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 496440,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/496440/0",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 496440,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/496440/30",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 496440,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/496440/300",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 496440,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/496440/900",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 496440,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/496440/3600",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 496440,
+      "kind": "execute",
+      "id": "RR-7/1/12/496440/0"
+    },
+    {
+      "t": 496470,
+      "kind": "execute",
+      "id": "RR-7/1/12/496440/30"
+    },
+    {
+      "t": 496740,
+      "kind": "execute",
+      "id": "RR-7/1/12/496440/300"
+    },
+    {
+      "t": 497340,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/497340/0",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 497340,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/497340/30",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 497340,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/497340/300",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 497340,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/497340/900",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 497340,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/497340/3600",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 497340,
+      "kind": "execute",
+      "id": "RR-7/1/12/496440/900"
+    },
+    {
+      "t": 497340,
+      "kind": "execute",
+      "id": "RR-7/1/12/497340/0"
+    },
+    {
+      "t": 497370,
+      "kind": "execute",
+      "id": "RR-7/1/12/497340/30"
+    },
+    {
+      "t": 497640,
+      "kind": "execute",
+      "id": "RR-7/1/12/497340/300"
+    },
+    {
+      "t": 498240,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/498240/0",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 498240,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/498240/30",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 498240,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/498240/300",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 498240,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/498240/900",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 498240,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/498240/3600",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 498240,
+      "kind": "execute",
+      "id": "RR-7/1/12/497340/900"
+    },
+    {
+      "t": 498240,
+      "kind": "execute",
+      "id": "RR-7/1/12/498240/0"
+    },
+    {
+      "t": 498270,
+      "kind": "execute",
+      "id": "RR-7/1/12/498240/30"
+    },
+    {
+      "t": 498540,
+      "kind": "execute",
+      "id": "RR-7/1/12/498240/300"
+    },
+    {
+      "t": 499140,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/499140/0",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 499140,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/499140/30",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 499140,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/499140/300",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 499140,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/499140/900",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 499140,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/12/499140/3600",
+        "grant": "g/RR-7/1/12",
+        "incident": "RR-7/1/12",
+        "operation": "start-recording"
+      },
+      "session_until": 582840
+    },
+    {
+      "t": 499140,
+      "kind": "execute",
+      "id": "RR-7/1/12/498240/900"
+    },
+    {
+      "t": 499140,
+      "kind": "execute",
+      "id": "RR-7/1/12/499140/0"
+    },
+    {
+      "t": 499170,
+      "kind": "execute",
+      "id": "RR-7/1/12/499140/30"
+    },
+    {
+      "t": 499440,
+      "kind": "execute",
+      "id": "RR-7/1/12/499140/300"
+    },
+    {
+      "t": 500040,
+      "kind": "execute",
+      "id": "RR-7/1/12/496440/3600"
+    },
+    {
+      "t": 500040,
+      "kind": "execute",
+      "id": "RR-7/1/12/499140/900"
+    },
+    {
+      "t": 500100,
+      "kind": "close",
+      "incident": "RR-7/1/12"
+    },
+    {
+      "t": 500940,
+      "kind": "execute",
+      "id": "RR-7/1/12/497340/3600"
+    },
+    {
+      "t": 501840,
+      "kind": "execute",
+      "id": "RR-7/1/12/498240/3600"
+    },
+    {
+      "t": 502740,
+      "kind": "execute",
+      "id": "RR-7/1/12/499140/3600"
+    },
+    {
+      "t": 507900,
+      "kind": "open",
+      "incident": "RR-7/1/13"
+    },
+    {
+      "t": 507900,
+      "kind": "grant",
+      "incident": "RR-7/1/13",
+      "grant": "g/RR-7/1/13",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 507900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/13/507900/0",
+        "grant": "g/RR-7/1/13",
+        "incident": "RR-7/1/13",
+        "operation": "start-recording"
+      },
+      "session_until": 594300
+    },
+    {
+      "t": 507900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/13/507900/30",
+        "grant": "g/RR-7/1/13",
+        "incident": "RR-7/1/13",
+        "operation": "start-recording"
+      },
+      "session_until": 594300
+    },
+    {
+      "t": 507900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/13/507900/300",
+        "grant": "g/RR-7/1/13",
+        "incident": "RR-7/1/13",
+        "operation": "start-recording"
+      },
+      "session_until": 594300
+    },
+    {
+      "t": 507900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/13/507900/900",
+        "grant": "g/RR-7/1/13",
+        "incident": "RR-7/1/13",
+        "operation": "start-recording"
+      },
+      "session_until": 594300
+    },
+    {
+      "t": 507900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/13/507900/3600",
+        "grant": "g/RR-7/1/13",
+        "incident": "RR-7/1/13",
+        "operation": "start-recording"
+      },
+      "session_until": 594300
+    },
+    {
+      "t": 507900,
+      "kind": "execute",
+      "id": "RR-7/1/13/507900/0"
+    },
+    {
+      "t": 507930,
+      "kind": "execute",
+      "id": "RR-7/1/13/507900/30"
+    },
+    {
+      "t": 508200,
+      "kind": "execute",
+      "id": "RR-7/1/13/507900/300"
+    },
+    {
+      "t": 508800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/13/508800/0",
+        "grant": "g/RR-7/1/13",
+        "incident": "RR-7/1/13",
+        "operation": "start-recording"
+      },
+      "session_until": 594300
+    },
+    {
+      "t": 508800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/13/508800/30",
+        "grant": "g/RR-7/1/13",
+        "incident": "RR-7/1/13",
+        "operation": "start-recording"
+      },
+      "session_until": 594300
+    },
+    {
+      "t": 508800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/13/508800/300",
+        "grant": "g/RR-7/1/13",
+        "incident": "RR-7/1/13",
+        "operation": "start-recording"
+      },
+      "session_until": 594300
+    },
+    {
+      "t": 508800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/13/508800/900",
+        "grant": "g/RR-7/1/13",
+        "incident": "RR-7/1/13",
+        "operation": "start-recording"
+      },
+      "session_until": 594300
+    },
+    {
+      "t": 508800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/13/508800/3600",
+        "grant": "g/RR-7/1/13",
+        "incident": "RR-7/1/13",
+        "operation": "start-recording"
+      },
+      "session_until": 594300
+    },
+    {
+      "t": 508800,
+      "kind": "execute",
+      "id": "RR-7/1/13/507900/900"
+    },
+    {
+      "t": 508800,
+      "kind": "execute",
+      "id": "RR-7/1/13/508800/0"
+    },
+    {
+      "t": 508830,
+      "kind": "execute",
+      "id": "RR-7/1/13/508800/30"
+    },
+    {
+      "t": 509100,
+      "kind": "execute",
+      "id": "RR-7/1/13/508800/300"
+    },
+    {
+      "t": 509700,
+      "kind": "execute",
+      "id": "RR-7/1/13/508800/900"
+    },
+    {
+      "t": 510240,
+      "kind": "close",
+      "incident": "RR-7/1/13"
+    },
+    {
+      "t": 511500,
+      "kind": "execute",
+      "id": "RR-7/1/13/507900/3600"
+    },
+    {
+      "t": 512400,
+      "kind": "execute",
+      "id": "RR-7/1/13/508800/3600"
+    },
+    {
+      "t": 514740,
+      "kind": "open",
+      "incident": "RR-7/1/14"
+    },
+    {
+      "t": 514740,
+      "kind": "grant",
+      "incident": "RR-7/1/14",
+      "grant": "g/RR-7/1/14",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 514740,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/14/514740/0",
+        "grant": "g/RR-7/1/14",
+        "incident": "RR-7/1/14",
+        "operation": "start-recording"
+      },
+      "session_until": 601140
+    },
+    {
+      "t": 514740,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/14/514740/30",
+        "grant": "g/RR-7/1/14",
+        "incident": "RR-7/1/14",
+        "operation": "start-recording"
+      },
+      "session_until": 601140
+    },
+    {
+      "t": 514740,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/14/514740/300",
+        "grant": "g/RR-7/1/14",
+        "incident": "RR-7/1/14",
+        "operation": "start-recording"
+      },
+      "session_until": 601140
+    },
+    {
+      "t": 514740,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/14/514740/900",
+        "grant": "g/RR-7/1/14",
+        "incident": "RR-7/1/14",
+        "operation": "start-recording"
+      },
+      "session_until": 601140
+    },
+    {
+      "t": 514740,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/14/514740/3600",
+        "grant": "g/RR-7/1/14",
+        "incident": "RR-7/1/14",
+        "operation": "start-recording"
+      },
+      "session_until": 601140
+    },
+    {
+      "t": 514740,
+      "kind": "execute",
+      "id": "RR-7/1/14/514740/0"
+    },
+    {
+      "t": 514770,
+      "kind": "execute",
+      "id": "RR-7/1/14/514740/30"
+    },
+    {
+      "t": 515040,
+      "kind": "execute",
+      "id": "RR-7/1/14/514740/300"
+    },
+    {
+      "t": 515640,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/14/515640/0",
+        "grant": "g/RR-7/1/14",
+        "incident": "RR-7/1/14",
+        "operation": "start-recording"
+      },
+      "session_until": 601140
+    },
+    {
+      "t": 515640,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/14/515640/30",
+        "grant": "g/RR-7/1/14",
+        "incident": "RR-7/1/14",
+        "operation": "start-recording"
+      },
+      "session_until": 601140
+    },
+    {
+      "t": 515640,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/14/515640/300",
+        "grant": "g/RR-7/1/14",
+        "incident": "RR-7/1/14",
+        "operation": "start-recording"
+      },
+      "session_until": 601140
+    },
+    {
+      "t": 515640,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/14/515640/900",
+        "grant": "g/RR-7/1/14",
+        "incident": "RR-7/1/14",
+        "operation": "start-recording"
+      },
+      "session_until": 601140
+    },
+    {
+      "t": 515640,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/14/515640/3600",
+        "grant": "g/RR-7/1/14",
+        "incident": "RR-7/1/14",
+        "operation": "start-recording"
+      },
+      "session_until": 601140
+    },
+    {
+      "t": 515640,
+      "kind": "execute",
+      "id": "RR-7/1/14/514740/900"
+    },
+    {
+      "t": 515640,
+      "kind": "execute",
+      "id": "RR-7/1/14/515640/0"
+    },
+    {
+      "t": 515670,
+      "kind": "execute",
+      "id": "RR-7/1/14/515640/30"
+    },
+    {
+      "t": 515940,
+      "kind": "execute",
+      "id": "RR-7/1/14/515640/300"
+    },
+    {
+      "t": 516540,
+      "kind": "execute",
+      "id": "RR-7/1/14/515640/900"
+    },
+    {
+      "t": 517140,
+      "kind": "close",
+      "incident": "RR-7/1/14"
+    },
+    {
+      "t": 518340,
+      "kind": "execute",
+      "id": "RR-7/1/14/514740/3600"
+    },
+    {
+      "t": 519240,
+      "kind": "execute",
+      "id": "RR-7/1/14/515640/3600"
+    },
+    {
+      "t": 555000,
+      "kind": "open",
+      "incident": "RR-7/1/15"
+    },
+    {
+      "t": 555000,
+      "kind": "grant",
+      "incident": "RR-7/1/15",
+      "grant": "g/RR-7/1/15",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 555000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/555000/0",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 555000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/555000/30",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 555000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/555000/300",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 555000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/555000/900",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 555000,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/555000/3600",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 555000,
+      "kind": "execute",
+      "id": "RR-7/1/15/555000/0"
+    },
+    {
+      "t": 555030,
+      "kind": "execute",
+      "id": "RR-7/1/15/555000/30"
+    },
+    {
+      "t": 555300,
+      "kind": "execute",
+      "id": "RR-7/1/15/555000/300"
+    },
+    {
+      "t": 555900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/555900/0",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 555900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/555900/30",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 555900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/555900/300",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 555900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/555900/900",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 555900,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/555900/3600",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 555900,
+      "kind": "execute",
+      "id": "RR-7/1/15/555000/900"
+    },
+    {
+      "t": 555900,
+      "kind": "execute",
+      "id": "RR-7/1/15/555900/0"
+    },
+    {
+      "t": 555930,
+      "kind": "execute",
+      "id": "RR-7/1/15/555900/30"
+    },
+    {
+      "t": 556200,
+      "kind": "execute",
+      "id": "RR-7/1/15/555900/300"
+    },
+    {
+      "t": 556800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/556800/0",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 556800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/556800/30",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 556800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/556800/300",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 556800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/556800/900",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 556800,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/556800/3600",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 556800,
+      "kind": "execute",
+      "id": "RR-7/1/15/555900/900"
+    },
+    {
+      "t": 556800,
+      "kind": "execute",
+      "id": "RR-7/1/15/556800/0"
+    },
+    {
+      "t": 556830,
+      "kind": "execute",
+      "id": "RR-7/1/15/556800/30"
+    },
+    {
+      "t": 557100,
+      "kind": "execute",
+      "id": "RR-7/1/15/556800/300"
+    },
+    {
+      "t": 557700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/557700/0",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 557700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/557700/30",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 557700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/557700/300",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 557700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/557700/900",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 557700,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/15/557700/3600",
+        "grant": "g/RR-7/1/15",
+        "incident": "RR-7/1/15",
+        "operation": "start-recording"
+      },
+      "session_until": 641400
+    },
+    {
+      "t": 557700,
+      "kind": "execute",
+      "id": "RR-7/1/15/556800/900"
+    },
+    {
+      "t": 557700,
+      "kind": "execute",
+      "id": "RR-7/1/15/557700/0"
+    },
+    {
+      "t": 557730,
+      "kind": "execute",
+      "id": "RR-7/1/15/557700/30"
+    },
+    {
+      "t": 558000,
+      "kind": "execute",
+      "id": "RR-7/1/15/557700/300"
+    },
+    {
+      "t": 558600,
+      "kind": "execute",
+      "id": "RR-7/1/15/555000/3600"
+    },
+    {
+      "t": 558600,
+      "kind": "execute",
+      "id": "RR-7/1/15/557700/900"
+    },
+    {
+      "t": 559200,
+      "kind": "close",
+      "incident": "RR-7/1/15"
+    },
+    {
+      "t": 559500,
+      "kind": "execute",
+      "id": "RR-7/1/15/555900/3600"
+    },
+    {
+      "t": 560400,
+      "kind": "execute",
+      "id": "RR-7/1/15/556800/3600"
+    },
+    {
+      "t": 561300,
+      "kind": "execute",
+      "id": "RR-7/1/15/557700/3600"
+    },
+    {
+      "t": 581640,
+      "kind": "open",
+      "incident": "RR-7/1/16"
+    },
+    {
+      "t": 581640,
+      "kind": "grant",
+      "incident": "RR-7/1/16",
+      "grant": "g/RR-7/1/16",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 581640,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/581640/0",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 581640,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/581640/30",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 581640,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/581640/300",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 581640,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/581640/900",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 581640,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/581640/3600",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 581640,
+      "kind": "execute",
+      "id": "RR-7/1/16/581640/0"
+    },
+    {
+      "t": 581670,
+      "kind": "execute",
+      "id": "RR-7/1/16/581640/30"
+    },
+    {
+      "t": 581940,
+      "kind": "execute",
+      "id": "RR-7/1/16/581640/300"
+    },
+    {
+      "t": 582540,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/582540/0",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 582540,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/582540/30",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 582540,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/582540/300",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 582540,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/582540/900",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 582540,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/582540/3600",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 582540,
+      "kind": "execute",
+      "id": "RR-7/1/16/581640/900"
+    },
+    {
+      "t": 582540,
+      "kind": "execute",
+      "id": "RR-7/1/16/582540/0"
+    },
+    {
+      "t": 582570,
+      "kind": "execute",
+      "id": "RR-7/1/16/582540/30"
+    },
+    {
+      "t": 582840,
+      "kind": "execute",
+      "id": "RR-7/1/16/582540/300"
+    },
+    {
+      "t": 583440,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/583440/0",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 583440,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/583440/30",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 583440,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/583440/300",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 583440,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/583440/900",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 583440,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/583440/3600",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 583440,
+      "kind": "execute",
+      "id": "RR-7/1/16/582540/900"
+    },
+    {
+      "t": 583440,
+      "kind": "execute",
+      "id": "RR-7/1/16/583440/0"
+    },
+    {
+      "t": 583470,
+      "kind": "execute",
+      "id": "RR-7/1/16/583440/30"
+    },
+    {
+      "t": 583740,
+      "kind": "execute",
+      "id": "RR-7/1/16/583440/300"
+    },
+    {
+      "t": 584340,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/584340/0",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 584340,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/584340/30",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 584340,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/584340/300",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 584340,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/584340/900",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 584340,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/16/584340/3600",
+        "grant": "g/RR-7/1/16",
+        "incident": "RR-7/1/16",
+        "operation": "start-recording"
+      },
+      "session_until": 668040
+    },
+    {
+      "t": 584340,
+      "kind": "execute",
+      "id": "RR-7/1/16/583440/900"
+    },
+    {
+      "t": 584340,
+      "kind": "execute",
+      "id": "RR-7/1/16/584340/0"
+    },
+    {
+      "t": 584370,
+      "kind": "execute",
+      "id": "RR-7/1/16/584340/30"
+    },
+    {
+      "t": 584640,
+      "kind": "execute",
+      "id": "RR-7/1/16/584340/300"
+    },
+    {
+      "t": 585240,
+      "kind": "execute",
+      "id": "RR-7/1/16/581640/3600"
+    },
+    {
+      "t": 585240,
+      "kind": "execute",
+      "id": "RR-7/1/16/584340/900"
+    },
+    {
+      "t": 585360,
+      "kind": "close",
+      "incident": "RR-7/1/16"
+    },
+    {
+      "t": 586140,
+      "kind": "execute",
+      "id": "RR-7/1/16/582540/3600"
+    },
+    {
+      "t": 587040,
+      "kind": "execute",
+      "id": "RR-7/1/16/583440/3600"
+    },
+    {
+      "t": 587940,
+      "kind": "execute",
+      "id": "RR-7/1/16/584340/3600"
+    },
+    {
+      "t": 591360,
+      "kind": "open",
+      "incident": "RR-7/1/17"
+    },
+    {
+      "t": 591360,
+      "kind": "grant",
+      "incident": "RR-7/1/17",
+      "grant": "g/RR-7/1/17",
+      "principal": "net1.node1",
+      "operation": "start-recording"
+    },
+    {
+      "t": 591360,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/591360/0",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 591360,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/591360/30",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 591360,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/591360/300",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 591360,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/591360/900",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 591360,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/591360/3600",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 591360,
+      "kind": "execute",
+      "id": "RR-7/1/17/591360/0"
+    },
+    {
+      "t": 591390,
+      "kind": "execute",
+      "id": "RR-7/1/17/591360/30"
+    },
+    {
+      "t": 591660,
+      "kind": "execute",
+      "id": "RR-7/1/17/591360/300"
+    },
+    {
+      "t": 592260,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/592260/0",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 592260,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/592260/30",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 592260,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/592260/300",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 592260,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/592260/900",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 592260,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/592260/3600",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 592260,
+      "kind": "execute",
+      "id": "RR-7/1/17/591360/900"
+    },
+    {
+      "t": 592260,
+      "kind": "execute",
+      "id": "RR-7/1/17/592260/0"
+    },
+    {
+      "t": 592290,
+      "kind": "execute",
+      "id": "RR-7/1/17/592260/30"
+    },
+    {
+      "t": 592560,
+      "kind": "execute",
+      "id": "RR-7/1/17/592260/300"
+    },
+    {
+      "t": 593160,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/593160/0",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 593160,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/593160/30",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 593160,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/593160/300",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 593160,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/593160/900",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 593160,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/593160/3600",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 593160,
+      "kind": "execute",
+      "id": "RR-7/1/17/592260/900"
+    },
+    {
+      "t": 593160,
+      "kind": "execute",
+      "id": "RR-7/1/17/593160/0"
+    },
+    {
+      "t": 593190,
+      "kind": "execute",
+      "id": "RR-7/1/17/593160/30"
+    },
+    {
+      "t": 593460,
+      "kind": "execute",
+      "id": "RR-7/1/17/593160/300"
+    },
+    {
+      "t": 594060,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/594060/0",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 594060,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/594060/30",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 594060,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/594060/300",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 594060,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/594060/900",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 594060,
+      "kind": "submit",
+      "request": {
+        "id": "RR-7/1/17/594060/3600",
+        "grant": "g/RR-7/1/17",
+        "incident": "RR-7/1/17",
+        "operation": "start-recording"
+      },
+      "session_until": 677760
+    },
+    {
+      "t": 594060,
+      "kind": "execute",
+      "id": "RR-7/1/17/593160/900"
+    },
+    {
+      "t": 594060,
+      "kind": "execute",
+      "id": "RR-7/1/17/594060/0"
+    },
+    {
+      "t": 594090,
+      "kind": "execute",
+      "id": "RR-7/1/17/594060/30"
+    },
+    {
+      "t": 594360,
+      "kind": "execute",
+      "id": "RR-7/1/17/594060/300"
+    },
+    {
+      "t": 594960,
+      "kind": "execute",
+      "id": "RR-7/1/17/591360/3600"
+    },
+    {
+      "t": 594960,
+      "kind": "execute",
+      "id": "RR-7/1/17/594060/900"
+    },
+    {
+      "t": 595260,
+      "kind": "close",
+      "incident": "RR-7/1/17"
+    },
+    {
+      "t": 595860,
+      "kind": "execute",
+      "id": "RR-7/1/17/592260/3600"
+    },
+    {
+      "t": 596760,
+      "kind": "execute",
+      "id": "RR-7/1/17/593160/3600"
+    },
+    {
+      "t": 597660,
+      "kind": "execute",
+      "id": "RR-7/1/17/594060/3600"
+    }
+  ]
+}

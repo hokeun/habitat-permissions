@@ -1,0 +1,227 @@
+[
+  {
+    "t": 38400,
+    "kind": "open",
+    "incident": "RR-7/0/0"
+  },
+  {
+    "t": 39300,
+    "kind": "close",
+    "incident": "RR-7/0/0"
+  },
+  {
+    "t": 40800,
+    "kind": "open",
+    "incident": "RR-7/0/1"
+  },
+  {
+    "t": 42900,
+    "kind": "close",
+    "incident": "RR-7/0/1"
+  },
+  {
+    "t": 66900,
+    "kind": "open",
+    "incident": "RR-7/0/2"
+  },
+  {
+    "t": 69000,
+    "kind": "close",
+    "incident": "RR-7/0/2"
+  },
+  {
+    "t": 77700,
+    "kind": "open",
+    "incident": "RR-7/0/3"
+  },
+  {
+    "t": 100500,
+    "kind": "open",
+    "incident": "RR-7/1/0"
+  },
+  {
+    "t": 103500,
+    "kind": "close",
+    "incident": "RR-7/1/0"
+  },
+  {
+    "t": 118800,
+    "kind": "open",
+    "incident": "RR-7/1/1"
+  },
+  {
+    "t": 119700,
+    "kind": "close",
+    "incident": "RR-7/1/1"
+  },
+  {
+    "t": 133500,
+    "kind": "open",
+    "incident": "RR-7/1/2"
+  },
+  {
+    "t": 134700,
+    "kind": "close",
+    "incident": "RR-7/1/2"
+  },
+  {
+    "t": 142800,
+    "kind": "open",
+    "incident": "RR-7/1/3"
+  },
+  {
+    "t": 144000,
+    "kind": "close",
+    "incident": "RR-7/1/3"
+  },
+  {
+    "t": 150600,
+    "kind": "open",
+    "incident": "RR-7/1/4"
+  },
+  {
+    "t": 154500,
+    "kind": "close",
+    "incident": "RR-7/1/4"
+  },
+  {
+    "t": 172800,
+    "kind": "open",
+    "incident": "RR-7/1/5"
+  },
+  {
+    "t": 175800,
+    "kind": "close",
+    "incident": "RR-7/1/5"
+  },
+  {
+    "t": 230100,
+    "kind": "open",
+    "incident": "RR-7/1/6"
+  },
+  {
+    "t": 231600,
+    "kind": "close",
+    "incident": "RR-7/1/6"
+  },
+  {
+    "t": 307200,
+    "kind": "open",
+    "incident": "RR-7/1/7"
+  },
+  {
+    "t": 310200,
+    "kind": "close",
+    "incident": "RR-7/1/7"
+  },
+  {
+    "t": 326400,
+    "kind": "open",
+    "incident": "RR-7/1/8"
+  },
+  {
+    "t": 326700,
+    "kind": "close",
+    "incident": "RR-7/1/8"
+  },
+  {
+    "t": 342600,
+    "kind": "open",
+    "incident": "RR-7/1/9"
+  },
+  {
+    "t": 345600,
+    "kind": "close",
+    "incident": "RR-7/1/9"
+  },
+  {
+    "t": 395100,
+    "kind": "open",
+    "incident": "RR-7/1/10"
+  },
+  {
+    "t": 397500,
+    "kind": "close",
+    "incident": "RR-7/1/10"
+  },
+  {
+    "t": 401400,
+    "kind": "open",
+    "incident": "RR-7/1/11"
+  },
+  {
+    "t": 402900,
+    "kind": "close",
+    "incident": "RR-7/1/11"
+  },
+  {
+    "t": 470100,
+    "kind": "open",
+    "incident": "RR-7/1/12"
+  },
+  {
+    "t": 471900,
+    "kind": "close",
+    "incident": "RR-7/1/12"
+  },
+  {
+    "t": 496440,
+    "kind": "open",
+    "incident": "RR-7/1/13"
+  },
+  {
+    "t": 498900,
+    "kind": "close",
+    "incident": "RR-7/1/13"
+  },
+  {
+    "t": 507900,
+    "kind": "open",
+    "incident": "RR-7/1/14"
+  },
+  {
+    "t": 509040,
+    "kind": "close",
+    "incident": "RR-7/1/14"
+  },
+  {
+    "t": 514740,
+    "kind": "open",
+    "incident": "RR-7/1/15"
+  },
+  {
+    "t": 516240,
+    "kind": "close",
+    "incident": "RR-7/1/15"
+  },
+  {
+    "t": 555000,
+    "kind": "open",
+    "incident": "RR-7/1/16"
+  },
+  {
+    "t": 556800,
+    "kind": "close",
+    "incident": "RR-7/1/16"
+  },
+  {
+    "t": 581640,
+    "kind": "open",
+    "incident": "RR-7/1/17"
+  },
+  {
+    "t": 583860,
+    "kind": "close",
+    "incident": "RR-7/1/17"
+  },
+  {
+    "t": 591360,
+    "kind": "open",
+    "incident": "RR-7/1/18"
+  },
+  {
+    "t": 593760,
+    "kind": "close",
+    "incident": "RR-7/1/18"
+  }
+]

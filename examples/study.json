@@ -1,0 +1,29 @@
+{
+  "development": "RR-1",
+  "holdout": ["RR-3", "RR-5", "RR-6"],
+  "alarm": {"history_s": 3600, "min_history_samples": 9, "open_ppm": 150, "close_ppm": 0, "max_gap_s": 600},
+  "issue_every_s": 900,
+  "queue_s": [0, 30, 300, 900, 3600],
+  "reported_lifetimes_s": [120, 600, 1800, 7200, 43200],
+  "session_horizon_s": 86400,
+  "selection": "Shortest positive integer TTL retaining every useful RR-1 primary request. Evaluate at that same TTL on all holdouts. In hindsight enumerate all distinct fixed decisions in each workload.",
+  "scenarios": {
+    "primary": {},
+    "shorter": {"close_ppm": 75},
+    "longer": {"close_ppm": -75},
+    "level": {"level": true, "open_ppm": 3200, "close_ppm": 2900},
+    "local300": {"local_lag": 300},
+    "local900": {"local_lag": 900},
+    "ground0": {"ground_lag": 0},
+    "ground300": {"ground_lag": 300},
+    "ground1800": {"ground_lag": 1800}
+  },
+  "ground": {"every_nth_incident": 3, "issue_offset_s": 60},
+  "benchmark": {"batches": 3, "warmup_per_arm_per_batch": 50, "samples_per_arm_per_batch": 200},
+  "windows": {
+    "RR-1": ["2014-10-05", "2014-10-12"],
+    "RR-3": ["2016-04-20", "2016-04-27"],
+    "RR-5": ["2017-06-02", "2017-06-09"],
+    "RR-6": ["2017-12-07", "2017-12-14"]
+  }
+}

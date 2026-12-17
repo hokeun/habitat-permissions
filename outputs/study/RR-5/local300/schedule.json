@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "mission": "RR-5",
+    "scenario": "local300",
+    "origin_unix_s": 1496361600,
+    "segments": 1,
+    "complete": 0,
+    "omitted": 0,
+    "requests": 0,
+    "trace_sha256": "895e72ea7ddca3c7edcac8ed0111808dc6a4bb19804913dde1ff45db4b336ab3",
+    "ttls": [
+      1,
+      120,
+      600,
+      1800,
+      3901,
+      7200,
+      43200,
+      86400
+    ]
+  },
+  "events": [
+    {
+      "t": 0,
+      "kind": "reset_alarm"
+    }
+  ]
+}

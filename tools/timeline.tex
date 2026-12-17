@@ -1,0 +1,29 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\input{capture-id}
+\input{timeline-values}
+\begin{document}
+\begin{tikzpicture}[x=.064cm,y=.63cm,font=\small,>=stealth]
+\definecolor{blueink}{HTML}{185783}
+\definecolor{greenink}{HTML}{166552}
+\node[anchor=east] at (-2,2) {Local alarm};
+\node[anchor=east] at (-2,1) {Request};
+\draw[gray!55] (0,2)--(\releaseAt,2);
+\fill[blueink!20] (0,1.72) rectangle (\closeAt,2.28);
+\node at ({0.5*\closeAt},2) {A};
+\fill[greenink!24] (\reopenAt,1.72) rectangle (\releaseAt,2.28);
+\node at ({0.5*(\reopenAt+\releaseAt)},2) {B};
+\draw[blueink,very thick,->] (\issueAt,1)--(\releaseAt,1);
+\fill[blueink] (\issueAt,1) circle (1.7pt);
+\node[above,font=\footnotesize] at ({0.5*(\issueAt+\releaseAt)},1.01) {Queued for A};
+\draw[densely dashed,gray] (\releaseAt,.2)--(\releaseAt,2.65);
+\node[above left,inner sep=1.5pt,font=\footnotesize] at (\releaseAt,2.55) {Execution};
+\draw[->] (0,.35)--({\releaseAt+4},.35);
+\foreach \t in {0,\issueAt,\closeAt,\reopenAt,\releaseAt} {
+ \draw (\t,.38)--(\t,.22) node[below,font=\footnotesize]{\t};}
+\node[below] at ({.5*\releaseAt},-.24) {Minutes since the grant for A};
+\end{tikzpicture}
+\end{document}

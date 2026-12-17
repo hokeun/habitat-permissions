@@ -1,0 +1,267 @@
+[
+  {
+    "t": 65700,
+    "kind": "open",
+    "incident": "RR-3/0/0"
+  },
+  {
+    "t": 68400,
+    "kind": "close",
+    "incident": "RR-3/0/0"
+  },
+  {
+    "t": 70500,
+    "kind": "open",
+    "incident": "RR-3/0/1"
+  },
+  {
+    "t": 73800,
+    "kind": "close",
+    "incident": "RR-3/0/1"
+  },
+  {
+    "t": 117900,
+    "kind": "open",
+    "incident": "RR-3/0/2"
+  },
+  {
+    "t": 117960,
+    "kind": "withdraw",
+    "incident": "RR-3/0/2"
+  },
+  {
+    "t": 125100,
+    "kind": "close",
+    "incident": "RR-3/0/2"
+  },
+  {
+    "t": 140700,
+    "kind": "open",
+    "incident": "RR-3/0/3"
+  },
+  {
+    "t": 141600,
+    "kind": "close",
+    "incident": "RR-3/0/3"
+  },
+  {
+    "t": 151800,
+    "kind": "open",
+    "incident": "RR-3/0/4"
+  },
+  {
+    "t": 156600,
+    "kind": "close",
+    "incident": "RR-3/0/4"
+  },
+  {
+    "t": 159600,
+    "kind": "open",
+    "incident": "RR-3/0/5"
+  },
+  {
+    "t": 159660,
+    "kind": "withdraw",
+    "incident": "RR-3/0/5"
+  },
+  {
+    "t": 160800,
+    "kind": "close",
+    "incident": "RR-3/0/5"
+  },
+  {
+    "t": 211500,
+    "kind": "open",
+    "incident": "RR-3/0/6"
+  },
+  {
+    "t": 214200,
+    "kind": "close",
+    "incident": "RR-3/0/6"
+  },
+  {
+    "t": 219900,
+    "kind": "open",
+    "incident": "RR-3/0/7"
+  },
+  {
+    "t": 221400,
+    "kind": "close",
+    "incident": "RR-3/0/7"
+  },
+  {
+    "t": 236400,
+    "kind": "open",
+    "incident": "RR-3/0/8"
+  },
+  {
+    "t": 236460,
+    "kind": "withdraw",
+    "incident": "RR-3/0/8"
+  },
+  {
+    "t": 238500,
+    "kind": "close",
+    "incident": "RR-3/0/8"
+  },
+  {
+    "t": 247200,
+    "kind": "open",
+    "incident": "RR-3/0/9"
+  },
+  {
+    "t": 248100,
+    "kind": "close",
+    "incident": "RR-3/0/9"
+  },
+  {
+    "t": 249900,
+    "kind": "open",
+    "incident": "RR-3/0/10"
+  },
+  {
+    "t": 250800,
+    "kind": "close",
+    "incident": "RR-3/0/10"
+  },
+  {
+    "t": 287700,
+    "kind": "open",
+    "incident": "RR-3/0/11"
+  },
+  {
+    "t": 287760,
+    "kind": "withdraw",
+    "incident": "RR-3/0/11"
+  },
+  {
+    "t": 292800,
+    "kind": "close",
+    "incident": "RR-3/0/11"
+  },
+  {
+    "t": 322200,
+    "kind": "open",
+    "incident": "RR-3/0/12"
+  },
+  {
+    "t": 325200,
+    "kind": "close",
+    "incident": "RR-3/0/12"
+  },
+  {
+    "t": 390300,
+    "kind": "open",
+    "incident": "RR-3/0/13"
+  },
+  {
+    "t": 393600,
+    "kind": "close",
+    "incident": "RR-3/0/13"
+  },
+  {
+    "t": 401100,
+    "kind": "open",
+    "incident": "RR-3/0/14"
+  },
+  {
+    "t": 401160,
+    "kind": "withdraw",
+    "incident": "RR-3/0/14"
+  },
+  {
+    "t": 404100,
+    "kind": "close",
+    "incident": "RR-3/0/14"
+  },
+  {
+    "t": 406500,
+    "kind": "open",
+    "incident": "RR-3/0/15"
+  },
+  {
+    "t": 408000,
+    "kind": "close",
+    "incident": "RR-3/0/15"
+  },
+  {
+    "t": 411300,
+    "kind": "open",
+    "incident": "RR-3/0/16"
+  },
+  {
+    "t": 413400,
+    "kind": "close",
+    "incident": "RR-3/0/16"
+  },
+  {
+    "t": 493500,
+    "kind": "open",
+    "incident": "RR-3/0/17"
+  },
+  {
+    "t": 493560,
+    "kind": "withdraw",
+    "incident": "RR-3/0/17"
+  },
+  {
+    "t": 496500,
+    "kind": "close",
+    "incident": "RR-3/0/17"
+  },
+  {
+    "t": 498600,
+    "kind": "open",
+    "incident": "RR-3/0/18"
+  },
+  {
+    "t": 500100,
+    "kind": "close",
+    "incident": "RR-3/0/18"
+  },
+  {
+    "t": 569700,
+    "kind": "open",
+    "incident": "RR-3/0/19"
+  },
+  {
+    "t": 574200,
+    "kind": "close",
+    "incident": "RR-3/0/19"
+  },
+  {
+    "t": 576000,
+    "kind": "open",
+    "incident": "RR-3/0/20"
+  },
+  {
+    "t": 576060,
+    "kind": "withdraw",
+    "incident": "RR-3/0/20"
+  },
+  {
+    "t": 576900,
+    "kind": "close",
+    "incident": "RR-3/0/20"
+  },
+  {
+    "t": 580500,
+    "kind": "open",
+    "incident": "RR-3/0/21"
+  },
+  {
+    "t": 581100,
+    "kind": "close",
+    "incident": "RR-3/0/21"
+  },
+  {
+    "t": 592200,
+    "kind": "open",
+    "incident": "RR-3/0/22"
+  },
+  {
+    "t": 596400,
+    "kind": "close",
+    "incident": "RR-3/0/22"
+  }
+]

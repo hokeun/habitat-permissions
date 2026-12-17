@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "mission": "RR-7",
+    "scenario": "level",
+    "origin_unix_s": 1531526640,
+    "segments": 2,
+    "complete": 0,
+    "omitted": 0,
+    "requests": 0,
+    "trace_sha256": "bddd291d408fcdb0d63c229fe9f94f5284d44bf2b52ca9cb636352dc9ccb1614",
+    "ttls": [
+      1,
+      120,
+      600,
+      1800,
+      3901,
+      7200,
+      43200,
+      86400
+    ]
+  },
+  "events": [
+    {
+      "t": 0,
+      "kind": "reset_alarm"
+    },
+    {
+      "t": 83100,
+      "kind": "reset_alarm"
+    },
+    {
+      "t": 216600,
+      "kind": "open",
+      "incident": "RR-7/1/0"
+    }
+  ]
+}

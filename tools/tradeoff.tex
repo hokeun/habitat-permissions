@@ -1,0 +1,32 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\definecolor{fixedblue}{HTML}{185783}
+\definecolor{alarmred}{HTML}{B14D24}
+\definecolor{namedgreen}{HTML}{166552}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\input{capture-id}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[
+width=8.65cm,height=6cm,axis lines=left,axis line style={gray!80},
+xmin=0,xmax=105,ymin=-4,ymax=106,xtick={0,20,40,60,80,100},ytick={0,20,40,60,80,100},
+xlabel={Still-useful requests fulfilled (\%)},ylabel={Obsolete requests fulfilled (\%)},
+tick label style={font=\footnotesize},label style={font=\small},
+grid=major,grid style={gray!18},tick align=outside,
+legend style={at={(.025,.97)},anchor=north west,draw=none,fill=white,font=\footnotesize},
+legend cell align=left,legend image post style={scale=.85}]
+\addplot+[color=fixedblue,thick,mark=*,mark size=1.5pt] table[x=u,y=o] {fixed.dat};
+\addlegendentry{Fixed lifetime}
+\addplot+[color=alarmred,dashed,thick,mark=triangle*,mark size=2pt] table[x=u,y=o] {any.dat};
+\addlegendentry{Any open alarm}
+\addplot+[color=namedgreen,thick,mark=+,mark size=2.5pt] table[x=u,y=o] {incident.dat};
+\addlegendentry{Named incident}
+\addplot+[only marks,color=black,mark=o,mark size=3.6pt,thick] table[x=u,y=o] {frozen.dat};
+\addlegendentry{RR-1 lifetime, fixed}
+\end{axis}
+\end{tikzpicture}
+\end{document}

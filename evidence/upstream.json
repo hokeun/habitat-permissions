@@ -1,0 +1,11 @@
+{
+  "pin": "3c3c7f71b42cc21138427ff92c8132f891a31273",
+  "command": "bash tools/sst_smoke.sh",
+  "exit_code": 0,
+  "runner_marker": "[test] Node-client-to-Node-server test passed.",
+  "verification": [
+    "Node server received data1",
+    "Node server received data2"
+  ],
+  "setup": "Java Auth101; default upstream Node client/server graph; localhost"
+}

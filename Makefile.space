@@ -1,0 +1,22 @@
+PYTHON ?= python3
+.PHONY: check verify-data pilot
+check:
+	$(PYTHON) -B -m unittest discover -s tests -p test_starter.py -v
+
+verify-data:
+	$(PYTHON) -B tools/prepare_traces.py
+
+pilot:
+	$(PYTHON) -B tools/pilot_replay.py --mission RR-1
+
+SHELL := /bin/bash
+.PHONY: check-study results live
+check-study: check
+	source tools/local-env.sh && node tests/test_recorder.js
+	$(PYTHON) -B -m unittest discover -s tests -p test_study.py -v
+
+results: verify-data
+	source tools/local-env.sh && $(PYTHON) -B tools/export_paper.py
+
+live:
+	source tools/local-env.sh && $(PYTHON) -B tools/live_study.py

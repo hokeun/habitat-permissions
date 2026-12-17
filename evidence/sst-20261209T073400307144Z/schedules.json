@@ -1,0 +1,380 @@
+[
+  {
+    "mission": "RR-1",
+    "scenario": "primary",
+    "requests": 363,
+    "effects": 29086,
+    "schedule_sha256": "7d6a769d9f16dcc39607d142617faac7de6a57ddc4f4fc98a91bcc7f78b8cde6"
+  },
+  {
+    "mission": "RR-1",
+    "scenario": "shorter",
+    "requests": 300,
+    "effects": 24658,
+    "schedule_sha256": "4da809716af64ef466bd883c388b644f1860b51147d3bb18fdd1002793a60e10"
+  },
+  {
+    "mission": "RR-1",
+    "scenario": "longer",
+    "requests": 445,
+    "effects": 64840,
+    "schedule_sha256": "b2d3dd09da3d0b0329b6504aa86d5beb476c248a8c60b44f5267d1d39aa856cd"
+  },
+  {
+    "mission": "RR-1",
+    "scenario": "level",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "7b35a94aa432014804683c948f967126349f9ac98d17f1807793a2eeca3bd2d0"
+  },
+  {
+    "mission": "RR-1",
+    "scenario": "local300",
+    "requests": 363,
+    "effects": 29707,
+    "schedule_sha256": "bd10388cffd03487c80f39cf4015bbc43d8a3fa6f7b2df831d6cbf1f06ba5ac9"
+  },
+  {
+    "mission": "RR-1",
+    "scenario": "local900",
+    "requests": 363,
+    "effects": 30610,
+    "schedule_sha256": "481ceb3465f638d986f2c83a827de071cc5ab11603be05a214a8f9c4afda2867"
+  },
+  {
+    "mission": "RR-1",
+    "scenario": "ground0",
+    "requests": 270,
+    "effects": 21023,
+    "schedule_sha256": "350000093e47e00227e7b79efc1ed5430a1362b416a5e06fc3de9751fc875dff"
+  },
+  {
+    "mission": "RR-1",
+    "scenario": "ground300",
+    "requests": 270,
+    "effects": 21727,
+    "schedule_sha256": "37ab8814b60747ef48667df0cf6d6acbbd76ce166b81851b9f5a490b87a9c9d7"
+  },
+  {
+    "mission": "RR-1",
+    "scenario": "ground1800",
+    "requests": 270,
+    "effects": 22307,
+    "schedule_sha256": "8387c053e9eb065d64c70a62d1bbcb0593fe4337e64f12fe483fd2783b2f10b3"
+  },
+  {
+    "mission": "RR-3",
+    "scenario": "primary",
+    "requests": 375,
+    "effects": 42952,
+    "schedule_sha256": "fed35d1a7d08e77244ae546c8a9aff44e541368e175fdb59e56f2ad3616c39c8"
+  },
+  {
+    "mission": "RR-3",
+    "scenario": "shorter",
+    "requests": 310,
+    "effects": 24985,
+    "schedule_sha256": "f11e78826f802a90672c15baaaabc70726d4ddc52059f7f0abc24e7e05a37d51"
+  },
+  {
+    "mission": "RR-3",
+    "scenario": "longer",
+    "requests": 655,
+    "effects": 237147,
+    "schedule_sha256": "10a7930450fee9992e997575c14e6bfa78289a3ba3e4b8852823509e765be5ac"
+  },
+  {
+    "mission": "RR-3",
+    "scenario": "level",
+    "requests": 1785,
+    "effects": 415198,
+    "schedule_sha256": "c951071afe861625fa15ed9abd7afaa74e93cf7586c9d7dc97011feee89d5915"
+  },
+  {
+    "mission": "RR-3",
+    "scenario": "local300",
+    "requests": 375,
+    "effects": 44030,
+    "schedule_sha256": "d8dcd87cf9e3c5b8f8f4d591e8e6b5a14fd33d12377706f6192c240d3203f6e8"
+  },
+  {
+    "mission": "RR-3",
+    "scenario": "local900",
+    "requests": 375,
+    "effects": 45371,
+    "schedule_sha256": "3190cea727d0f5814d3b92dac7f625927ae4c0b94397310d2666555ce59de4e3"
+  },
+  {
+    "mission": "RR-3",
+    "scenario": "ground0",
+    "requests": 270,
+    "effects": 24071,
+    "schedule_sha256": "0d32e73b94fcd3edaa312dbbfad3e4e5f30c41024d38ce3dfd95bad7f9b8373e"
+  },
+  {
+    "mission": "RR-3",
+    "scenario": "ground300",
+    "requests": 270,
+    "effects": 24771,
+    "schedule_sha256": "b834d9ae9ed9c14471e99206d5d1ba5631d316f6a7437b20da166aa4d09ccc4c"
+  },
+  {
+    "mission": "RR-3",
+    "scenario": "ground1800",
+    "requests": 270,
+    "effects": 25346,
+    "schedule_sha256": "b6cadd52f591167b1179c4b39b7b85e24cde8d2aa91005572a3c5b8840fb269a"
+  },
+  {
+    "mission": "RR-5",
+    "scenario": "primary",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "c4a16ffbf8bc9fbe00dd8aec883e95ecaf4032313e063c6caaf65c791c980125"
+  },
+  {
+    "mission": "RR-5",
+    "scenario": "shorter",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "229d270eef7a6ba0b92a0a880ee136b90be428bc07dcfa5ddeb407a16ad16a9d"
+  },
+  {
+    "mission": "RR-5",
+    "scenario": "longer",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "c97c4dafe5f75b32b69b825ef56de4a1fc348aed8c112f0577e4996b3cf86700"
+  },
+  {
+    "mission": "RR-5",
+    "scenario": "level",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "a333467dca4d7008f3d7e2a83a4fb120cf1047fb8ec2e0b482d1467e308478a6"
+  },
+  {
+    "mission": "RR-5",
+    "scenario": "local300",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "1aefd9dd08ef8756c325fc747a63896c56fe742b4a74857ffeaf6e83b22f6fb4"
+  },
+  {
+    "mission": "RR-5",
+    "scenario": "local900",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "90223185e64c5bdcec1fbb7f51eabe36b00ea91b8bbb150f59b67de57aa0592a"
+  },
+  {
+    "mission": "RR-5",
+    "scenario": "ground0",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "6d3273231f033c99af46f893e2291fba26166ac8b4e6a7b7128fcfba6eb901c3"
+  },
+  {
+    "mission": "RR-5",
+    "scenario": "ground300",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "b0a21144d5d79e4c7bbb351af0889eb271a0f51e664e91e52748bad1bb842efb"
+  },
+  {
+    "mission": "RR-5",
+    "scenario": "ground1800",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "9ca85ddb34d7a70724de91cf8f47f1ebb0cb07eb70014a0dd9007b8beca26931"
+  },
+  {
+    "mission": "RR-6",
+    "scenario": "primary",
+    "requests": 20,
+    "effects": 1403,
+    "schedule_sha256": "ac8470b8184b9d3c4ab79f927ef293fefd1397be60f95f598cfaf53f3c47a5fe"
+  },
+  {
+    "mission": "RR-6",
+    "scenario": "shorter",
+    "requests": 20,
+    "effects": 1403,
+    "schedule_sha256": "31047a927389cd9f8861f6b5988ba246af05f955d78c37b48675baaca66c53e3"
+  },
+  {
+    "mission": "RR-6",
+    "scenario": "longer",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "81baa8eada46c903d88f7901e57b4325709dc19b84763432e7a90dcc6525c733"
+  },
+  {
+    "mission": "RR-6",
+    "scenario": "level",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "3770d0ba253f346ba7993aa3b12a3558f6cb602739fe69e1d891ba95e11aa492"
+  },
+  {
+    "mission": "RR-6",
+    "scenario": "local300",
+    "requests": 20,
+    "effects": 1451,
+    "schedule_sha256": "7764b507a8c9bc81e1bd9429f820a051a14159adb1ba7b9dedd74ff746395be9"
+  },
+  {
+    "mission": "RR-6",
+    "scenario": "local900",
+    "requests": 20,
+    "effects": 1451,
+    "schedule_sha256": "7d2af36b070707010ba8afab7d4995670e4c86bf76ef9964fce7f23334be32b7"
+  },
+  {
+    "mission": "RR-6",
+    "scenario": "ground0",
+    "requests": 20,
+    "effects": 1403,
+    "schedule_sha256": "75368b0f32563ebd2a3a0e015913fdcbc4b544b7583e4f7fc49984e1f3c9003b"
+  },
+  {
+    "mission": "RR-6",
+    "scenario": "ground300",
+    "requests": 20,
+    "effects": 1403,
+    "schedule_sha256": "a26a421559271ef54eba5d62e75739d8fda36e3d30a83323a1c89af21ff3084e"
+  },
+  {
+    "mission": "RR-6",
+    "scenario": "ground1800",
+    "requests": 20,
+    "effects": 1403,
+    "schedule_sha256": "92230a7aa98646661c528f3130a26d5cc5b2b530cb47ace0e97f711fd7e92304"
+  },
+  {
+    "mission": "RR-7",
+    "scenario": "primary",
+    "requests": 370,
+    "effects": 46516,
+    "schedule_sha256": "32b41edf06ba30be6527590a127a89f8d8fdc498f3e2085ba2efade2ca88428b"
+  },
+  {
+    "mission": "RR-7",
+    "scenario": "shorter",
+    "requests": 290,
+    "effects": 23494,
+    "schedule_sha256": "1f3f2cac87b3b824449bdd6422eac63493419d74dcdd562e730be9526933ab9f"
+  },
+  {
+    "mission": "RR-7",
+    "scenario": "longer",
+    "requests": 965,
+    "effects": 374353,
+    "schedule_sha256": "682e915625de8d0d10efec01300d14b4f39bc30a4757677cb7076a5068cac083"
+  },
+  {
+    "mission": "RR-7",
+    "scenario": "level",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "99c942b51f7fff69c5fcb1f1503392b6448551ce8f8649758ac66cba161e6d0a"
+  },
+  {
+    "mission": "RR-7",
+    "scenario": "local300",
+    "requests": 370,
+    "effects": 47290,
+    "schedule_sha256": "ec6a4c867e9d9813ebca5a3b078b12dde6c2b2ac5b914ecb7b751b899bbbc437"
+  },
+  {
+    "mission": "RR-7",
+    "scenario": "local900",
+    "requests": 370,
+    "effects": 49135,
+    "schedule_sha256": "c3c766d31c88f05290a6ec1395478e99ee9ee1ee2088ca0ed50d9a9d35b46a09"
+  },
+  {
+    "mission": "RR-7",
+    "scenario": "ground0",
+    "requests": 295,
+    "effects": 35939,
+    "schedule_sha256": "a7b02c6138ab62e01c7856b9c6413a9b09499e66f1335f169deff0dd73edcd28"
+  },
+  {
+    "mission": "RR-7",
+    "scenario": "ground300",
+    "requests": 295,
+    "effects": 36755,
+    "schedule_sha256": "9bdaf722853c10ce7aa69d37775c29db43066c108db37ab8470e24bbf0a7fc68"
+  },
+  {
+    "mission": "RR-7",
+    "scenario": "ground1800",
+    "requests": 295,
+    "effects": 37523,
+    "schedule_sha256": "958a0f25bb1ba23b058aa34a38a0a7aaa5940619f8f6a5094900bed5f420e55f"
+  },
+  {
+    "mission": "RR-9",
+    "scenario": "primary",
+    "requests": 265,
+    "effects": 39323,
+    "schedule_sha256": "5f2b31509d3679d4742fc5ed8ef59cffd811153a4a4c9effa84115a68b9e1c8f"
+  },
+  {
+    "mission": "RR-9",
+    "scenario": "shorter",
+    "requests": 145,
+    "effects": 11815,
+    "schedule_sha256": "72fa4cec4e0a400f15f5d1714a8655f3eb0190a54324d51ac3fa8400f496cbcd"
+  },
+  {
+    "mission": "RR-9",
+    "scenario": "longer",
+    "requests": 980,
+    "effects": 483530,
+    "schedule_sha256": "6d1c6a213ed39cf627ab8c0ef2e5c5e11737e88d278b0bc843722df326291e5b"
+  },
+  {
+    "mission": "RR-9",
+    "scenario": "level",
+    "requests": 0,
+    "effects": 0,
+    "schedule_sha256": "594c3ec5f0507cde1ae1fd5de1aa7e10ba29b1453d976359970553877201ba54"
+  },
+  {
+    "mission": "RR-9",
+    "scenario": "local300",
+    "requests": 265,
+    "effects": 39641,
+    "schedule_sha256": "e6564f44cc732393e333a6f7972b06f4e68e9d69023028842fbf5b9fbd7a8427"
+  },
+  {
+    "mission": "RR-9",
+    "scenario": "local900",
+    "requests": 265,
+    "effects": 40820,
+    "schedule_sha256": "4a031ff4471164b361b5958741ca319cbefd54e81f314b7cbd2c3f702736d8f1"
+  },
+  {
+    "mission": "RR-9",
+    "scenario": "ground0",
+    "requests": 210,
+    "effects": 29979,
+    "schedule_sha256": "8690b3557e4fa557dd744f6a35ad64472afa80cf9c52a5eb8b508337aff267fa"
+  },
+  {
+    "mission": "RR-9",
+    "scenario": "ground300",
+    "requests": 210,
+    "effects": 30619,
+    "schedule_sha256": "5df4f06c6ee11453c9b9cea3b33fe18f014f5a197ad99b6b0ab5a90b39e89458"
+  },
+  {
+    "mission": "RR-9",
+    "scenario": "ground1800",
+    "requests": 210,
+    "effects": 31227,
+    "schedule_sha256": "3db67dffa81ad0381ad23e338ef9351a8d69abdd9c7b7543c74dddae9c774e6c"
+  }
+]

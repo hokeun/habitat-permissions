@@ -1,0 +1,9 @@
+case,grant_s,issue_s,execute_s,grant_ttl_s,session_until_s,granted_incident,active_incident,role_ok,ground_withdraw_s,onboard_receives_s,useful_at_execution,session_model,role_expiry,role_expiry_incident
+timely,0,5,10,60,180,A,A,1,,,1,1,1,1
+closed_before_execution,0,4,10,60,180,A,,1,,,0,1,1,0
+earlier_request_during_second_incident,0,12,40,60,180,A,B,1,,,0,1,1,0
+withdrawal_not_yet_received,0,5,30,60,180,A,A,1,15,50,0,1,1,1
+withdrawal_now_received,0,5,50,60,180,A,A,1,15,50,0,1,0,0
+useful_slow_request,0,4,55,60,180,A,A,1,,,1,1,1,1
+expiry_boundary,0,6,60,60,180,A,A,1,,,1,1,0,0
+session_expired,0,3,40,60,40,A,A,1,,,1,0,0,0
