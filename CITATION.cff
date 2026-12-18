@@ -5,5 +5,5 @@ title: "Experiments for Context-Based Authorization for Embodied Agents in Deep-
 authors:
   - family-names: Kim
     given-names: Hokeun
-repository-code: "https://github.com/hokeun/ieee-space-experiments"
+repository-code: "https://github.com/hokeun/habitat-permissions"
 license: BSD-2-Clause

@@ -1,15 +1,14 @@
 # Reproducing the paper exhibits
 
-Use the [software requirements and quick start](README.md#reproduce-the-results) in the project README. The archive contains the source, tests, inputs and selected evidence. To verify an extracted archive before running the analysis, use one command from the archive root.
+Follow the [installation and clone instructions](README.md#reproduce-the-results). The repository contains the source, tests, input data and selected measurements. To revisit a particular revision, use a fresh clone and substitute the full Git commit for `COMMIT` below.
 
 ```sh
-# macOS
-shasum -a 256 -c SHA256SUMS
-# Linux
-sha256sum --check SHA256SUMS
+git switch --detach COMMIT
+make reproduce
+git status --short
 ```
 
-Run `make reproduce`. The checksums file is specific to the packaged ZIP. A Git checkout can run the same analysis directly. The build verifies the archived run, inputs and schedules before exporting the tables and plots.
+The build verifies the recorded run, inputs and schedules before exporting the tables and plots. In a clean clone, `git status --short` should remain empty after the replay. The generated results are local to the checkout.
 
 ## Reading the results
 

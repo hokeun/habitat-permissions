@@ -1,6 +1,6 @@
 PYTHON ?= python3
 # Direct "results" exports to the existing companion paper when present.
-# Reproduction and packaging always stay inside the experiment tree.
+# Reproduction always stays inside the experiment tree.
 PAPER_DIR ?= $(if $(wildcard ../ieee-space-paper/Makefile.space),../ieee-space-paper/generated)
 .NOTPARALLEL:
 .PHONY: check verify-data pilot
@@ -27,12 +27,6 @@ results: verify-data
 
 reproduce: override PAPER_DIR :=
 reproduce: check-study pilot results
-
-ifneq ($(wildcard tools/package_artifact.py),)
-.PHONY: artifact
-artifact: reproduce
-	source tools/local-env.sh && $(PYTHON) -B tools/package_artifact.py
-endif
 
 live:
 	@if [ ! -r /proc/cpuinfo ]; then echo "The archived live runner needs Linux for CPU metadata. Use make reproduce for offline replay on macOS or Linux." >&2; exit 1; fi

@@ -9,13 +9,16 @@ The crew suspects a blockage and authorizes a free-flying robot to record the af
 
 ## Reproduce the results
 
-From the repository root or the extracted archive, run
+Clone the repository and run the study from its root. Record the commit printed by `git rev-parse HEAD` with your results.
 
 ```sh
+git clone https://github.com/hokeun/habitat-permissions.git
+cd habitat-permissions
+git rev-parse HEAD
 make reproduce
 ```
 
-This runs offline on **macOS or Linux**. It needs no other repository, credentials, Java service or hardware. Install the following tools on your path before running it.
+After cloning, the analysis runs offline on **macOS or Linux**. It needs no other repository, credentials, Java service or hardware. Install the following tools on your path before running it.
 
 | Tool | Requirements |
 | --- | --- |
@@ -53,12 +56,11 @@ The exploratory RR-7 week has two source versions. Of 2,003 shared timestamps, 1
 ## Other commands
 
 - `make check-study` runs the tests without typesetting the figures.
-- `make results PAPER_DIR=/path/to/generated` exports the exhibits to a manuscript. With no override, this target also exports to a sibling `ieee-space-paper/generated/` if the companion Makefile is present. `make reproduce` and `make artifact` stay in the experiment tree.
-- `make artifact` builds `dist/habitat-authorization.zip` and its SHA-256 file. It unpacks the archive in a clean directory, reruns the study and compares the exhibits and manifest. The [packager](tools/package_artifact.py) includes only named files and the selected capture.
+- `make results PAPER_DIR=/path/to/generated` exports the exhibits to a manuscript. With no override, this target also exports to the companion paper if its Makefile is present. `make reproduce` always keeps the results in the experiment tree.
 - The [optional live measurement](ARTIFACT.md#optional-new-sst-measurement) requires a separate Linux setup and network access. A new measurement leaves the selected run unchanged.
 
 ## Citation and licensing
 
-Use [CITATION.cff](CITATION.cff) to cite the software. Record the Git revision or archive checksum and the run identifiers `sst-20261209T073400307144Z` and `pose-470552c5ef`.
+Use [CITATION.cff](CITATION.cff) to cite the software. Include the Git commit and the run identifiers `sst-20261209T073400307144Z` and `pose-470552c5ef`.
 
 The original experiment code is distributed under the [BSD 2-Clause License](LICENSE). The [third-party materials](docs/SOURCES.md) retain their own terms, including the [Apache 2.0 license](data/isaac/LICENSE) for the three ISAAC target files. The measurements are courtesy of NASA’s Open Science Data Repository. No NASA endorsement is implied.
