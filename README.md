@@ -1,8 +1,8 @@
 # Context-Based Authorization for Embodied Agents in Deep-Space Habitats
 
-**Hokeun Kim · Arizona State University · [hokeun@asu.edu](mailto:hokeun@asu.edu)**
+**Hokeun Kim**
 
-A crew member permits a free-flyer to record the aft vent during incident A. By the time the recorder handles the request, incident B may have replaced A, or the camera may face another vent in the same bay. The experiments test which facts the recorder needs at that instant.
+The crew suspects a blockage and authorizes a free-flying robot to record the aft vent in bay 5 during incident A. By the time the recorder handles the request, incident B may have replaced A, or the camera may face the forward vent in the same bay. The experiments test which facts the recorder needs at that instant.
 
 - **Temporal replay.** A Java [Secure Swarm Toolkit (SST) Auth](https://github.com/iotauth/iotauth/tree/3c3c7f71b42cc21138427ff92c8132f891a31273), a Node.js client and a separate Node.js recorder ran on one Linux host. Six weeks of measured ISS cabin CO₂ drove simulated incidents, grants, queue delays and withdrawals. A permitted action appended an in-memory recording-start record. The replay checks the archived decisions and uses the measured timing samples.
 - **Camera model.** An independent [offline experiment](docs/HABITAT_POLICIES.md) uses three NASA ISAAC vent targets. All poses, motions, privacy reports and crew decisions are simulated. No robot or camera was connected. The SST timing measurements exclude this model.

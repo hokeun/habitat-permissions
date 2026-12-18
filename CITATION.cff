@@ -5,7 +5,5 @@ title: "Experiments for Context-Based Authorization for Embodied Agents in Deep-
 authors:
   - family-names: Kim
     given-names: Hokeun
-    affiliation: Arizona State University
-    email: hokeun@asu.edu
 repository-code: "https://github.com/hokeun/ieee-space-experiments"
 license: BSD-2-Clause

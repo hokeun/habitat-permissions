@@ -279,7 +279,7 @@
     "tools/table_replay.js": "16b678d083c1782e8225547a5cc9daee45ccce18a982b4515ef4d09ed1c798f8",
     "tools/habitat.py": "0f8e7d13fd01b85e53c6f3ae567c871dda759f867b55cee270a948ab2238f326",
     "tools/vents.tex": "0c9d163e81d0ff03910da216cce161d9bfbb29e0d52f8a33b6b85248dbf5680f",
-    "tools/check_results.py": "7ecb02d59b5f9b769beac7b84ce891c98c5f620002a15a11c16fc18f2ce94bfc"
+    "tools/check_results.py": "af043fd738fc69eff0172b561f1f88ef53192883e4d4829d7c2442ad5082768b"
   },
   "data_manifests": {
     "data/pilot/manifest.json": "305c0df50f48202fbdfafe87f0a66592906cd9d239282ed79c9e4ed2392565f2",

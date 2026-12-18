@@ -1,17 +1,58 @@
 """Check the reported contrasts independently of TeX and the table formatter."""
 
+from collections import Counter
 import csv
+import gzip
 import json
-from pathlib import Path
 
-from eda_records import sha
+from eda_records import ROOT, sha
 
-RESULTS = Path(__file__).resolve().parents[1] / "outputs/results"
+RESULTS = ROOT / "outputs/results"
 
 
 def expect(label, actual, expected):
     if actual != expected:
         raise ValueError(f"{label}: found {actual!r}, expected {expected!r}")
+
+
+def check_rr3_timing(results, run_id, lifetime):
+    """Join the recorded policy responses to request times for Fig. 3 and Table III."""
+    capture = ROOT / "evidence" / run_id / "decisions.jsonl.gz"
+    schedules = results.parent / "study" / "RR-3"
+    scenarios = {"primary": lifetime, "ground300": 3901, "ground1800": 3901}
+    decisions = {name: {} for name in scenarios}
+    with gzip.open(capture, "rt") as stream:
+        for line in stream:
+            entry = json.loads(line)
+            name = entry["scenario"]
+            if entry["mission"] == "RR-3" and name in decisions:
+                decisions[name][entry["id"]] = entry["result"]
+
+    for name, ttl in scenarios.items():
+        folder = schedules / name
+        meta = json.loads((folder / "schedule.json").read_text())["meta"]
+        index = meta["ttls"].index(ttl)
+        with (folder / "requests.csv").open() as stream:
+            rows = list(csv.DictReader(stream))
+        recorded = decisions[name]
+        if name == "primary":
+            differing = [
+                r for r in rows
+                if recorded[r["id"]]["any"][index] != recorded[r["id"]]["incident"][index]
+            ]
+            expect("RR-3 incidents with different alarm decisions", len({r["incident"] for r in differing}), 4)
+            times = Counter((int(r["queue_s"]), int(r["age_s"])) for r in differing)
+            expect("RR-3 queue and grant ages", times, {(3600, 5400): 3, (3600, 6300): 3})
+        else:
+            ground = [r for r in rows if r["cause"] == "ground"]
+            expect(name + " request ages", Counter(int(r["age_s"]) for r in ground), {300: 7, 900: 6, 3600: 2})
+            expect(name + " issued at opening", all(r["grant_s"] == r["issue_s"] for r in ground), True)
+            for policy in ("fixed", "any", "incident"):
+                allowed = Counter(
+                    int(r["queue_s"]) for r in ground if recorded[r["id"]][policy][index] == "1"
+                )
+                expected = {300: 7} if name == "ground300" else {300: 7, 900: 6}
+                expect(f"{name} {policy} admitted before delivery", allowed, expected)
 
 
 def check(results=RESULTS):
@@ -45,6 +86,7 @@ def check(results=RESULTS):
         if r["policy"] == "fixed" and r["useful_fulfilled"] == r["useful"]
     )
     expect("RR-3 minimum lifetime at full completion", best, 6601)
+    check_rr3_timing(results, manifest["run_id"], best)
     for ttl, useful, obsolete in [(3901, 256, [42, 0, 0]), (best, 280, [84, 6, 0])]:
         cells = {r["policy"]: r for r in rr3 if int(r["ttl_s"]) == ttl}
         for policy, count in zip(("fixed", "any", "incident"), obsolete):
