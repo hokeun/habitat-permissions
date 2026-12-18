@@ -48,6 +48,14 @@ class StudyTests(unittest.TestCase):
     def test_official_table_and_api_are_distinct_sources(self):
         pairs=source_comparison()
         self.assertEqual((pairs["RR-7"]["common"],pairs["RR-7"]["different"],pairs["RR-7"]["max_difference_ppm"]),(2003,1385,285))
+        alignment = pairs["RR-7"]["array_alignment"]
+        self.assertEqual((alignment["timestamp_count"], alignment["iss_count"], alignment["ground_count"]),
+                         (21949, 21948, 21948))
+        self.assertEqual(alignment["by_reading_offset"], {
+            "-1": {"compared": 2003, "exact": 2003},
+            "0": {"compared": 2003, "exact": 618},
+            "1": {"compared": 2003, "exact": 446},
+        })
         self.assertTrue(all(not v["different"] and not v["api_only"] and not v["table_only"]
                             for m,v in pairs.items() if m!="RR-7"))
 

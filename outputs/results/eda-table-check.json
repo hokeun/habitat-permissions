@@ -1,8 +1,10 @@
 {
   "source": "https://visualization.osdr.nasa.gov/eda/data_tables",
   "date": "2026-12-09",
-  "input_sha256": "eb5c102fd54f37a124fe166b34f7805301162550780b7c4589bea043c8428a1d",
-  "gzip_sha256": "860e5e99939673e13445c8decd58d7121eee420485648b1db5175aa2733b3470",
+  "page_sha256": "eb5c102fd54f37a124fe166b34f7805301162550780b7c4589bea043c8428a1d",
+  "input": "data/eda/raw/data_tables_co2.json.gz",
+  "input_sha256": "89e975804711f5b472932479294c28e39ceda6eaa6e0c9659828c77ff63636a4",
+  "gzip_sha256": "3ccbd0e1e44d980e704216cc7d8d68d77596c2297bf0fc862a10c63645ff9bef",
   "mission_comparisons": {
     "RR-1": {
       "common": 2013,
@@ -142,7 +144,26 @@
           "table_iss": 3666.0,
           "table_ground": 3670.0
         }
-      ]
+      ],
+      "array_alignment": {
+        "timestamp_count": 21949,
+        "iss_count": 21948,
+        "ground_count": 21948,
+        "by_reading_offset": {
+          "-1": {
+            "compared": 2003,
+            "exact": 2003
+          },
+          "0": {
+            "compared": 2003,
+            "exact": 618
+          },
+          "1": {
+            "compared": 2003,
+            "exact": 446
+          }
+        }
+      }
     },
     "RR-9": {
       "common": 2016,

@@ -1,5 +1,6 @@
 """Compare official Data Tables to the API and replay the alternate RR-7 cabin series."""
 
+import argparse
 import csv
 import gzip
 import hashlib
@@ -24,8 +25,10 @@ from summarize import (
 )
 from collections import Counter
 
-PAGE = DATA / "raw/data_tables.html.gz"
+TABLES = DATA / "raw/data_tables_co2.json.gz"
+TABLES_HASH = "89e975804711f5b472932479294c28e39ceda6eaa6e0c9659828c77ff63636a4"
 PAGE_HASH = "eb5c102fd54f37a124fe166b34f7805301162550780b7c4589bea043c8428a1d"
+FIELDS = ("time_", "co2_iss_", "co2_ground_")
 
 
 def value(cell):
@@ -35,28 +38,44 @@ def value(cell):
     return round(float(cell), 2)
 
 
-def source_comparison():
-    page = gzip.decompress(PAGE.read_bytes())
+def verify_page(path):
+    """Check the public numeric extract against an optional original page capture."""
+    page = gzip.decompress(path.read_bytes())
     if hashlib.sha256(page).hexdigest() != PAGE_HASH:
         raise ValueError("Data Tables snapshot differs")
     script = re.search(
         rb'<script id="data" type="application/json">(.*?)</script>', page, re.DOTALL
     )
     arrays = json.loads(json.loads(script.group(1))["telemetry_data"])
+    keys = [k + w["mission"] for w in read(DATA / "manifest.json")["windows"] for k in FIELDS]
+    payload = json.dumps({k: arrays[k] for k in keys}, separators=(",", ":"), sort_keys=True,
+                         allow_nan=False).encode()
+    if payload != gzip.decompress(TABLES.read_bytes()):
+        raise ValueError("Data Tables extract differs from the archived arrays")
+
+
+def source_comparison():
+    payload = gzip.decompress(TABLES.read_bytes())
+    if hashlib.sha256(payload).hexdigest() != TABLES_HASH:
+        raise ValueError("Data Tables extract differs")
+    arrays = json.loads(payload)
     report = {}
     for w in read(DATA / "manifest.json")["windows"]:
         m = w["mission"]
         start, end = w["utc_interval"]
-        series = [arrays[k + m] for k in ("time_", "co2_iss_", "co2_ground_")]
-        cabin, ground = {}, {}
-        for timestamp, iss, control in zip(*series):
+        times, readings, controls = (arrays[k + m] for k in FIELDS)
+        cabin, ground, indices = {}, {}, {}
+        # The portal displays values by array index. Preserve its order during the check.
+        for i, timestamp in enumerate(times):
             utc = timestamp.replace(" ", "T") + ":00Z"
             if start <= utc < end:
+                iss = readings[i]
                 if value(iss) is not None:
                     if utc in cabin:
                         raise ValueError("Duplicate table cabin timestamp")
                     cabin[utc] = value(iss)
-                ground[utc] = value(control)
+                    indices[utc] = i
+                ground[utc] = value(controls[i])
         api = {
             r["time"]: r["co2_iss"]
             for r in read(ROOT / w["raw"])
@@ -78,6 +97,17 @@ def source_comparison():
             ],
         )
         if m == "RR-7":
+            # Diagnostic only. Neither replay uses shifted readings. Index before sorting,
+            # since array order can differ from chronological order across a day boundary.
+            offsets = {}
+            for delta in (-1, 0, 1):
+                pairs = [(api[t], value(readings[indices[t] + delta])) for t in common
+                         if 0 <= indices[t] + delta < len(readings)]
+                offsets[str(delta)] = dict(compared=len(pairs), exact=sum(a == b for a, b in pairs))
+            report[m]["array_alignment"] = dict(
+                timestamp_count=len(times), iss_count=len(readings), ground_count=len(controls),
+                by_reading_offset=offsets,
+            )
             with (DATA / "RR-7_table_cabin_co2.csv").open("w", newline="") as f:
                 writer = csv.writer(f, lineterminator="\n")
                 writer.writerow(["timestamp_utc", "cabin_co2_ppm"])
@@ -158,8 +188,10 @@ def audit():
     report = dict(
         source="https://visualization.osdr.nasa.gov/eda/data_tables",
         date="2026-12-09",
-        input_sha256=PAGE_HASH,
-        gzip_sha256=sha(PAGE),
+        page_sha256=PAGE_HASH,
+        input=str(TABLES.relative_to(ROOT)),
+        input_sha256=TABLES_HASH,
+        gzip_sha256=sha(TABLES),
         mission_comparisons=source_comparison(),
         rr7_alternative=alternative(),
     )
@@ -169,6 +201,12 @@ def audit():
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--verify-page", type=Path, help="Also compare with the original gzipped HTML")
+    args = parser.parse_args()
+    if args.verify_page:
+        verify_page(args.verify_page)
+        print("Verified the Data Tables extract against the original page.")
     comparison = audit()
     print("RR-7 table source", comparison["mission_comparisons"]["RR-7"])
     print("RR-7 alternative", comparison["rr7_alternative"]["frozen_rows"])

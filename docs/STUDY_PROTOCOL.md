@@ -1,48 +1,57 @@
-# Experiment plan
+# Recorder study protocol
 
-## The decision to study
+A crew member authorizes a diagnostic agent to record a specified vent during one incident. A request may still be queued when that incident ends. The study asks whether the recorder can distinguish a useful request from an obsolete one with the information available at execution.
 
-A crew member authorizes one onboard diagnostic agent to request a detailed recording for a specific simulated cabin CO₂ incident. The service may dequeue the request later. At the point where it would start recording, is that request still authorized and useful? The effect in the prototype is a logged recording request. No physical system is connected, and a higher-rate signal cannot be reconstructed from the cabin records.
+## Workload and evaluation split
 
-Link the authenticated agent, allowed operation, and incident identifier to the grant at the service. The service owns the incident state. An agent-supplied identifier alone is insufficient. Start with one grant per incident. Use a scripted diagnostic agent so policy comparisons see identical work. A language model is unnecessary for this research question.
+1. **Development.** The [pilot](PILOT.md) used RR-1. We selected the shortest integer lifetime that retained every useful RR-1 request, 3,901 s. The [design lock](../data/design-lock.json) and [workload](../examples/study.json) fix the original selection rule, alarm, request intervals, delays and sensitivities. Reproduction checks the lock against the pilot.
+2. **Evaluation.** RR-3 was held out. The additional RR-5 and RR-6 periods start on the first full UTC day after each mission's initial table observation. RR-4 had no time array. RR-5 supplied one constant value and no complete incident. We retain the empty cohort.
+3. **Exploration.** After inspecting the original four weeks, we selected the next two missions with time arrays, RR-7 and RR-9. The [extension](../examples/extension.json) starts each window 15 calendar days after the first recorded date. The [source notes](SOURCES.md#rr-7-array-order) document the alternative RR-7 table replay.
 
-## What is ready
+The window includes the start and excludes the end. We omit null readings, split at gaps over ten minutes and never interpolate. At each observation the generator computes the deviation from the mean of at least nine preceding samples in the last hour. A nonpositive deviation arms the alarm. A deviation of at least 150 ppm opens an incident and a nonpositive deviation closes it. Only complete incidents produce grants. A final incomplete incident can still change the alarm visible to a pending request.
 
-Run the following commands from the experiments repository. Python 3.9 or newer and its standard library suffice for these commands.
+## Events and authority
 
-```sh
-make -f Makefile.space verify-data
-make -f Makefile.space check
-make -f Makefile.space pilot
-```
+[The workload generator](../tools/workload.py) issues requests at opening and every 900 s while authority persists. Each issue produces delays of 0, 30, 300, 900 and 3,600 s. Executions outside a segment are omitted. The paired delays share their underlying incident. They are dependent observations.
 
-Equivalent standalone commands are `python3 -B tools/prepare_traces.py`, `python3 -B -m unittest discover -s tests -p test_starter.py -v`, and `python3 -B tools/pilot_replay.py`. Outputs are written to `outputs/pilot-model/RR-1/`. They include each issued request, one decision per policy and grant lifetime, summary counts, a labeled SVG tradeoff plot, and the input/configuration record. Repeating the same issue time at different queue delays creates paired scenarios. These are not independent observations of crew behavior. This initial program uses a Python model of the three policies. It does not exercise SST or measure decision latency.
+The nine scenarios per week cover the primary rule, closing at +75 or −75 ppm, absolute opening and closing levels of 3,200 and 2,900 ppm, local delays of 300 and 900 s, and withdrawal delays of 0, 300 and 1,800 s. In withdrawal scenarios, ground control withdraws authority 60 s after every third complete incident opens if it remains open then. New requests stop at withdrawal. The recorder learns of the change only on delivery.
 
-The two trace excerpts are measured ISS cabin CO₂. The episode boundaries, requests, grants, and any crew or ground decisions are simulated. `data/pilot/manifest.json` identifies the original archived CSVs, their checksums, the exact UTC windows, the ISS column, the nominal sampling interval and observed gaps. RR-1 is for development. RR-3 is the first held-out window. Extra periods from the official Environmental Data App improve the final study.
+A trusted controller advances simulated time and delivers local events before executions at the same instant. Opening B replaces A. A late closure naming A leaves B open. A separate evaluator uses the original event times. Neither its labels nor its clock come from the requesting client.
 
-The starter generates a workload from deviations above the preceding hour's mean. Its example opens an incident at a deviation of 150 ppm and closes it when the deviation falls to zero, using at least nine prior samples. It never uses future measurements in that mean. It splits the time series across gaps over ten minutes and discards incidents censored at a boundary. These are software workload settings with no medical or flight-operational meaning. An initial fixed-level example (3,200/2,900 ppm) produced zero complete incidents on the chosen RR-1 week. Reproduce it with `python3 -B tools/pilot_replay.py --config examples/level_sensitivity.json --out outputs/pilot-level/RR-1`. Retain zero-event periods with denominators and blank fractions. Choose and document a rule on development data before evaluating held-out periods.
+## Policy comparison
 
-## Implement and measure
+The [recorder](../service/recorder.js) rejects duplicates, retains the authenticated peer on enqueue and checks the session at release. A permit appends one in-memory record tagged with request, policy, lifetime and execution time. Each arm sees the same delivery history and requests.
 
-1. **Establish the real SST baseline.** Read the pinned integration instructions in `SOURCES.md`. The helper `bash tools/sst_smoke.sh` fetches that revision into a disposable sibling dependencies folder and runs its documented single-Auth, Node-to-Node test. A successful upstream example establishes basic connectivity. Extend a local test application to carry the diagnostic request over SST. Observe a fresh grant, a successful authorized request, a routine withdrawal at Auth, the decision for a fresh key request, and the documented behavior of an existing session. Use a local test configuration and record the actual policy expiry, session-key lifetime, and endpoint behavior. If the pinned version behaves differently from the model, update the model and paper and keep the original test evidence.
-2. **Implement all three service policies.** Compare authenticated-session behavior, role plus expiration at execution, and role plus the same expiration and the current incident. Keep roles, operations, messages, workload, and underlying session the same for the latter two. Both should account for locally known withdrawals. Use half-open lifetimes so an operation executed exactly at expiration is denied. Give simultaneous local closure and execution a declared ordering. Keep the check and simulated effect together. Store a request ID so duplicate entries can be distinguished from distinct requests.
-3. **Keep intended authority separate from onboard knowledge.** The test harness records when the crew closes an incident and when a ground withdrawal is issued. The service receives only locally observed events and updates actually delivered to it. Exercise timely execution, closure in the queue, a request for incident A during incident B, and a ground withdrawal delayed until connectivity returns. Test arrival on both sides of an update. Include a case with local event-processing delay. The checked-in CSV gives expected outcomes for eight boundary cases. For the final runs, derive reference labels independently from the scenario event log. The offline replay assumes immediate onboard closure and cannot validate an implementation guarantee.
-4. **Use a credible comparison.** Sweep grant lifetime from issuance, and use the best fixed-expiration results at comparable useful completion. Include an inexpensive control that checks whether *any* alarm is open. It helps isolate the value of identifying the specific incident. If an onboard per-incident cancellation already matches the proposed check, report where the mechanisms are equivalent and compare cost. Never credit SST with the application-level incident check.
-5. **Run the actual study.** Start with RR-1, then the held-out RR-3 window. Compare representative timestamps, units, and the distinction between cabin and ground-control values with the official EDA export when available. Archive the official inputs and their own checksums if used. Add additional disjoint periods where feasible. Freeze workloads and tuning choices on development data. Save the same request/event stream for every policy. Vary onboard queue delay and ground communication interruption separately. Justify ranges or label them as sensitivity tests. Save random seeds for stochastic workloads. Compare checks in the same process for local overhead and across an actual local SST connection for end-to-end timing. Include warm-up, repetitions, and machine details. Simulate long communication delays using an experiment clock.
-6. **Export evidence to the paper.** Write one command in this repo to regenerate plots, tables, the result text fragment, and a small manifest linking each output to input hashes, code version and run IDs. Copy those small products into the paper repo under `generated/`. The paper should build independently after export. Keep raw data, dependencies, credentials, scratch logs, and experiment code out of the manuscript repo.
-
-## Outcomes to report
-
-| Quantity | Denominator or interpretation |
+| Policy | Decision at execution |
 | --- | --- |
-| Useful completion | Requests that were originally authorized and remain useful at the scheduled effect time. Show how many of these are actually fulfilled. |
-| Obsolete fulfillment | Requests initially authorized whose incident is closed or whose authority was withdrawn before the scheduled effect. Show how many are fulfilled. Separate local closures from ground withdrawals. |
-| Overall completion | Also report originally authorized requests fulfilled while still useful divided by all originally authorized requests. This shows what queue delays alone cost. |
-| Local overhead | Report median and 95th-percentile measured latency and sample count. Separate the application decision, the authenticated local exchange, and any modeled delay. |
-| Generalization | Give counts and paired differences by mission window and incident. Replaying one trace with multiple seeds does not create independent space missions. |
+| Session | Require an active authenticated channel and a valid modeled session. |
+| Fixed lifetime | Also check principal, grant, incident binding, operation, delivered withdrawals and age strictly below the lifetime. |
+| Any alarm | Require the fixed checks and an open incident. |
+| Named incident | Require the fixed checks and an open incident matching the grant. |
+| Grant cancellation | Apply the fixed checks and invalidate the grant at closure or replacement. |
 
-A useful first figure plots obsolete fulfillment against useful completion over fixed lifetimes, with per-period counts available. A second figure or table can show how delay in receiving local or ground updates changes the result. State when fixed expiration suffices, when preserving the incident identity helps, and how far these findings depend on the chosen workload. A zero difference can be an informative result.
+Each incident has one nonreused grant. Under identical deliveries the named and cancellation policies agreed. For integer times, testing one second and one second beyond every distinct request age covers all expiration outcomes. We report the development lifetime and a separate hindsight optimum per week.
 
-## Deliverables for the local agent
+## Recorded and reconstructed evidence
 
-Keep runnable code, tests, source pins, normalized inputs, provenance, and run manifests in this repository. Provide a one-page pilot summary and a reproducibility command. Update the manuscript with only findings supported by recorded runs. If SST setup or an external download fails, diagnose it and continue the independent replay, data checks, and manuscript work. Clearly label any evidence that could not be obtained.
+The [selected SST capture](../evidence/sst-20261209T073400307144Z/run.json) identifies the implementation and archived files. [The lifecycle record](../evidence/sst-20261209T073400307144Z/lifecycle.json) shows a one-hour delegation and a 20-minute key. The grant response contained 20-minute validity strings and zero numeric validity fields. The returned key had a relative duration of 1,200,000 ms and an absolute deadline about 20 minutes away. A fresh key request failed after withdrawal while the original channel answered a ping. The simulated 24-hour session horizon is separate from those observations.
+
+The client submitted requests over authenticated loopback. A separate benchmark rotated the five policies across three batches of immediately useful requests. Each batch discarded 50 warm-ups and kept 200 samples per policy. Server time covers the decision and append after dequeue. Client time covers serialization through the reply. No modeled delay, handshake, image processing or persistence contributes to those intervals.
+
+For every mission and scenario, `make reproduce` writes the following files under `outputs/study/<mission>/<scenario>/`.
+
+| File | Role |
+| --- | --- |
+| `schedule.json` | Local events, submissions, execution times and ordered lifetimes in `meta.ttls`. |
+| `reference-events.json` | Original scenario events, including changes still in transit. |
+| `requests.csv` | Per-request labels computed from the original history. |
+
+Each line of [decisions.jsonl.gz](../evidence/sst-20261209T073400307144Z/decisions.jsonl.gz) gives a mission, scenario, request ID and five policy strings. Character *i* records the decision at lifetime index *i*. A one means one simulated recording started. [The verifier](../tools/summarize.py) reconstructs every decision from delivered events, compares schedule hashes and checks the journal counts against [recorded receipts](../evidence/sst-20261209T073400307144Z/schedules.json).
+
+## Denominators
+
+- **Useful completion** divides useful effects by all requests whose incident and authority persist at execution.
+- **Obsolete fulfillment** divides obsolete effects by all requests whose incident has closed or whose authority has been withdrawn. Closure takes precedence when both apply. The ground-only cohort contains withdrawals during an open incident.
+- **Overall useful completion** divides useful effects by all requests originally authorized and retained for evaluation.
+
+Empty rates remain blank. The [exhibit guide](../ARTIFACT.md) maps the result files to the paper. The [camera model](HABITAT_POLICIES.md) has a separate identifier and no temporal alignment with the CO₂ weeks.

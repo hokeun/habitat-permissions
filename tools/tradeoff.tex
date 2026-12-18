@@ -11,6 +11,10 @@
 \input{capture-id}
 \begin{document}
 \begin{tikzpicture}
+\pgfplotsset{
+  any alarm/.style={color=alarmred,dashed,thick,mark=triangle*,mark size=2pt},
+  named incident/.style={color=namedgreen,thick,mark=+,mark size=2.5pt}
+}
 \begin{axis}[
 width=8.65cm,height=6cm,axis lines=left,axis line style={gray!80},
 xmin=0,xmax=105,ymin=-4,ymax=106,xtick={0,20,40,60,80,100},ytick={0,20,40,60,80,100},
@@ -19,14 +23,25 @@ tick label style={font=\footnotesize},label style={font=\small},
 grid=major,grid style={gray!18},tick align=outside,
 legend style={at={(.025,.97)},anchor=north west,draw=none,fill=white,font=\footnotesize},
 legend cell align=left,legend image post style={scale=.85}]
-\addplot+[color=fixedblue,thick,mark=*,mark size=1.5pt] table[x=u,y=o] {fixed.dat};
+\addplot[color=fixedblue,thick,mark=*,mark size=1.5pt] table[x=u,y=o] {fixed.dat};
 \addlegendentry{Fixed lifetime}
-\addplot+[color=alarmred,dashed,thick,mark=triangle*,mark size=2pt] table[x=u,y=o] {any.dat};
+\addplot[any alarm] table[x=u,y=o] {any.dat};
 \addlegendentry{Any open alarm}
-\addplot+[color=namedgreen,thick,mark=+,mark size=2.5pt] table[x=u,y=o] {incident.dat};
+\addplot[named incident] table[x=u,y=o] {incident.dat};
 \addlegendentry{Named incident}
-\addplot+[only marks,color=black,mark=o,mark size=3.6pt,thick] table[x=u,y=o] {frozen.dat};
+\addplot[only marks,color=black,mark=o,mark size=3.6pt,thick] table[x=u,y=o] {frozen.dat};
 \addlegendentry{RR-1 lifetime, fixed}
+\coordinate (detail) at (axis cs:15,26);
+\draw[gray,densely dotted] (axis cs:94,-2) rectangle (axis cs:101,10);
+\end{axis}
+% Reuse the full series so the inset and the main plot have identical observations.
+\begin{axis}[
+at={(detail)},anchor=south west,scale only axis,width=2.6cm,height=1.08cm,
+xmin=94,xmax=101,ymin=-2,ymax=10,xtick={95,100},ytick={0,4,8},
+tick label style={font=\scriptsize},tick align=outside,axis line style={gray},
+axis background/.style={fill=white},grid=major,grid style={gray!18}]
+\addplot[any alarm] table[x=u,y=o] {any.dat};
+\addplot[named incident] table[x=u,y=o] {incident.dat};
 \end{axis}
 \end{tikzpicture}
 \end{document}

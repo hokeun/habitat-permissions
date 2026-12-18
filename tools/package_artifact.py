@@ -14,12 +14,12 @@ NAME = "habitat-authorization"
 # Only these inputs are eligible for redistribution. Never walk the working tree,
 # development captures, dependency checkout, build logs or private study notes.
 PUBLIC = {
-    "": "Makefile Makefile.space",
-    "docs": "HABITAT_POLICIES.md",
+    "": ".gitattributes .gitignore ARTIFACT.md CITATION.cff LICENSE Makefile Makefile.space README.md",
+    "docs": "HABITAT_POLICIES.md PILOT.md SOURCES.md STUDY_PROTOCOL.md",
     "data": "design-lock.json",
     "data/pilot": "manifest.json RR-1_cabin_co2.csv RR-3_cabin_co2.csv",
     "data/eda": "manifest.json",
-    "data/eda/raw": "data_tables.html.gz RR-1.json RR-3.json RR-5.json RR-6.json RR-7.json RR-9.json",
+    "data/eda/raw": "data_tables_co2.json.gz RR-1.json RR-3.json RR-5.json RR-6.json RR-7.json RR-9.json",
     "data/isaac": (
         "manifest.json LICENSE vent_bay4_aft_inspection.txt "
         "vent_bay5_aft_inspection.txt vent_bay5_fwd_inspection.txt"
@@ -30,7 +30,7 @@ PUBLIC = {
     "tests": "test_starter.py test_recorder.js test_study.py test_habitat.py",
     "tools": (
         "audit_eda_tables.py check_results.py eda_records.py export_paper.py fetch_eda.py "
-        "habitat.py live_study.py local-env.sh pilot_replay.py plot_tradeoff.py prepare_traces.py "
+        "habitat.py live_study.py local-env.sh package_artifact.py pilot_replay.py plot_tradeoff.py prepare_traces.py "
         "reference_model.py sst_smoke.sh summarize.py table_replay.js timeline.tex tradeoff.tex "
         "vents.tex workload.py"
     ),
@@ -45,7 +45,7 @@ def sources():
     selected = json.loads((ROOT / "evidence/selected-run.json").read_text())["run_id"]
     if not re.fullmatch(r"sst-\d{8}T\d{12}Z", selected):
         raise ValueError("Invalid capture identifier")
-    entries = {"README.md": ROOT / "ARTIFACT.md"}
+    entries = {}
     for folder, names in {**PUBLIC, f"evidence/{selected}": CAPTURE}.items():
         for name in names.split():
             path = ROOT / folder / name

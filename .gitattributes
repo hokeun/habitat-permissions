@@ -1,0 +1,5 @@
+# Input manifests and the archived service run identify files by their exact bytes.
+* text=auto eol=lf
+*.pdf binary
+*.zip binary
+*.gz binary
