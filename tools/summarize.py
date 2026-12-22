@@ -157,8 +157,9 @@ def summarize_latency(path):
 
 
 def main():
-    run_id = read(ROOT / "evidence/selected-run.json")["run_id"]
-    cap = ROOT / "evidence" / run_id
+    selected = read(ROOT / "evidence/selected-run.json")
+    run_id = selected["run_id"]
+    cap = ROOT / "evidence" / selected["directory"]
     record = read(cap / "run.json")
     verify(
         record["run_id"] == run_id and record["code"] == code_hashes(), "Capture source mismatch"
@@ -268,6 +269,7 @@ def main():
         len(scheduled),
         "schedules",
     )
+    return cap, record
 
 
 if __name__ == "__main__":

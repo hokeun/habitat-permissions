@@ -1,5 +1,6 @@
 {
   "run_id": "sst-20261209T073400307144Z",
+  "evidence_directory": "evidence/sst-recorder-experiments",
   "timeline_witness": {
     "mission": "RR-3",
     "scenario": "primary",
@@ -224,7 +225,6 @@
     },
     "alternative_schedule_sha256": "6345836a8eddcb47ed0fa3eecfea55c4ad2660a0c172ae726a257ae45fc389f6"
   },
-  "short_caption_id": "073400Z",
   "design": {
     "design_sha256": "bd7db63ffef4feadbc7f29cb6d64a26d663af1414ad35f1ca9fbc669a4027abd",
     "development": "RR-1",
@@ -271,15 +271,15 @@
     "tools/reference_model.py": "79745c5b4561ca24e4cce4340d367f27e17cbae0acf88d8712d5eb57cc568370",
     "tools/sst_smoke.sh": "ab511d172e2339f54eed34b1245035f6434f4f30732288b2824c229fcf99339a",
     "tools/workload.py": "a77d140758bdd785f97c61a97ab724b36e2409a6ed49aec5e88cd5bffceefdd5",
-    "tools/export_paper.py": "8e11caabf8337a81df34f746dfb0f8fbb5e35836ce26107fe28863cbeddda85d",
-    "tools/summarize.py": "e10040a54dc8298373e6b0f9a372e4d819bde58857223fb19167bcfdc1a9c79b",
-    "tools/tradeoff.tex": "8c0beac480bd292077c1d92896680f9676e958f817e57092c76c35893929d2bd",
-    "tools/timeline.tex": "750e5d587dcd244e7dcb38efced960d2c2dca1e5eb56b94416d26dd426a0c2a7",
+    "tools/export_paper.py": "43137b71a2d4701e1da5d807f94a5d99b0281b18d0ed6f98695aa9e0f3ca46b8",
+    "tools/summarize.py": "c55df11f64dae429b8010aebdc28bbb34c7e001ebf43052687faaf60c9ae2355",
+    "tools/tradeoff.tex": "a902a5a6da4d8c2d365fe1ed8db802462a9d9df0306ca5f62aaffa2be1578e87",
+    "tools/timeline.tex": "deda9b5215eb060c49ada197a1d1aaf44b67b80dffe7fdda292a051aaa5f3676",
     "tools/audit_eda_tables.py": "d25c36e91ce31222b7c77173d997763410da37c90c50dc1720474d7cf36d28f1",
     "tools/table_replay.js": "16b678d083c1782e8225547a5cc9daee45ccce18a982b4515ef4d09ed1c798f8",
     "tools/habitat.py": "0f8e7d13fd01b85e53c6f3ae567c871dda759f867b55cee270a948ab2238f326",
-    "tools/vents.tex": "0c9d163e81d0ff03910da216cce161d9bfbb29e0d52f8a33b6b85248dbf5680f",
-    "tools/check_results.py": "af043fd738fc69eff0172b561f1f88ef53192883e4d4829d7c2442ad5082768b"
+    "tools/vents.tex": "392c4f764d39d8b5b5e0bc83b3219c6d99aef7794f8e38efa8375e0949c598ee",
+    "tools/check_results.py": "1b61efa57db8b4245aaeb245a6153a115d3ba82d76fce472274b754013d36446"
   },
   "data_manifests": {
     "data/pilot/manifest.json": "305c0df50f48202fbdfafe87f0a66592906cd9d239282ed79c9e4ed2392565f2",
@@ -367,15 +367,15 @@
     "pose-decisions.json": "14e855e74f30601bb6d51fe35a13fa42460c0437d28cbc36e06c6e6ec57319d1"
   },
   "products_sha256": {
-    "space_values.tex": "393ac852a82cc79a07321136e837f82048defab24731ea604fb28023579a6877",
-    "primary.tex": "313626941ae8fadd958c886482743649bffe1ab2d05f349219418415661cc5af",
-    "lifetimes.tex": "ea9d2b6c699a16df1f6890564107b70ebeb333c953e14fcd07de7fed890c7750",
-    "sensitivity.tex": "1ee6079aaa9bb2b9e258c7985fd3793cc4ebd8a50e9a6c1764abc470bd8fbe62",
-    "latency.tex": "788bf707e5e50bb80a28e09e356b63ba4c59a20a3d8c9ffa56d741d5e540443a",
-    "space_results.tex": "d1402fa49a2ac097bedb0eb1a7044b0165923254f43247dbc80ae952aee025f4",
-    "pose.tex": "5a2fc5fcd61f8e3f6cf2ff3469a0ab059d163051b9743ad2d2127d4ff6637859",
-    "tradeoff.pdf": "c63943e82e2fa9eca4187812885dab782d6fbd4ce9a07396f21954f377753253",
-    "timeline.pdf": "f0ccc368cd21c3e50e4807a740bbdef2e149f2826fa579c26ea05ef13b6f5509",
-    "vents.pdf": "7f456788168a77de55a5ece4279f7f5395a6db168c2f58ccc5ee95fedeb0ab7d"
+    "space_values.tex": "affc21ee325f696a79dadcfa2f33c8df1fd1bc21ee2d7a7eec888b8b0491e068",
+    "primary.tex": "3bf58ba37c5487724be083a52a6fb6fe581a039af323a726f773e5fc65618814",
+    "lifetimes.tex": "cec8845d9cf4fae5079cf1742609666fb41f1f14d7f466303b4c718db2e37171",
+    "sensitivity.tex": "5094c7a24b1f18e57e88c5b66aa7f193f95fdd4160e30e49415c6c49c2b02c65",
+    "latency.tex": "182c4acecd269399fa9be53698be121e278fb817e07ed334f7d9d139e377ba4f",
+    "space_results.tex": "e77cc9020ebb418f81c295eae697452433df463befd5ed6120e06b10119fd0e0",
+    "pose.tex": "e1485a633d7d331dba30772771c1679588ed0c81644d18a47a2786417fab3a22",
+    "tradeoff.pdf": "99882ebb019be5b6e6270dbb2ff1c21a44c0f261865aab84a3c8b971d812463c",
+    "timeline.pdf": "1e0f6ec22323b684f65f616acc81d4931505792e46917b5ac570f773ca4884cb",
+    "vents.pdf": "f6076b1d0465fa575a307e2175fe4a452615d1b3f6e29ef1946207bbe7c92a7a"
   }
 }

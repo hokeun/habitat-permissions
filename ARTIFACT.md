@@ -8,7 +8,7 @@ make reproduce
 git status --short
 ```
 
-The build verifies the recorded run, inputs and schedules before exporting the tables and plots. In a clean clone, `git status --short` should remain empty after the replay. The generated results are local to the checkout.
+The build reads the directory and original run ID from the [experiment selection](evidence/selected-run.json). It verifies the archived responses, inputs and schedules before exporting the tables and plots. In a clean clone, `git status --short` should remain empty after the replay. The generated results are local to the checkout.
 
 ## Reading the results
 
@@ -16,13 +16,13 @@ All paths in the table are relative to `outputs/results/`. The export manifest `
 
 | Manuscript item | Output | Cross-check |
 | --- | --- | --- |
-| Fig. 2 and Tables I–II | `paper/tradeoff.pdf`, `paper/primary.tex`, `paper/lifetimes.tex` | `counts.csv` and `cutoff-comparison.json` give the denominators, the RR-1 lifetime and each week's hindsight optimum. |
+| Fig. 2 and Tables I–II | `paper/tradeoff.pdf`, `paper/primary.tex`, `paper/lifetimes.tex` | `counts.csv` and `cutoff-comparison.json` give the denominators, the RR-1 grant validity period and the retrospective minimum for each week with useful requests. |
 | Fig. 3 and Table III | `paper/timeline.pdf`, `paper/sensitivity.tex` | The timeline witness in `paper/manifest.json` has issue, closure, reopening and execution at 30, 45, 80 and 90 minutes after the grant. Compare `by-incident.csv` and `by-queue.csv`. |
 | Table IV | `paper/latency.tex`, `latency.csv` | The named-incident check has decision and round-trip 95th percentiles of 1.09 and 74.12 microseconds over 600 measured requests. |
 | Fig. 4 and Table V | `paper/vents.pdf`, `paper/pose.tex` | `pose-decisions.json` separates the monitor’s reports from the evaluator’s physical states for all 27 cases. |
 | Numerical text and macros | `paper/space_results.tex`, `paper/space_values.tex` | `periods.csv` lists all schedules. `eda-table-check.json` compares sources and records the separate RR-7 sensitivity run. |
 
-The recorder run is `sst-20261209T073400307144Z`, abbreviated as `073400Z` in captions. Its [timing samples](evidence/sst-20261209T073400307144Z/latency.csv) came from the Linux host in the [environment record](evidence/sst-20261209T073400307144Z/environment.json). The independent camera calculation is `pose-470552c5ef`. Another TeX installation may produce different PDF bytes. Compare the numeric tables, plotted values and run identifiers across machines.
+Figures 2 and 3 and Tables I–IV report the [SST recorder experiments](evidence/sst-recorder-experiments/). The [timing samples](evidence/sst-recorder-experiments/latency.csv) came from the Linux host in the [environment record](evidence/sst-recorder-experiments/environment.json). Figure 4 and Table V describe the independent offline camera model. The export manifest links each result to the archived experiment (`run_id`) or camera model (`offline_vent_model.id`). If TeX versions produce different PDF bytes, compare the numeric tables, plotted values and manifest entries.
 
 ## Optional new SST measurement
 

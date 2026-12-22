@@ -15,9 +15,9 @@ def expect(label, actual, expected):
         raise ValueError(f"{label}: found {actual!r}, expected {expected!r}")
 
 
-def check_rr3_timing(results, run_id, lifetime):
+def check_rr3_timing(results, evidence, lifetime):
     """Join the recorded policy responses to request times for Fig. 3 and Table III."""
-    capture = ROOT / "evidence" / run_id / "decisions.jsonl.gz"
+    capture = evidence / "decisions.jsonl.gz"
     schedules = results.parent / "study" / "RR-3"
     scenarios = {"primary": lifetime, "ground300": 3901, "ground1800": 3901}
     decisions = {name: {} for name in scenarios}
@@ -86,7 +86,10 @@ def check(results=RESULTS):
         if r["policy"] == "fixed" and r["useful_fulfilled"] == r["useful"]
     )
     expect("RR-3 minimum lifetime at full completion", best, 6601)
-    check_rr3_timing(results, manifest["run_id"], best)
+    evidence = ROOT / manifest["evidence_directory"]
+    expect("recorded run", json.loads((evidence / "run.json").read_text())["run_id"], manifest["run_id"])
+    expect("record manifest", sha(evidence / "run.json"), manifest["raw_capture"]["manifest_sha256"])
+    check_rr3_timing(results, evidence, best)
     for ttl, useful, obsolete in [(3901, 256, [42, 0, 0]), (best, 280, [84, 6, 0])]:
         cells = {r["policy"]: r for r in rr3 if int(r["ttl_s"]) == ttl}
         for policy, count in zip(("fixed", "any", "incident"), obsolete):

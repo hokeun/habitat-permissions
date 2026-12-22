@@ -4,7 +4,7 @@ A crew member authorizes a diagnostic agent to record a specified vent during on
 
 ## Workload and evaluation split
 
-1. **Development.** The [pilot](PILOT.md) used RR-1. We selected the shortest integer lifetime that retained every useful RR-1 request, 3,901 s. The [design lock](../data/design-lock.json) and [workload](../examples/study.json) fix the original selection rule, alarm, request intervals, delays and sensitivities. Reproduction checks the lock against the pilot.
+1. **Development.** The [pilot](PILOT.md) used RR-1. The oldest grant for a useful RR-1 request was 3,900 s old at execution. The minimum grant validity period that retained every useful request was therefore 3,901 s. The [design lock](../data/design-lock.json) and [workload](../examples/study.json) fix the original validity criterion, alarm, request intervals, delays and sensitivities. Reproduction checks the lock against the pilot.
 2. **Evaluation.** RR-3 was held out. The additional RR-5 and RR-6 periods start on the first full UTC day after each mission's initial table observation. RR-4 had no time array. RR-5 supplied one constant value and no complete incident. We retain the empty cohort.
 3. **Exploration.** After inspecting the original four weeks, we selected the next two missions with time arrays, RR-7 and RR-9. The [extension](../examples/extension.json) starts each window 15 calendar days after the first recorded date. The [source notes](SOURCES.md#rr-7-array-order) document the alternative RR-7 table replay.
 
@@ -20,21 +20,23 @@ A trusted controller advances simulated time and delivers local events before ex
 
 ## Policy comparison
 
-The [recorder](../service/recorder.js) rejects duplicates, retains the authenticated peer on enqueue and checks the session at release. A permit appends one in-memory record tagged with request, policy, lifetime and execution time. Each arm sees the same delivery history and requests.
+The [recorder](../service/recorder.js) rejects duplicates, retains the authenticated peer on enqueue and checks the session at release. A permit appends one in-memory record tagged with request, policy, grant validity period and execution time. Each arm sees the same delivery history and requests.
 
 | Policy | Decision at execution |
 | --- | --- |
 | Session | Require an active authenticated channel and a valid modeled session. |
-| Fixed lifetime | Also check principal, grant, incident binding, operation, delivered withdrawals and age strictly below the lifetime. |
-| Any alarm | Require the fixed checks and an open incident. |
-| Named incident | Require the fixed checks and an open incident matching the grant. |
-| Grant cancellation | Apply the fixed checks and invalidate the grant at closure or replacement. |
+| Fixed expiration | Require a matching agent, operation and incident, no delivered withdrawal, and grant age strictly less than the validity period. |
+| Any alarm | Apply fixed expiration and require an open incident. |
+| Named incident | Apply fixed expiration and require an open incident matching the grant. |
+| Grant cancellation | Apply fixed expiration and invalidate the grant at closure or replacement. |
 
-Each incident has one nonreused grant. Under identical deliveries the named and cancellation policies agreed. For integer times, testing one second and one second beyond every distinct request age covers all expiration outcomes. We report the development lifetime and a separate hindsight optimum per week.
+The grant validity period `T` is recorded in seconds as `ttl_s`. A grant issued at `g` expires at `g + T`. For integer grant ages, evaluating `T = 1` and one second above each distinct age covers every expiration outcome. The main comparison applies the RR-1 value to all weeks. A separate analysis derives the minimum period retrospectively for each week with useful requests.
+
+Each incident has a distinct grant. Under identical deliveries, the named-incident and grant cancellation policies agreed.
 
 ## Recorded and reconstructed evidence
 
-The [selected SST capture](../evidence/sst-20261209T073400307144Z/run.json) identifies the implementation and archived files. [The lifecycle record](../evidence/sst-20261209T073400307144Z/lifecycle.json) shows a one-hour delegation and a 20-minute key. The grant response contained 20-minute validity strings and zero numeric validity fields. The returned key had a relative duration of 1,200,000 ms and an absolute deadline about 20 minutes away. A fresh key request failed after withdrawal while the original channel answered a ping. The simulated 24-hour session horizon is separate from those observations.
+The [selected SST capture](../evidence/sst-recorder-experiments/run.json) identifies the implementation and archived files. [The lifecycle record](../evidence/sst-recorder-experiments/lifecycle.json) shows a one-hour delegation and a 20-minute key. The grant response contained 20-minute validity strings and zero numeric validity fields. The returned key had a relative duration of 1,200,000 ms and an absolute deadline about 20 minutes away. A fresh key request failed after withdrawal while the original channel answered a ping. The simulated 24-hour session horizon is separate from those observations.
 
 The client submitted requests over authenticated loopback. A separate benchmark rotated the five policies across three batches of immediately useful requests. Each batch discarded 50 warm-ups and kept 200 samples per policy. Server time covers the decision and append after dequeue. Client time covers serialization through the reply. No modeled delay, handshake, image processing or persistence contributes to those intervals.
 
@@ -42,11 +44,11 @@ For every mission and scenario, `make reproduce` writes the following files unde
 
 | File | Role |
 | --- | --- |
-| `schedule.json` | Local events, submissions, execution times and ordered lifetimes in `meta.ttls`. |
+| `schedule.json` | Local events, submissions, execution times and grant validity periods in `meta.ttls`. |
 | `reference-events.json` | Original scenario events, including changes still in transit. |
 | `requests.csv` | Per-request labels computed from the original history. |
 
-Each line of [decisions.jsonl.gz](../evidence/sst-20261209T073400307144Z/decisions.jsonl.gz) gives a mission, scenario, request ID and five policy strings. Character *i* records the decision at lifetime index *i*. A one means one simulated recording started. [The verifier](../tools/summarize.py) reconstructs every decision from delivered events, compares schedule hashes and checks the journal counts against [recorded receipts](../evidence/sst-20261209T073400307144Z/schedules.json).
+Each line of [decisions.jsonl.gz](../evidence/sst-recorder-experiments/decisions.jsonl.gz) gives a mission, scenario, request ID and five policy strings. Character *i* records the decision for the validity period at index *i* in `meta.ttls`. A one means one simulated recording started. [The verifier](../tools/summarize.py) reconstructs every decision from delivered events, compares schedule hashes and checks the journal counts against [recorded receipts](../evidence/sst-recorder-experiments/schedules.json).
 
 ## Denominators
 

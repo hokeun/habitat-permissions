@@ -6,7 +6,7 @@ The seven pilot tests passed before integration. They cover the eight hand-writt
 
 Against the preceding hour's mean, the 150 ppm opening and zero-deviation closure rule generated 24 complete model incidents. There were 363 paired request scenarios, of which 263 were still useful and 100 had become obsolete when scheduled to execute. Two additional executions were outside their observed segment and omitted. The first replay used the Python reference model.
 
-| Grant lifetime in seconds | Useful effects, fixed and named (of 263) | Obsolete effects, fixed (of 100) | Obsolete effects, named (of 100) |
+| Grant validity period in seconds | Useful effects, fixed and named (of 263) | Obsolete effects, fixed (of 100) | Obsolete effects, named (of 100) |
 | ---: | ---: | ---: | ---: |
 | 120 | 48 | 0 | 0 |
 | 600 | 72 | 0 | 0 |
@@ -18,6 +18,6 @@ The modeled session fulfilled all 363 requests. The separate fixed-level rule, 3
 
 ## From development to evaluation
 
-Restricting fixed expiration to those five pilot lifetimes would overstate its cost. On the second-resolution RR-1 schedule, 3,901 s was the shortest lifetime retaining all useful requests. At that lifetime fixed expiration admitted 50 obsolete requests, any-alarm checking admitted two, and named-incident checking admitted zero. The study froze its workload and this lifetime before RR-3. It later used the same recorder on the additional official weeks. The strongest fixed-lifetime comparison gives each week its own retrospective optimum.
+Restricting fixed expiration to those five pilot values would overstate its cost. The RR-1 schedule used whole seconds. The minimum grant validity period that retained all useful requests was 3,901 s. At that value, fixed expiration admitted 50 obsolete requests, the any-alarm policy admitted two and the named-incident policy admitted none. The workload and validity period were fixed before testing on RR-3. The same recorder handled the additional weeks. A separate retrospective comparison derives the minimum period for each week with useful requests.
 
 The two archived weeks matched all 4,029 overlapping official ISS timestamps and values. The source records contain environmental telemetry. The experiments supply the incident boundaries, queue delays and changes to authority. A local SST client and recorder supplied the implementation evidence and timing reported in the paper. [Full study and raw evidence](../README.md).

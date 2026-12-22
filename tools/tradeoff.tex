@@ -8,7 +8,7 @@
 \definecolor{namedgreen}{HTML}{166552}
 \pdfinfoomitdate=1
 \pdftrailerid{}
-\input{capture-id}
+\pdfinfo{/Subject (RR-3 recorder decisions by grant validity period)}
 \begin{document}
 \begin{tikzpicture}
 \pgfplotsset{
@@ -24,13 +24,13 @@ grid=major,grid style={gray!18},tick align=outside,
 legend style={at={(.025,.97)},anchor=north west,draw=none,fill=white,font=\footnotesize},
 legend cell align=left,legend image post style={scale=.85}]
 \addplot[color=fixedblue,thick,mark=*,mark size=1.5pt] table[x=u,y=o] {fixed.dat};
-\addlegendentry{Fixed lifetime}
+\addlegendentry{Fixed expiration}
 \addplot[any alarm] table[x=u,y=o] {any.dat};
 \addlegendentry{Any open alarm}
 \addplot[named incident] table[x=u,y=o] {incident.dat};
 \addlegendentry{Named incident}
 \addplot[only marks,color=black,mark=o,mark size=3.6pt,thick] table[x=u,y=o] {frozen.dat};
-\addlegendentry{RR-1 lifetime, fixed}
+\addlegendentry{Fixed, $T$ from RR-1}
 \coordinate (detail) at (axis cs:15,26);
 \draw[gray,densely dotted] (axis cs:94,-2) rectangle (axis cs:101,10);
 \end{axis}

@@ -19,7 +19,7 @@ from summarize import FROZEN, MISSIONS, REPORT, ROOT, read
 
 LABEL = dict(
     session="Session",
-    fixed="Fixed lifetime",
+    fixed="Fixed expiration",
     any="Any alarm",
     incident="Named incident",
     cancel="Grant cancellation",
@@ -41,13 +41,13 @@ def read_csv(path):
         return list(csv.DictReader(f))
 
 
-def tex_table(caption, label, columns, head, rows, tag=r"\runTag"):
+def tex_table(caption, label, columns, head, rows):
     row_end = r" \\"
     return "\n".join(
         [
             r"\begin{table}[t]",
             r"\centering",
-            r"\caption{" + caption + ". Run " + tag + ".}",
+            r"\caption{" + caption + ".}",
             r"\label{tab:" + label + "}",
             r"\small",
             r"\setlength{\tabcolsep}{3pt}",
@@ -98,14 +98,13 @@ def physical_exhibits(work, model, vents, env):
     keys = ("n", "incident", "bay", "range", "aim", "privacy", "fresh", "margin")
     body = [[label, *(model["permitted"][case][k] for k in keys)] for case, label in labels.items()]
     table = tex_table(
-        "Permits in the offline vent model. From left to right each check adds one "
-        "condition. $I$ checks the incident, $B$ the bay, $R$ range, $A$ aim, $P$ privacy, "
-        "$F$ freshness and $M$ a motion margin. $n$ counts constructed cases",
+        "Views permitted in $n$ modeled cases as policy conditions accumulate from left to right. "
+        "$I$ denotes the incident, $B$ the bay, $R$ range, $A$ camera orientation, $P$ privacy, "
+        "$F$ freshness and $M$ the motion margin",
         "pose",
         "lrrrrrrrr",
         r"Case & $n$ & $I$ & $B$ & $R$ & $A$ & $P$ & $F$ & $M$",
         body,
-        model["id"],
     )
     locations = {v.name: v for v in vents}
     origin = locations["bay5-aft"].xyz
@@ -113,7 +112,7 @@ def physical_exhibits(work, model, vents, env):
     def xy(point):
         return f"({point[0] - origin[0]:.6f},{point[1] - origin[1]:.6f})"
 
-    coords = [r"\pdfinfo{/Subject (Offline vent model " + model["id"] + ")}"]
+    coords = []
     for name, key in [("bay4-aft", "four"), ("bay5-aft", "aft"), ("bay5-fwd", "forward")]:
         v = locations[name]
         coords += [
@@ -197,8 +196,9 @@ def primary_table(subset, episodes):
             ]
         )
     return tex_table(
-        "Primary replay at the RR-1 lifetime. $U$ and $O$ count useful and obsolete requests. "
-        "$U^+$ is common to the three application checks. The last columns give obsolete effects for fixed (F), any (A), and named (I)",
+        r"SST recorder decisions with the RR-1 grant validity period ($T=\fixedTTL$~s). "
+        "Each of the three policies admitted $U^+$ of $U$ useful requests. Of $O$ obsolete requests, "
+        "the last three columns count those admitted by fixed expiration (F), any alarm (A) and named incident (I)",
         "primary",
         "lrrrrrrr",
         r"Week & Inc. & $U$ & $O$ & $U^+$ & F & A & I",
@@ -226,11 +226,12 @@ def lifetime_table(cuts):
         else:
             body.append([m, "--", "--", "--", "--", "--"])
     return tex_table(
-        "Shortest fixed lifetime retaining every useful request, selected per week in hindsight. "
-        "F, A and I count obsolete effects at that lifetime. The last column gives the most useful work a fixed lifetime can retain with zero obsolete effects",
+        "Minimum grant validity period $T$ for all useful requests, computed retrospectively for each week. "
+        "F, A and I count obsolete requests admitted as in Table~\\ref{tab:primary}. "
+        "The last column gives the maximum fraction of useful requests that expiration alone can admit while blocking all obsolete requests",
         "oracle",
         "lrrrrr",
-        r"Week & Lifetime (s) & F & A & I & Useful at zero",
+        r"Week & $T$ (s) & F & A & I & Useful at zero",
         body,
     )
 
@@ -256,8 +257,9 @@ def sensitivity_table(subset, episodes):
 
         body.append([title, episodes["RR-3", s], cell("useful"), cell("closed"), cell("ground")])
     return tex_table(
-        "RR-3 sensitivity at the frozen lifetime. Each fraction gives named-incident effects per eligible cohort. "
-        "Ground counts withdrawals while the incident is still open. A dash denotes an empty cohort",
+        r"RR-3 requests admitted by the named-incident policy at \fixedTTL{} s, by alarm threshold and update delay. "
+        "Fractions show approvals over requests in each group. Ground denotes withdrawals during open incidents. "
+        "A dash means no requests",
         "sensitivity",
         "lrrrr",
         r"Scenario & Inc. & Useful & Closed & Ground",
@@ -277,8 +279,8 @@ def latency_table(rows):
         for r in rows
     ]
     return tex_table(
-        "Local wall-clock latency in microseconds. Decision includes the in-memory recording effect. "
-        "Round trip includes the authenticated request and receipt",
+        "SST recorder latency in microseconds on one host. Decision time includes logging the recording start in memory. "
+        "Round-trip time (RTT) includes the authenticated request and receipt",
         "latency",
         "lrrrr",
         r"Policy & Decision $p_{50}$ & $p_{95}$ & RTT $p_{50}$ & $p_{95}$",
@@ -288,7 +290,7 @@ def latency_table(rows):
 
 def export(paper_dir=None):
     """Rebuild from archived evidence before rendering into a temporary directory."""
-    summarize.main()
+    cap, record = summarize.main()
     model, vents = habitat.export(REPORT)
     table_check = audit()
     table_rr7 = table_check["mission_comparisons"]["RR-7"]
@@ -299,11 +301,8 @@ def export(paper_dir=None):
     periods = read_csv(REPORT / "periods.csv")
     lat = read_csv(REPORT / "latency.csv")
     cuts = read(REPORT / "cutoff-comparison.json")["missions"]
-    run = read(ROOT / "evidence/selected-run.json")["run_id"]
-    cap = ROOT / "evidence" / run
-    record = read(cap / "run.json")
+    run = record["run_id"]
     stamp = datetime.strptime(run, "sst-%Y%m%dT%H%M%S%fZ").replace(tzinfo=timezone.utc)
-    tag = stamp.strftime("%H%M%SZ")
     subset = {
         (r["mission"], r["scenario"], r["policy"]): r for r in rows if int(r["ttl_s"]) == FROZEN
     }
@@ -314,17 +313,15 @@ def export(paper_dir=None):
     optimum = cuts["RR-3"]["full"]
     named_timing = next(r for r in lat if r["policy"] == "incident")
     vals = {
-        "poseTag": model["id"],
         "tableMismatches": f"{table_rr7['different']:,}",
         "tableMaxDiff": format(table_rr7["max_difference_ppm"], "g"),
         "priorMatches": f"{table_rr7['array_alignment']['by_reading_offset']['-1']['exact']:,}",
         "altTotal": table_fixed["requests"],
         "altFixedClosed": table_fixed["closed_fulfilled"],
         "altClosed": table_fixed["closed"],
-        "captureID": run,
         "namedDecisionP": format(float(named_timing["decision_p95_us"]), ".2f"),
         "namedRoundP": format(float(named_timing["rtt_p95_us"]), ".2f"),
-        "runTag": tag,
+        "maxUsefulAgeRRone": cuts["RR-1"]["longest_useful"][0],
         "fixedTTL": FROZEN,
         "rrUseful": rr3["useful"],
         "rrClosed": rr3["closed"],
@@ -346,16 +343,16 @@ def export(paper_dir=None):
         and int(r["closed_fulfilled"]) > 0
     )
     result = (
-        r"At the development lifetime of \fixedTTL{} s, all three application policies completed "
+        r"With $T=\fixedTTL$~s, all three application policies admitted "
         r"\rrFixedUseful{} of \rrUseful{} still-useful RR-3 requests. Fixed expiration also fulfilled "
         r"\rrFixedClosed{} of \rrClosed{} obsolete requests across "
         + str(changed)
         + f" of {episodes['RR-3', 'primary']} incidents. "
-        r"Both alarm checks excluded all of them. Useful effects accounted for "
+        r"Both alarm policies rejected all of them. Useful completions accounted for "
         + str(rr3["useful_fulfilled"])
         + "/"
         + str(rr3["requests"])
-        + " of originally authorized requests."
+        + " of all requests."
     )
     env = {
         **os.environ,
@@ -373,7 +370,6 @@ def export(paper_dir=None):
     }
     with tempfile.TemporaryDirectory(dir=REPORT) as temp:
         work = Path(temp)
-        (work / "capture-id.tex").write_text(r"\pdfinfo{/Subject (SST capture " + run + ")}")
         tradeoff(work, rows, env)
         witness = timeline(work, cap, optimum["ttl_s"], env)
         exports["pose.tex"] = physical_exhibits(work, model, vents, env)
@@ -396,6 +392,7 @@ def export(paper_dir=None):
         ]
         manifest = dict(
             run_id=run,
+            evidence_directory=cap.relative_to(ROOT).as_posix(),
             timeline_witness=witness,
             offline_vent_model=model,
             official_table_check={
@@ -407,7 +404,6 @@ def export(paper_dir=None):
                 "RR-7": table_rr7,
                 "alternative_schedule_sha256": table_check["rr7_alternative"]["schedule_sha256"],
             },
-            short_caption_id=tag,
             design=read(ROOT / "data/design-lock.json"),
             extension=read(ROOT / "examples/extension.json"),
             upstream_sst=record["upstream"],
@@ -439,7 +435,7 @@ def export(paper_dir=None):
             dest.mkdir(parents=True, exist_ok=True)
             for name in [*products, "manifest.json"]:
                 shutil.copyfile(work / name, dest / name)
-            print(f"Exported {run} and {model['id']} to {dest}")
+            print(f"Exported SST recorder experiments and offline camera model to {dest}")
 
 
 if __name__ == "__main__":

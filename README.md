@@ -4,7 +4,7 @@
 
 The crew suspects a blockage and authorizes a free-flying robot to record the aft vent in bay 5 during incident A. By the time the recorder handles the request, incident B may have replaced A, or the camera may face the forward vent in the same bay. The experiments test which facts the recorder needs at that instant.
 
-- **Temporal replay.** A Java [Secure Swarm Toolkit (SST) Auth](https://github.com/iotauth/iotauth/tree/3c3c7f71b42cc21138427ff92c8132f891a31273), a Node.js client and a separate Node.js recorder ran on one Linux host. Six weeks of measured ISS cabin CO₂ drove simulated incidents, grants, queue delays and withdrawals. A permitted action appended an in-memory recording-start record. The replay checks the archived decisions and uses the measured timing samples.
+- **SST recorder experiments.** The [Secure Swarm Toolkit (SST)](https://github.com/iotauth/iotauth/tree/3c3c7f71b42cc21138427ff92c8132f891a31273) provides open-source authorization services. A Java Auth server, a Node.js client and a separate Node.js recorder ran on one Linux host. The client sent requests over an authenticated channel. Six weeks of ISS cabin measurements supplied the timing for simulated incidents. The controller scheduled grants, delays and withdrawals. The recorder evaluated 13,269 requests and logged each approved start in memory. A separate benchmark measured latency. The [experiment records](evidence/sst-recorder-experiments/) contain the decisions and timing samples.
 - **Camera model.** An independent [offline experiment](docs/HABITAT_POLICIES.md) uses three NASA ISAAC vent targets. All poses, motions, privacy reports and crew decisions are simulated. No robot or camera was connected. The SST timing measurements exclude this model.
 
 ## Reproduce the results
@@ -31,14 +31,14 @@ The command runs the tests and both pilot configurations. It verifies the record
 
 ## What to check
 
-In the RR-3 primary replay, all three application policies completed the same useful requests at a given lifetime. The last three columns count **obsolete requests admitted out of 95**.
+In the primary RR-3 experiment, all three application policies completed the same useful requests for a given grant validity period. The last three columns count **obsolete requests admitted out of 95**.
 
-| Grant lifetime | Useful completed | Fixed expiration | Any open alarm | Named incident |
+| Grant validity period | Useful completed | Fixed expiration | Any open alarm | Named incident |
 | --- | ---: | ---: | ---: | ---: |
 | 3,901 s, chosen on RR-1 | 256/280 | 42 | 0 | 0 |
 | 6,601 s, chosen in hindsight on RR-3 | 280/280 | 84 | 6 | 0 |
 
-The six disagreements occur when an alarm for another incident is open. On RR-6, fixed expiration alone separated all 15 useful requests from all five obsolete ones for lifetimes of 3,001–3,600 s. On RR-3, delaying delivery of a withdrawal by 1,800 s let the named check admit 13/15 requests whose authority had ended on the ground. These comparisons depend on the simulated workflow.
+The six disagreements occur when an alarm for another incident is open. On RR-6, fixed expiration alone separated all 15 useful requests from all five obsolete ones for grant validity periods of 3,001–3,600 s. On RR-3, delaying delivery of a withdrawal by 1,800 s let the named-incident policy admit 13/15 requests whose authority had ended on the ground. These comparisons depend on the simulated workflow.
 
 In the camera model, a bay check admitted two of six wrong-vent views. Adding a motion margin to the freshness and privacy checks reduced out-of-scope permits from 3/18 to 0/18 and in-scope permits from 6/9 to 3/9. The constructed cases carry no estimate of flight failure rates.
 
@@ -46,10 +46,10 @@ In the camera model, a bay check admitted two of six wrong-vent views. Adding a 
 
 | Question | Starting point |
 | --- | --- |
-| How were the weeks, delays and lifetimes chosen? | [Study protocol](docs/STUDY_PROTOCOL.md), [pilot](docs/PILOT.md), [frozen lifetime](data/design-lock.json), [study](examples/study.json) and [exploratory extension](examples/extension.json) |
+| How were the weeks, delays and grant validity periods determined? | [Study protocol](docs/STUDY_PROTOCOL.md), [pilot](docs/PILOT.md), [RR-1 validity period](data/design-lock.json), [study](examples/study.json) and [exploratory extension](examples/extension.json) |
 | Where did the measurements and target coordinates come from? | [Sources and terms](docs/SOURCES.md), [archived excerpts](data/pilot/manifest.json), [NASA telemetry](data/eda/manifest.json) and [ISAAC targets](data/isaac/manifest.json) |
-| Which implementation and run were used? | [Selected run](evidence/selected-run.json), [environment](evidence/sst-20261209T073400307144Z/environment.json), [code and evidence hashes](evidence/sst-20261209T073400307144Z/run.json) and [recorder](service/recorder.js) |
-| What happened when authority was withdrawn? | [Observed key and session lifecycle](evidence/sst-20261209T073400307144Z/lifecycle.json), [schedule receipts](evidence/sst-20261209T073400307144Z/schedules.json) and [compressed decisions](evidence/sst-20261209T073400307144Z/decisions.jsonl.gz) |
+| Which implementation and run were used? | [Selected run](evidence/selected-run.json), [environment](evidence/sst-recorder-experiments/environment.json), [code and evidence hashes](evidence/sst-recorder-experiments/run.json) and [recorder](service/recorder.js) |
+| What happened when authority was withdrawn? | [Observed key and session lifecycle](evidence/sst-recorder-experiments/lifecycle.json), [schedule receipts](evidence/sst-recorder-experiments/schedules.json) and [compressed decisions](evidence/sst-recorder-experiments/decisions.jsonl.gz) |
 
 The exploratory RR-7 week has two source versions. Of 2,003 shared timestamps, 1,385 have different CO₂ readings. A one-entry offset in the table arrays explains the numerical pattern. We retain the original API replay and the separate unshifted table replay. The [source notes](docs/SOURCES.md#rr-7-array-order) describe the diagnostic and what it cannot establish.
 
@@ -61,6 +61,6 @@ The exploratory RR-7 week has two source versions. Of 2,003 shared timestamps, 1
 
 ## Citation and licensing
 
-Use [CITATION.cff](CITATION.cff) to cite the software. Include the Git commit and the run identifiers `sst-20261209T073400307144Z` and `pose-470552c5ef`.
+Use [CITATION.cff](CITATION.cff) to cite the software. Include the Git commit, the [SST experiment ID](evidence/selected-run.json) and the camera model ID `pose-470552c5ef`.
 
 The original experiment code is distributed under the [BSD 2-Clause License](LICENSE). The [third-party materials](docs/SOURCES.md) retain their own terms, including the [Apache 2.0 license](data/isaac/LICENSE) for the three ISAAC target files. The measurements are courtesy of NASA’s Open Science Data Repository. No NASA endorsement is implied.

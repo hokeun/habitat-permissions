@@ -1,12 +1,12 @@
 \begin{table}[t]
 \centering
-\caption{Shortest fixed lifetime retaining every useful request, selected per week in hindsight. F, A and I count obsolete effects at that lifetime. The last column gives the most useful work a fixed lifetime can retain with zero obsolete effects. Run \runTag.}
+\caption{Minimum grant validity period $T$ for all useful requests, computed retrospectively for each week. F, A and I count obsolete requests admitted as in Table~\ref{tab:primary}. The last column gives the maximum fraction of useful requests that expiration alone can admit while blocking all obsolete requests.}
 \label{tab:oracle}
 \small
 \setlength{\tabcolsep}{3pt}
 \begin{tabular}{lrrrrr}
 \hline
-Week & Lifetime (s) & F & A & I & Useful at zero \\
+Week & $T$ (s) & F & A & I & Useful at zero \\
 \hline
 RR-1 & 3901 & 50 & 2 & 0 & 72/263 \\
 RR-3 & 6601 & 84 & 6 & 0 & 69/280 \\

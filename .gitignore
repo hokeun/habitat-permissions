@@ -14,13 +14,13 @@ __pycache__/
 
 # Keep newly generated test identities, local captures and build products private.
 /evidence/sst-*/*
-!/evidence/sst-20261209T073400307144Z/decisions.jsonl.gz
-!/evidence/sst-20261209T073400307144Z/environment.json
-!/evidence/sst-20261209T073400307144Z/latency.csv
-!/evidence/sst-20261209T073400307144Z/lifecycle.json
-!/evidence/sst-20261209T073400307144Z/run.json
-!/evidence/sst-20261209T073400307144Z/schedules.json
-!/evidence/sst-20261209T073400307144Z/topology.json
+!/evidence/sst-recorder-experiments/decisions.jsonl.gz
+!/evidence/sst-recorder-experiments/environment.json
+!/evidence/sst-recorder-experiments/latency.csv
+!/evidence/sst-recorder-experiments/lifecycle.json
+!/evidence/sst-recorder-experiments/run.json
+!/evidence/sst-recorder-experiments/schedules.json
+!/evidence/sst-recorder-experiments/topology.json
 /outputs/
 /dist/
 /data/eda/*_cabin_co2.csv
