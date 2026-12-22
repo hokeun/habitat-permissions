@@ -22,7 +22,7 @@ All paths in the table are relative to `outputs/results/`. The export manifest `
 | Fig. 4 and Table V | `paper/vents.pdf`, `paper/pose.tex` | `pose-decisions.json` separates the monitor’s reports from the evaluator’s physical states for all 27 cases. |
 | Numerical text and macros | `paper/space_results.tex`, `paper/space_values.tex` | `periods.csv` lists all schedules. `eda-table-check.json` compares sources and records the separate RR-7 sensitivity run. |
 
-Figures 2 and 3 and Tables I–IV report the [SST recorder experiments](evidence/sst-recorder-experiments/). The [timing samples](evidence/sst-recorder-experiments/latency.csv) came from the Linux host in the [environment record](evidence/sst-recorder-experiments/environment.json). Figure 4 and Table V describe the independent offline camera model. The export manifest links each result to the archived experiment (`run_id`) or camera model (`offline_vent_model.id`). If TeX versions produce different PDF bytes, compare the numeric tables, plotted values and manifest entries.
+Figures 2 and 3 and Tables I–IV report the [recording service experiments with SST](evidence/sst-recorder-experiments/). The [timing samples](evidence/sst-recorder-experiments/latency.csv) came from the Linux host in the [environment record](evidence/sst-recorder-experiments/environment.json). Figure 4 and Table V describe the independent offline camera model. The export manifest links each result to the archived experiment (`run_id`) or camera model (`offline_vent_model.id`). If TeX versions produce different PDF bytes, compare the numeric tables, plotted values and manifest entries.
 
 ## Optional new SST measurement
 

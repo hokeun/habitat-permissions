@@ -1,12 +1,12 @@
 \begin{table}[t]
 \centering
-\caption{Minimum grant validity period $T$ for all useful requests, computed retrospectively for each week. F, A and I count obsolete requests admitted as in Table~\ref{tab:primary}. The last column gives the maximum fraction of useful requests that expiration alone can admit while blocking all obsolete requests.}
+\caption{Obsolete approvals at $T_{\min}$ by policy (\tablename~\ref{tab:primary}). The last column gives the highest useful completion rate under fixed expiration with no obsolete approvals.}
 \label{tab:oracle}
 \small
 \setlength{\tabcolsep}{3pt}
 \begin{tabular}{lrrrrr}
 \hline
-Week & $T$ (s) & F & A & I & Useful at zero \\
+ & & \multicolumn{3}{c}{Obsolete admitted} & No obsolete approvals \\ Week & $T_{\min}$ (s) & Fixed & Any & Named & Useful requests served \\
 \hline
 RR-1 & 3901 & 50 & 2 & 0 & 72/263 \\
 RR-3 & 6601 & 84 & 6 & 0 & 69/280 \\

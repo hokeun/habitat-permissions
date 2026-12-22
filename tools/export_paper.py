@@ -41,7 +41,7 @@ def read_csv(path):
         return list(csv.DictReader(f))
 
 
-def tex_table(caption, label, columns, head, rows):
+def tex_table(caption, label, columns, head, rows, *, colsep="3pt"):
     row_end = r" \\"
     return "\n".join(
         [
@@ -50,7 +50,7 @@ def tex_table(caption, label, columns, head, rows):
             r"\caption{" + caption + ".}",
             r"\label{tab:" + label + "}",
             r"\small",
-            r"\setlength{\tabcolsep}{3pt}",
+            r"\setlength{\tabcolsep}{" + colsep + "}",
             r"\begin{tabular}{" + columns + "}",
             r"\hline",
             head + row_end,
@@ -90,21 +90,20 @@ def physical_exhibits(work, model, vents, env):
         "other vent": "Other vent",
         "turned": "Turned",
         "crew in view": "Crew in view",
-        "old, unchanged": "Old pose, still",
-        "old, turned": "Old pose, turned",
+        "old, unchanged": "30~s, still",
+        "old, turned": "30~s, turned",
         "edge, unchanged": r"$14^\circ$ to $14^\circ$",
         "edge, turned": r"$14^\circ$ to $16^\circ$",
     }
     keys = ("n", "incident", "bay", "range", "aim", "privacy", "fresh", "margin")
     body = [[label, *(model["permitted"][case][k] for k in keys)] for case, label in labels.items()]
     table = tex_table(
-        "Views permitted in $n$ modeled cases as policy conditions accumulate from left to right. "
-        "$I$ denotes the incident, $B$ the bay, $R$ range, $A$ camera orientation, $P$ privacy, "
-        "$F$ freshness and $M$ the motion margin",
+        "Views admitted in $n$ simulated cases as constraints accumulate from left to right. Times indicate pose age",
         "pose",
-        "lrrrrrrrr",
-        r"Case & $n$ & $I$ & $B$ & $R$ & $A$ & $P$ & $F$ & $M$",
+        "@{}lrrrrrrrr@{}",
+        r"Case & $n$ & Incident & Bay & Range & Angle & Privacy & Age & Motion",
         body,
+        colsep="2pt",
     )
     locations = {v.name: v for v in vents}
     origin = locations["bay5-aft"].xyz
@@ -188,20 +187,20 @@ def primary_table(subset, episodes):
                 m,
                 episodes[m, "primary"],
                 f["useful"],
-                f["closed"],
                 f["useful_fulfilled"],
+                f["closed"],
                 f["closed_fulfilled"],
                 subset[m, "primary", "any"]["closed_fulfilled"],
                 subset[m, "primary", "incident"]["closed_fulfilled"],
             ]
         )
     return tex_table(
-        r"SST recorder decisions with the RR-1 grant validity period ($T=\fixedTTL$~s). "
-        "Each of the three policies admitted $U^+$ of $U$ useful requests. Of $O$ obsolete requests, "
-        "the last three columns count those admitted by fixed expiration (F), any alarm (A) and named incident (I)",
+        r"Recording requests with the RR-1 grant validity period ($T=\fixedTTL$~s). "
+        "Fixed, Any and Named give obsolete approvals under fixed expiration, any alarm and named incident",
         "primary",
         "lrrrrrrr",
-        r"Week & Inc. & $U$ & $O$ & $U^+$ & F & A & I",
+        r" & Complete & \multicolumn{2}{c}{Useful requests} & \multicolumn{4}{c}{Obsolete requests} \\ "
+        r"Week & incidents & Total & Admitted & Total & Fixed & Any & Named",
         body,
     )
 
@@ -226,12 +225,12 @@ def lifetime_table(cuts):
         else:
             body.append([m, "--", "--", "--", "--", "--"])
     return tex_table(
-        "Minimum grant validity period $T$ for all useful requests, computed retrospectively for each week. "
-        "F, A and I count obsolete requests admitted as in Table~\\ref{tab:primary}. "
-        "The last column gives the maximum fraction of useful requests that expiration alone can admit while blocking all obsolete requests",
+        r"Obsolete approvals at $T_{\min}$ by policy (\tablename~\ref{tab:primary}). "
+        "The last column gives the highest useful completion rate under fixed expiration with no obsolete approvals",
         "oracle",
         "lrrrrr",
-        r"Week & $T$ (s) & F & A & I & Useful at zero",
+        r" & & \multicolumn{3}{c}{Obsolete admitted} & No obsolete approvals \\ "
+        r"Week & $T_{\min}$ (s) & Fixed & Any & Named & Useful requests served",
         body,
     )
 
@@ -257,12 +256,12 @@ def sensitivity_table(subset, episodes):
 
         body.append([title, episodes["RR-3", s], cell("useful"), cell("closed"), cell("ground")])
     return tex_table(
-        r"RR-3 requests admitted by the named-incident policy at \fixedTTL{} s, by alarm threshold and update delay. "
-        "Fractions show approvals over requests in each group. Ground denotes withdrawals during open incidents. "
-        "A dash means no requests",
+        r"Named-incident policy on RR-3 ($T=\fixedTTL$~s). "
+        "Ground denotes withdrawal during an open incident. A dash denotes an empty class",
         "sensitivity",
         "lrrrr",
-        r"Scenario & Inc. & Useful & Closed & Ground",
+        r" & Complete & \multicolumn{3}{c}{Requests admitted / total} \\ "
+        r"Scenario & incidents & Useful & Closed & Ground",
         body,
     )
 
@@ -279,11 +278,11 @@ def latency_table(rows):
         for r in rows
     ]
     return tex_table(
-        "SST recorder latency in microseconds on one host. Decision time includes logging the recording start in memory. "
-        "Round-trip time (RTT) includes the authenticated request and receipt",
+        r"Authorization latency of the recording service with SST ($\mu$s, single host)",
         "latency",
         "lrrrr",
-        r"Policy & Decision $p_{50}$ & $p_{95}$ & RTT $p_{50}$ & $p_{95}$",
+        r" & \multicolumn{2}{c}{Decision time} & \multicolumn{2}{c}{Round-trip time} \\ "
+        r"Policy & $p_{50}$ & $p_{95}$ & $p_{50}$ & $p_{95}$",
         body,
     )
 
@@ -435,7 +434,7 @@ def export(paper_dir=None):
             dest.mkdir(parents=True, exist_ok=True)
             for name in [*products, "manifest.json"]:
                 shutil.copyfile(work / name, dest / name)
-            print(f"Exported SST recorder experiments and offline camera model to {dest}")
+            print(f"Exported recording service experiments with SST and offline camera model to {dest}")
 
 
 if __name__ == "__main__":

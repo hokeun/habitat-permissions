@@ -1,12 +1,12 @@
 \begin{table}[t]
 \centering
-\caption{RR-3 requests admitted by the named-incident policy at \fixedTTL{} s, by alarm threshold and update delay. Fractions show approvals over requests in each group. Ground denotes withdrawals during open incidents. A dash means no requests.}
+\caption{Named-incident policy on RR-3 ($T=\fixedTTL$~s). Ground denotes withdrawal during an open incident. A dash denotes an empty class.}
 \label{tab:sensitivity}
 \small
 \setlength{\tabcolsep}{3pt}
 \begin{tabular}{lrrrr}
 \hline
-Scenario & Inc. & Useful & Closed & Ground \\
+ & Complete & \multicolumn{3}{c}{Requests admitted / total} \\ Scenario & incidents & Useful & Closed & Ground \\
 \hline
 Primary & 23 & 256/280 & 0/95 & -- \\
 Close at $+75$ ppm & 24 & 219/219 & 0/91 & -- \\

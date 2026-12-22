@@ -1,12 +1,12 @@
 \begin{table}[t]
 \centering
-\caption{SST recorder latency in microseconds on one host. Decision time includes logging the recording start in memory. Round-trip time (RTT) includes the authenticated request and receipt.}
+\caption{Authorization latency of the recording service with SST ($\mu$s, single host).}
 \label{tab:latency}
 \small
 \setlength{\tabcolsep}{3pt}
 \begin{tabular}{lrrrr}
 \hline
-Policy & Decision $p_{50}$ & $p_{95}$ & RTT $p_{50}$ & $p_{95}$ \\
+ & \multicolumn{2}{c}{Decision time} & \multicolumn{2}{c}{Round-trip time} \\ Policy & $p_{50}$ & $p_{95}$ & $p_{50}$ & $p_{95}$ \\
 \hline
 Session & 0.52 & 0.68 & 45.94 & 74.30 \\
 Fixed expiration & 0.62 & 0.79 & 46.24 & 73.30 \\
